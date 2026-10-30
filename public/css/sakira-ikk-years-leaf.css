@@ -1,0 +1,16 @@
+/* IKK year cards, matching the dashboard leaf ornament. */
+html body .ikk-elegant .cy-year-section{background:#fffdf7!important;border:1px solid #d5b56b!important;border-radius:24px!important;padding:24px!important;box-shadow:0 5px 18px #003f3510!important}
+html body .ikk-elegant .cy-year-section h2{font-weight:600!important;margin-bottom:0!important}
+html body .ikk-elegant .cy-ikk-years{display:grid!important;grid-template-columns:repeat(5,minmax(0,1fr))!important;gap:14px!important;margin-top:22px!important}
+html body .ikk-elegant button.ikk-year-button{position:relative!important;isolation:isolate;min-height:166px!important;padding:22px 20px 16px!important;gap:12px!important;border-radius:19px!important;border:1px solid #d6b569!important;background:linear-gradient(125deg,#fffef8,#fbf7ed)!important;color:#004d3d!important;box-shadow:0 4px 12px #6248000b!important;transition:background .2s,box-shadow .2s,transform .2s!important}
+html body .ikk-elegant button.ikk-year-button:before{content:''!important;position:absolute!important;inset:10px 0 auto auto!important;width:112px!important;height:46px!important;background:url('../images/sakira-ornamen-gold.png') right top/contain no-repeat!important;opacity:.65!important;pointer-events:none!important;z-index:-1!important}
+html body .ikk-elegant button.ikk-year-button small{color:#966d27!important;letter-spacing:1.5px!important;font-size:9px!important;padding-right:52px!important}
+html body .ikk-elegant button.ikk-year-button strong{color:#004b3b!important;font:600 clamp(32px,3vw,44px)/1.1 Georgia,serif!important}
+html body .ikk-elegant button.ikk-year-button>span{justify-content:flex-end!important;border-top:1px solid #d9b970!important;padding-top:11px!important;margin-top:auto!important}
+html body .ikk-elegant button.ikk-year-button b{color:#075343!important;border-color:#bc9241!important;width:30px!important;height:30px!important}
+html body .ikk-elegant button.ikk-year-button:is(:hover,:focus-visible){background:linear-gradient(125deg,#00614c,#003e34)!important;border-color:#d9b968!important;box-shadow:0 6px 16px #00433220!important;transform:translateY(-2px)!important}
+html body .ikk-elegant button.ikk-year-button:is(:hover,:focus-visible) :is(small,strong,b){color:#f3d78b!important}
+html body .ikk-elegant button.ikk-year-button:is(:hover,:focus-visible):before{opacity:1!important}
+@media(max-width:1000px){html body .ikk-elegant .cy-ikk-years{grid-template-columns:repeat(3,minmax(0,1fr))!important}}
+@media(max-width:600px){html body .ikk-elegant .cy-year-section{padding:16px!important}html body .ikk-elegant .cy-ikk-years{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:10px!important}html body .ikk-elegant button.ikk-year-button{min-height:148px!important;padding:18px 15px 13px!important}html body .ikk-elegant button.ikk-year-button:before{width:88px!important;height:36px!important}html body .ikk-elegant button.ikk-year-button small{font-size:8px!important;padding-right:30px!important}}
+@media(prefers-reduced-motion:reduce){html body .ikk-elegant button.ikk-year-button{transition:none!important;transform:none!important}}

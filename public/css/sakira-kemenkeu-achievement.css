@@ -1,0 +1,32 @@
+
+body.sakira-shell .content .kemenkeu-achievement{background:transparent;border:0;padding:0;max-width:1400px;backdrop-filter:none;box-shadow:none}
+.kemenkeu-achievement .achievement-hero{min-height:0;padding:24px;border-radius:23px}.kemenkeu-achievement .achievement-book-art{opacity:.25;width:190px}
+body.sakira-shell .content .kemenkeu-achievement h1{font-size:clamp(26px,2.5vw,34px)!important;line-height:1.2!important}
+body.sakira-shell .content .kemenkeu-achievement .achievement-hero p{font-size:14px!important}
+.kemenkeu-achievement .achievement-preview{padding:14px;border:1px solid #a0d7ca;border-radius:23px;background:linear-gradient(120deg,#ffffffed,#edf8f5ed);box-shadow:0 8px 30px #154c4320}
+.kemenkeu-achievement .achievement-preview-toolbar{color:#164b50;margin-bottom:12px;display:flex;justify-content:space-between;align-items:center;gap:12px}
+.kemenkeu-achievement .achievement-preview-toolbar .achievement-edit{color:#244f50;background:#fffaf1;border:1px solid #ccb16b;border-radius:999px;padding:8px 16px;font-size:13px;cursor:pointer}
+.kemenkeu-achievement .achievement-original-crop{aspect-ratio:1077/585;border-radius:16px;background:white}
+.kemenkeu-achievement .achievement-original-crop img{width:100%;left:0;top:-21.1966%;height:auto;max-width:none}
+.kemenkeu-achievement .achievement-upload-preview img{display:block;width:100%;height:auto;max-height:700px;object-fit:contain;border-radius:16px}
+.kemenkeu-achievement .achievement-add{margin-top:12px;border-radius:18px;background:#07585bbd;border:1px solid #d5bd78;color:white}
+.kemenkeu-achievement .achievement-add summary{padding:12px 18px;font-size:14px}
+.kemenkeu-achievement .achievement-form{background:#0d605deb;color:white}
+.km-report-pending{font-size:12px!important;color:#55756c;text-align:center;margin:10px 0 0}
+@media(max-width:600px){.kemenkeu-achievement .achievement-hero{padding:18px}.kemenkeu-achievement .achievement-preview{padding:9px}.kemenkeu-achievement .achievement-preview-toolbar{font-size:12px}.kemenkeu-achievement .achievement-back{position:static;display:inline-flex;margin-bottom:15px}}
+
+/* Transparent surroundings around the report image */
+body.sakira-shell .content .kemenkeu-achievement .achievement-preview{background:transparent!important;border:0!important;box-shadow:none!important;backdrop-filter:none!important;padding:0!important}
+body.sakira-shell .content .kemenkeu-achievement .achievement-preview-link{background:transparent!important;display:block}
+body.sakira-shell .content .kemenkeu-achievement .achievement-upload-preview{background:transparent!important;display:block}
+body.sakira-shell .content .kemenkeu-achievement .achievement-upload-preview img{background:transparent!important;margin:auto;width:auto;max-width:100%;max-height:700px;object-fit:contain}
+body.sakira-shell .content .kemenkeu-achievement .achievement-preview-toolbar>span{padding:9px 14px;border-radius:999px;background:#edf8f1e8;color:#174e50}
+body.sakira-shell .content .kemenkeu-achievement .achievement-preview-toolbar{background:transparent!important;padding:0 0 10px}
+
+.kemenkeu-achievement .achievement-preview{position:relative}
+.km-native-editor>summary{position:absolute;top:0;right:0;list-style:none;border:1px solid #ccb16b;background:#fffaf0;color:#245051;border-radius:999px;padding:8px 16px;cursor:pointer;font-size:13px}
+.km-native-editor>summary::-webkit-details-marker{display:none}
+.km-native-editor>summary:focus-visible{outline:3px solid #cfb164;outline-offset:3px}
+.km-native-editor .achievement-form{margin-top:14px}
+.km-empty-preview{min-height:200px;display:grid;place-items:center;background:transparent;color:#164b4d;font-size:13px}
+.kemenkeu-achievement .achievement-preview-toolbar{padding-right:95px!important;min-height:38px}

@@ -1,0 +1,186 @@
+/* Ringkasan lebih ringkas; aturan khusus agar tidak tertimpa tema lama. */
+body.sakira-shell.sakira-oval .sp-dashboard #sk-summary.sk-summary-complete .sk-cards{display:grid!important;grid-template-columns:repeat(12,minmax(0,1fr))!important;gap:14px!important;align-items:stretch!important}
+body.sakira-shell.sakira-oval .sp-dashboard #sk-summary.sk-summary-complete .sk-cards>.sk-card:nth-child(-n+3){grid-column:span 4!important}
+body.sakira-shell.sakira-oval .sp-dashboard #sk-summary.sk-summary-complete .sk-cards>.sk-traffic{grid-column:span 8!important}
+body.sakira-shell.sakira-oval .sp-dashboard #sk-summary.sk-summary-complete .sk-cards>.sk-documents-tile{grid-column:span 4!important}
+body.sakira-shell.sakira-oval .sp-dashboard #sk-summary.sk-summary-complete .sk-feature{min-height:148px!important;gap:16px!important;padding:18px!important;border-radius:22px!important;align-items:center!important}
+body.sakira-shell.sakira-oval .sp-dashboard #sk-summary.sk-summary-complete .sk-feature-icon{width:72px!important;height:72px!important;flex:0 0 72px!important}
+body.sakira-shell.sakira-oval .sp-dashboard #sk-summary.sk-summary-complete .sk-feature-icon svg{width:42px!important;height:42px!important}
+body.sakira-shell.sakira-oval .sp-dashboard #sk-summary.sk-summary-complete .sk-feature-copy{min-width:0!important;padding-left:16px!important}
+body.sakira-shell.sakira-oval .sp-dashboard #sk-summary.sk-summary-complete .sk-feature h3{font:600 17px/1.32 Georgia,serif!important;margin:0 0 8px!important;overflow-wrap:anywhere}
+body.sakira-shell.sakira-oval .sp-dashboard #sk-summary.sk-summary-complete .sk-feature-value strong{font-size:39px!important;line-height:1.05!important}
+body.sakira-shell.sakira-oval .sp-dashboard #sk-summary.sk-summary-complete .sk-feature-sasaran-value{font-size:50px!important;line-height:1!important}
+body.sakira-shell.sakira-oval .sp-dashboard #sk-summary.sk-summary-complete .sk-feature p[data-sk-note],body.sakira-shell.sakira-oval .sp-dashboard #sk-summary.sk-summary-complete .sk-detail-link{font-size:12px!important;line-height:1.4!important;margin:5px 0 0!important}
+body.sakira-shell.sakira-oval .sp-dashboard #sk-summary.sk-summary-complete .sk-traffic{padding:16px 18px 18px!important;border-radius:22px!important}
+body.sakira-shell.sakira-oval .sp-dashboard #sk-summary.sk-summary-complete .sk-traffic>.sk-tile-heading{margin:0 0 12px!important;gap:10px!important}
+body.sakira-shell.sakira-oval .sp-dashboard #sk-summary.sk-summary-complete .sk-traffic>.sk-tile-heading h3{font-size:20px!important;line-height:1.25!important}
+body.sakira-shell.sakira-oval .sp-dashboard #sk-summary.sk-summary-complete .sk-traffic-grid{display:grid!important;grid-template-columns:repeat(4,minmax(0,1fr))!important;gap:10px!important}
+body.sakira-shell.sakira-oval .sp-dashboard #sk-summary.sk-summary-complete .sk-traffic-grid>div{min-height:105px!important;padding:11px!important;border-radius:14px!important;background:#edf4e8!important}
+body.sakira-shell.sakira-oval .sp-dashboard #sk-summary.sk-summary-complete .sk-traffic-grid h4{color:#064c3b!important;font-size:12px!important;margin:0 0 6px!important;min-height:30px!important}
+body.sakira-shell.sakira-oval .sp-dashboard #sk-summary.sk-summary-complete .sk-traffic-grid h4 i{width:30px!important;height:30px!important;flex:0 0 30px!important;color:#07543f!important;background:#fff9e9!important}
+body.sakira-shell.sakira-oval .sp-dashboard #sk-summary.sk-summary-complete .sk-traffic-grid h4 svg{width:20px!important;height:20px!important}
+body.sakira-shell.sakira-oval .sp-dashboard #sk-summary.sk-summary-complete .sk-traffic-grid strong{color:#064c3b!important;font-size:27px!important;line-height:1.1!important;white-space:normal!important;overflow-wrap:anywhere!important}
+body.sakira-shell.sakira-oval .sp-dashboard #sk-summary.sk-summary-complete .sk-traffic-grid p[data-sk-note]{color:#785000!important;font-size:11px!important;line-height:1.35!important;margin:4px 0 0!important}
+body.sakira-shell.sakira-oval .sp-dashboard #sk-summary.sk-summary-complete .sk-documents-tile{min-height:148px!important}
+@container (max-width:1000px){body.sakira-shell.sakira-oval .sp-dashboard #sk-summary.sk-summary-complete .sk-cards>.sk-card{grid-column:span 12!important}body.sakira-shell.sakira-oval .sp-dashboard #sk-summary.sk-summary-complete .sk-traffic-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important}}
+@media(max-width:600px){body.sakira-shell.sakira-oval .sp-dashboard #sk-summary.sk-summary-complete .sk-cards>.sk-card{grid-column:span 12!important}body.sakira-shell.sakira-oval .sp-dashboard #sk-summary.sk-summary-complete .sk-traffic-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important}body.sakira-shell.sakira-oval .sp-dashboard #sk-summary.sk-summary-complete .sk-feature-icon{width:58px!important;height:58px!important;flex-basis:58px!important}body.sakira-shell.sakira-oval .sp-dashboard #sk-summary.sk-summary-complete .sk-feature-icon svg{width:34px!important;height:34px!important}}
+
+/* Penyempurnaan: lebih padat dan keterangan terbaca. */
+body.sakira-shell.sakira-oval .sp-dashboard #sk-summary.sk-summary-complete .sk-feature{min-height:124px!important;padding:14px 16px!important;gap:14px!important}
+body.sakira-shell.sakira-oval .sp-dashboard #sk-summary.sk-summary-complete .sk-feature-icon{width:58px!important;height:58px!important;flex-basis:58px!important}
+body.sakira-shell.sakira-oval .sp-dashboard #sk-summary.sk-summary-complete .sk-feature-icon svg{width:34px!important;height:34px!important}
+body.sakira-shell.sakira-oval .sp-dashboard #sk-summary.sk-summary-complete .sk-feature-copy{padding-left:14px!important}
+body.sakira-shell.sakira-oval .sp-dashboard #sk-summary.sk-summary-complete .sk-feature h3{font:600 16px/1.3 Georgia,serif!important;margin:0 0 6px!important}
+body.sakira-shell.sakira-oval .sp-dashboard #sk-summary.sk-summary-complete .sk-feature-sasaran-value{font-size:40px!important}
+body.sakira-shell.sakira-oval .sp-dashboard #sk-summary.sk-summary-complete .sk-feature-value strong{font-size:32px!important}
+body.sakira-shell.sakira-oval .sp-dashboard #sk-summary.sk-summary-complete .sk-feature p[data-sk-note],body.sakira-shell.sakira-oval .sp-dashboard #sk-summary.sk-summary-complete .sk-traffic-grid p[data-sk-note]{color:#694c16!important;opacity:1!important;font-size:12px!important}
+body.sakira-shell.sakira-oval .sp-dashboard #sk-summary.sk-summary-complete .sk-feature:nth-child(2) p[data-sk-note],body.sakira-shell.sakira-oval .sp-dashboard #sk-summary.sk-summary-complete .sk-documents-tile p[data-sk-note]{color:#fff1c7!important;opacity:1!important}
+body.sakira-shell.sakira-oval .sp-dashboard #sk-summary.sk-summary-complete .sk-traffic{padding:14px 16px!important}
+body.sakira-shell.sakira-oval .sp-dashboard #sk-summary.sk-summary-complete .sk-traffic-grid>div{min-height:92px!important;padding:10px!important}
+body.sakira-shell.sakira-oval .sp-dashboard #sk-summary.sk-summary-complete .sk-traffic-grid h4{font-size:13px!important}
+body.sakira-shell.sakira-oval .sp-dashboard #sk-summary.sk-summary-complete .sk-traffic-grid strong{font-size:24px!important}
+/* Beri ruang antara judul grafik dan motif di sisi kanan. */
+body.sakira-shell.sakira-oval .sp-dashboard .sap-live .sap-card-band{gap:10px!important}
+body.sakira-shell.sakira-oval .sp-dashboard .sap-live .sap-card-band h2{flex:1 1 auto!important;min-width:0!important;padding-right:clamp(55px,10vw,145px)!important;overflow-wrap:break-word!important}
+body.sakira-shell.sakira-oval .sp-dashboard .sap-live .sap-card-band::after{width:clamp(55px,10vw,145px)!important;opacity:.55!important}
+@media(max-width:600px){body.sakira-shell.sakira-oval .sp-dashboard .sap-live .sap-card-band h2{padding-right:50px!important}body.sakira-shell.sakira-oval .sp-dashboard .sap-live .sap-card-band::after{width:50px!important}}
+
+/* Gunakan ornamen emas yang sama dengan panel grafik SAKIRA. */
+body.sakira-shell.sakira-oval .sp-dashboard #sk-summary.sk-summary-complete .sk-feature:nth-child(2),
+body.sakira-shell.sakira-oval .sp-dashboard #sk-summary.sk-summary-complete .sk-documents-tile{position:relative!important;overflow:hidden!important;isolation:isolate}
+body.sakira-shell.sakira-oval .sp-dashboard #sk-summary.sk-summary-complete .sk-feature:nth-child(2)::after,
+body.sakira-shell.sakira-oval .sp-dashboard #sk-summary.sk-summary-complete .sk-documents-tile::after{content:''!important;display:block!important;position:absolute!important;inset:auto 4px 4px auto!important;width:min(32%,125px)!important;height:48px!important;background:url('../images/sakira-ornamen-gold.png') right bottom/contain no-repeat!important;opacity:.32!important;pointer-events:none!important;z-index:0!important}
+body.sakira-shell.sakira-oval .sp-dashboard #sk-summary.sk-summary-complete .sk-feature:nth-child(2)>*,
+body.sakira-shell.sakira-oval .sp-dashboard #sk-summary.sk-summary-complete .sk-documents-tile>*{position:relative;z-index:1}
+
+/* Approved botanical summary theme, scoped to existing dynamic metric cards. */
+html body #sk-summary#sk-summary .sk-cards{display:grid!important;grid-template-columns:repeat(12,minmax(0,1fr))!important;gap:16px!important;align-items:stretch!important}
+html body #sk-summary#sk-summary .sk-cards>.sk-card{position:relative!important;isolation:isolate!important;overflow:hidden!important;border:1px solid #d8b966!important;border-radius:23px!important;background:linear-gradient(125deg,#fffdf6,#fbf8ed)!important;box-shadow:0 4px 12px #003e3510!important;color:#004b3d!important}
+html body #sk-summary#sk-summary .sk-cards>.sk-card:nth-child(-n+3){grid-column:span 4!important}
+html body #sk-summary#sk-summary .sk-cards>.sk-traffic{grid-column:span 8!important;padding:20px 20px 23px!important}
+html body #sk-summary#sk-summary .sk-cards>.sk-documents-tile{grid-column:span 4!important}
+html body #sk-summary#sk-summary .sk-cards>.sk-card:nth-child(2),html body #sk-summary#sk-summary .sk-documents-tile{background:linear-gradient(125deg,#008366,#00513e 65%,#003e30)!important;color:#fffbed!important}
+html body #sk-summary#sk-summary .sk-feature{display:flex!important;align-items:center!important;gap:17px!important;min-height:174px!important;padding:24px 25px 39px 20px!important}
+html body #sk-summary#sk-summary .sk-feature-icon{width:62px!important;height:62px!important;flex:0 0 62px!important;background:#00513e!important;color:#f0ce79!important;border:1px solid #d8b966!important;border-radius:50%!important;box-shadow:none!important}
+html body #sk-summary#sk-summary .sk-feature-icon svg{width:36px!important;height:36px!important}
+html body #sk-summary#sk-summary .sk-feature-copy{padding-left:18px!important;border-left:1px solid #d2b56b88!important;min-width:0!important;position:relative!important;z-index:1!important}
+html body #sk-summary#sk-summary .sk-feature h3{font:500 17px/1.45 Georgia,'Times New Roman',serif!important;color:inherit!important;letter-spacing:0!important;margin:0 0 10px!important;overflow-wrap:normal!important}
+html body #sk-summary#sk-summary .sk-feature-value strong,html body #sk-summary#sk-summary .sk-feature-sasaran-value{font:600 clamp(28px,2.6vw,44px)/1.15 Georgia,'Times New Roman',serif!important;color:inherit!important;letter-spacing:0!important;-webkit-text-fill-color:currentColor!important;overflow-wrap:anywhere!important}
+html body #sk-summary#sk-summary .sk-feature-value{color:inherit!important;display:flex!important;align-items:baseline!important;gap:3px!important;flex-wrap:wrap!important}
+html body #sk-summary#sk-summary .sk-feature-value>span{font-size:19px!important;color:inherit!important}
+html body #sk-summary#sk-summary .sk-tile-heading h3{font:600 23px/1.4 Georgia,serif!important;color:#004b3d!important;margin:0!important}
+html body #sk-summary#sk-summary .sk-traffic-grid{display:grid!important;grid-template-columns:repeat(4,minmax(0,1fr))!important;gap:12px!important}
+html body #sk-summary#sk-summary .sk-traffic-grid>div{position:relative!important;isolation:isolate!important;min-width:0!important;padding:13px 13px 32px!important;min-height:120px!important;border-radius:18px!important;border:1px solid #dce8d5!important;background:linear-gradient(130deg,#edf4e8,#f5f7ec)!important}
+html body #sk-summary#sk-summary .sk-traffic-grid h4{font:500 15px/1.4 Georgia,serif!important;min-height:31px!important;color:#004b3d!important;margin-bottom:9px!important;position:relative!important;z-index:1!important}
+html body #sk-summary#sk-summary .sk-traffic-grid strong{font:600 clamp(24px,2vw,32px)/1.2 Georgia,serif!important;color:#004b3d!important;position:relative!important;z-index:1!important;overflow-wrap:anywhere!important}
+html body #sk-summary#sk-summary .sk-cards>.sk-card:after{content:''!important;display:block!important;position:absolute!important;inset:auto 4px 3px auto!important;width:98px!important;height:43px!important;background:url('../images/sakira-summary-floral-corner.svg') right bottom/contain no-repeat!important;opacity:.65!important;pointer-events:none!important;z-index:0!important;transform:none!important}
+html body #sk-summary#sk-summary .sk-cards>.sk-card:before{content:''!important;display:block!important;position:absolute!important;inset:4px 4px auto auto!important;width:67px!important;height:32px!important;background:url('../images/sakira-summary-floral-corner.svg') center/contain no-repeat!important;opacity:.38!important;transform:scaleY(-1)!important;pointer-events:none!important;z-index:0!important}
+html body #sk-summary#sk-summary .sk-traffic-grid>div:after{content:'';position:absolute;bottom:3px;right:3px;width:52px;height:25px;background:url('../images/sakira-summary-floral-corner.svg') center/contain no-repeat;opacity:.52;pointer-events:none;z-index:0}
+html body #sk-summary#sk-summary .sk-toolbar{position:relative!important;overflow:visible!important;background:transparent!important;border:0!important;box-shadow:none!important;padding:0 0 14px!important}
+html body #sk-summary#sk-summary .sk-header-copy h2{font:600 clamp(25px,2.5vw,34px)/1.3 Georgia,serif!important;color:#004b3d!important;margin:0 0 4px!important;letter-spacing:0!important}
+html body #sk-summary#sk-summary .sk-detail-link{color:#005847!important;font-size:13px!important}
+@media(max-width:1100px){html body #sk-summary#sk-summary .sk-feature{gap:10px!important;padding-left:15px!important;padding-right:15px!important}html body #sk-summary#sk-summary .sk-feature-icon{width:45px!important;height:45px!important;flex-basis:45px!important}html body #sk-summary#sk-summary .sk-feature-copy{padding-left:10px!important}html body #sk-summary#sk-summary .sk-feature h3{font-size:15px!important}html body #sk-summary#sk-summary .sk-traffic-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important}}
+@media(max-width:760px){html body #sk-summary#sk-summary .sk-cards>.sk-card{grid-column:span 12!important}html body #sk-summary#sk-summary .sk-feature{min-height:145px!important;padding:20px 20px 35px!important}html body #sk-summary#sk-summary .sk-feature-value strong,html body #sk-summary#sk-summary .sk-feature-sasaran-value{font-size:36px!important}}
+@media(max-width:380px){html body #sk-summary#sk-summary .sk-traffic-grid{grid-template-columns:1fr!important}}
+
+/* Compact approved layout: readable values, less empty space, one floral corner. */
+html body #sk-summary#sk-summary .sk-cards{gap:12px!important}
+html body #sk-summary#sk-summary .sk-cards>.sk-feature{min-height:136px!important;padding:16px 20px 22px!important;gap:13px!important}
+html body #sk-summary#sk-summary .sk-feature-icon{width:54px!important;height:54px!important;flex-basis:54px!important}
+html body #sk-summary#sk-summary .sk-feature-icon svg{width:31px!important;height:31px!important}
+html body #sk-summary#sk-summary .sk-feature-copy{padding-left:15px!important}
+html body #sk-summary#sk-summary .sk-feature h3{font-size:16px!important;line-height:1.35!important;margin-bottom:7px!important}
+html body #sk-summary#sk-summary .sk-feature-value strong,html body #sk-summary#sk-summary .sk-feature-sasaran-value{font-size:36px!important;line-height:1.12!important;font-variant-numeric:lining-nums tabular-nums!important}
+html body #sk-summary#sk-summary .sk-feature-value>span{font-size:17px!important}
+html body #sk-summary#sk-summary .sk-cards>.sk-traffic{padding:14px 16px 16px!important}
+html body #sk-summary#sk-summary .sk-tile-heading{margin-bottom:10px!important}
+html body #sk-summary#sk-summary .sk-tile-heading h3{font-size:21px!important;line-height:1.3!important}
+html body #sk-summary#sk-summary .sk-traffic-grid{gap:10px!important}
+html body #sk-summary#sk-summary .sk-traffic-grid>div{min-height:94px!important;padding:10px 11px 18px!important}
+html body #sk-summary#sk-summary .sk-traffic-grid h4{font-size:14px!important;min-height:27px!important;margin-bottom:5px!important}
+html body #sk-summary#sk-summary .sk-traffic-grid strong{font-size:28px!important;line-height:1.15!important;font-variant-numeric:lining-nums tabular-nums!important}
+html body #sk-summary#sk-summary .sk-cards>.sk-card:before{content:none!important;display:none!important}
+html body #sk-summary#sk-summary .sk-cards>.sk-card:after{width:65px!important;height:29px!important;opacity:.48!important;right:4px!important;bottom:2px!important}
+html body #sk-summary#sk-summary .sk-traffic-grid>div:after{display:none!important;content:none!important}
+html body #sk-summary#sk-summary .sk-cards>.sk-documents-tile,
+html body #sk-summary#sk-summary .sk-cards>.sk-card:has([data-sk-value="documents"]){background:linear-gradient(125deg,#00735a,#004b3c 70%,#003e30)!important;color:#fffbed!important;min-height:136px!important}
+html body #sk-summary#sk-summary .sk-card:has([data-sk-value="documents"]) .sk-feature-copy,
+html body #sk-summary#sk-summary .sk-card:has([data-sk-value="documents"]) h3,
+html body #sk-summary#sk-summary .sk-card:has([data-sk-value="documents"]) .sk-feature-value,
+html body #sk-summary#sk-summary [data-sk-value="documents"]{color:#fffbed!important;-webkit-text-fill-color:#fffbed!important;background:none!important}
+html body #sk-summary#sk-summary .sk-card:has([data-sk-value="documents"]) [data-sk-note]{color:#fff1c7!important}
+html body #sk-summary#sk-summary .sk-card:has([data-sk-value="documents"]):after{opacity:.72!important}
+@media(max-width:1100px) and (min-width:761px){html body #sk-summary#sk-summary .sk-feature-value strong,html body #sk-summary#sk-summary .sk-feature-sasaran-value{font-size:30px!important}html body #sk-summary#sk-summary .sk-feature-icon{width:44px!important;height:44px!important;flex-basis:44px!important}html body #sk-summary#sk-summary .sk-feature-copy{padding-left:10px!important}html body #sk-summary#sk-summary .sk-cards>.sk-feature{padding-left:13px!important;padding-right:13px!important;gap:9px!important}}
+@media(max-width:760px){html body #sk-summary#sk-summary .sk-cards>.sk-feature{min-height:126px!important}html body #sk-summary#sk-summary .sk-traffic-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important}}
+@media(max-width:380px){html body #sk-summary#sk-summary .sk-traffic-grid{grid-template-columns:1fr!important}}
+
+/* Match the ivory oval SaKiRa topbar without changing live status or controls. */
+html body #sk-summary#sk-summary .sk-toolbar{display:flex!important;align-items:center!important;justify-content:space-between!important;gap:18px!important;position:relative!important;isolation:isolate!important;min-height:82px!important;padding:15px 22px!important;margin:0 0 14px!important;border:1px solid #dfbd65!important;border-radius:38px!important;background:#fffdf7!important;box-shadow:0 3px 10px #003e350b!important;overflow:hidden!important;flex-wrap:nowrap!important}
+html body #sk-summary#sk-summary .sk-toolbar .sk-header-main{display:flex!important;align-items:center!important;gap:14px!important;min-width:0!important;position:relative!important;z-index:1!important}
+html body #sk-summary#sk-summary .sk-toolbar .sk-header-brand{display:grid!important;place-items:center!important;flex:0 0 42px!important;width:42px!important;height:42px!important;border:1px solid #d9b866!important;border-radius:50%!important;background:#005440!important;color:#ecd080!important;box-shadow:none!important}
+html body #sk-summary#sk-summary .sk-toolbar .sk-header-brand svg{display:block!important;width:25px!important;height:25px!important}
+html body #sk-summary#sk-summary .sk-toolbar .sk-header-copy{min-width:0!important;padding-left:14px!important;border-left:1px solid #dec37a!important}
+html body #sk-summary#sk-summary .sk-toolbar .sk-header-copy h2{font:600 clamp(23px,2vw,30px)/1.25 Georgia,'Times New Roman',serif!important;letter-spacing:0!important;margin:0 0 4px!important;color:#004b3d!important}
+html body #sk-summary#sk-summary .sk-toolbar #sk-status{font:400 11px/1.5 'Segoe UI',Arial,sans-serif!important;letter-spacing:0!important;white-space:normal!important;margin:0!important;color:#6b7c72!important;overflow-wrap:anywhere!important}
+html body #sk-summary#sk-summary .sk-toolbar .sk-toolbar-pattern{display:block!important;position:absolute!important;inset:0 104px 0 auto!important;width:255px!important;background:url('../images/sakira-sasirangan-gold.webp') right center/130px auto repeat-x!important;opacity:.23!important;mask-image:linear-gradient(90deg,transparent,#000 45%)!important;z-index:0!important;pointer-events:none!important}
+html body #sk-summary#sk-summary .sk-toolbar .sk-actions{display:flex!important;gap:9px!important;align-items:center!important;flex-shrink:0!important;position:relative!important;z-index:1!important;margin-left:auto!important}
+html body #sk-summary#sk-summary .sk-toolbar .sk-icon-button{display:grid!important;place-items:center!important;width:44px!important;min-width:44px!important;height:40px!important;padding:9px!important;border-radius:50%!important;border:1px solid #d9b866!important;background:#005440!important;color:#f0d181!important;box-shadow:none!important}
+html body #sk-summary#sk-summary .sk-toolbar .sk-icon-button svg{width:21px!important;height:21px!important}
+@media(max-width:760px){html body #sk-summary#sk-summary .sk-toolbar{padding:13px 15px!important;gap:10px!important;border-radius:28px!important;min-height:80px!important}html body #sk-summary#sk-summary .sk-toolbar .sk-header-brand{display:none!important}html body #sk-summary#sk-summary .sk-toolbar .sk-header-copy{border:0!important;padding-left:0!important}html body #sk-summary#sk-summary .sk-toolbar .sk-header-copy h2{font-size:23px!important}html body #sk-summary#sk-summary .sk-toolbar .sk-toolbar-pattern{width:120px!important;opacity:.12!important}html body #sk-summary#sk-summary .sk-toolbar #sk-status{font-size:10px!important}}
+
+/* Balanced compact cards with a dedicated decorative corner. */
+html body #sk-summary#sk-summary .sk-cards>.sk-feature{padding:17px 82px 21px 20px!important;gap:14px!important;min-height:136px!important}
+html body #sk-summary#sk-summary .sk-feature-copy{flex:1 1 auto!important;min-width:0!important}
+html body #sk-summary#sk-summary .sk-feature h3{font-size:16px!important;margin-bottom:7px!important;line-height:1.4!important}
+html body #sk-summary#sk-summary .sk-feature-value strong,html body #sk-summary#sk-summary .sk-feature-sasaran-value{font-size:36px!important;line-height:1.15!important}
+html body #sk-summary#sk-summary .sk-cards>.sk-feature:after{display:block!important;content:''!important;position:absolute!important;inset:auto 0 0 auto!important;width:100px!important;height:120px!important;background:url('../images/sakira-summary-sweeping-leaf.svg') right bottom/contain no-repeat!important;opacity:.88!important;z-index:0!important;pointer-events:none!important}
+html body #sk-summary#sk-summary .sk-cards>.sk-feature:before{display:block!important;content:''!important;position:absolute!important;inset:auto 13px 3px 13px!important;width:auto!important;height:1px!important;background:linear-gradient(90deg,#c9a75a55,#d7b75aaa,transparent)!important;transform:none!important;opacity:1!important;pointer-events:none!important;z-index:0!important}
+html body #sk-summary#sk-summary .sk-cards>.sk-feature:nth-child(2),html body #sk-summary#sk-summary .sk-card:has([data-sk-value="documents"]){background:radial-gradient(ellipse at 10% 0,#008469,transparent 64%),linear-gradient(125deg,#005d48,#003e30)!important}
+html body #sk-summary#sk-summary .sk-tile-heading{display:flex!important;align-items:center!important;gap:9px!important}
+html body #sk-summary#sk-summary .sk-tile-heading:after{content:'';height:1px;flex:1;min-width:12px;margin-left:8px;background:linear-gradient(90deg,#d3b76e99,transparent)}
+html body #sk-summary#sk-summary .sk-cards>.sk-traffic:after{width:56px!important;height:28px!important;opacity:.35!important}
+html body #sk-summary#sk-summary .sk-traffic-grid>div{background:linear-gradient(120deg,#eaf2e3,#f6f8ef)!important;box-shadow:inset 0 1px 0 #fff9!important;padding-bottom:23px!important}
+html body #sk-summary#sk-summary .sk-traffic-grid>div:after{content:''!important;display:block!important;position:absolute!important;inset:auto 4px 3px auto!important;width:34px!important;height:21px!important;background:url('../images/sakira-summary-floral-corner.svg') center/contain no-repeat!important;opacity:.45!important;pointer-events:none!important;z-index:0!important}
+@media(min-width:761px) and (max-width:1250px){html body #sk-summary#sk-summary .sk-cards>.sk-feature{padding-right:48px!important;padding-left:13px!important;gap:10px!important}html body #sk-summary#sk-summary .sk-cards>.sk-feature:after{width:63px!important;height:80px!important;opacity:.65!important}html body #sk-summary#sk-summary .sk-feature-value strong,html body #sk-summary#sk-summary .sk-feature-sasaran-value{font-size:30px!important}html body #sk-summary#sk-summary .sk-feature h3{font-size:15px!important}}
+@media(max-width:760px){html body #sk-summary#sk-summary .sk-cards>.sk-feature{padding-right:75px!important;min-height:126px!important}html body #sk-summary#sk-summary .sk-cards>.sk-feature:after{width:90px!important;height:108px!important}html body #sk-summary#sk-summary .sk-feature-value strong,html body #sk-summary#sk-summary .sk-feature-sasaran-value{font-size:34px!important}}
+
+/* Reuse the original SaKiRa gold leaf ornament, rather than a new floral style. */
+html body #sk-summary#sk-summary .sk-cards>.sk-feature:after,
+html body #sk-summary#sk-summary .sk-cards>.sk-traffic:after{background:url('../images/sakira-ornamen-gold.png') right bottom/contain no-repeat!important;inset:auto 5px 4px auto!important;width:120px!important;height:40px!important;opacity:.65!important;transform:none!important}
+html body #sk-summary#sk-summary .sk-cards>.sk-feature:nth-child(2):after,
+html body #sk-summary#sk-summary .sk-card:has([data-sk-value="documents"]):after{opacity:.78!important}
+html body #sk-summary#sk-summary .sk-traffic-grid>div:after{background:url('../images/sakira-ornamen-gold.png') right bottom/contain no-repeat!important;width:54px!important;height:18px!important;opacity:.42!important}
+@media(max-width:1250px){html body #sk-summary#sk-summary .sk-cards>.sk-feature:after{width:92px!important;height:31px!important}}
+
+/* Compact curtain edition: decorative layers never capture clicks. */
+html body #sk-summary#sk-summary .sk-cards>.sk-feature{min-height:124px!important;padding:14px 55px 20px 18px!important;gap:12px!important}
+html body #sk-summary#sk-summary .sk-feature h3{font-size:17px!important;font-weight:600!important;margin-bottom:6px!important}
+html body #sk-summary#sk-summary .sk-feature-value strong,html body #sk-summary#sk-summary .sk-feature-sasaran-value{font-size:clamp(30px,2.7vw,42px)!important;line-height:1.12!important}
+html body #sk-summary#sk-summary .sk-cards>.sk-card:after{inset:0!important;width:auto!important;height:auto!important;opacity:1!important;background:url('../images/sakira-ornamen-gold.png') right 9px bottom 6px/112px 37px no-repeat,url('../images/sakira-summary-curtain.svg') right center/58px 100% no-repeat!important;pointer-events:none!important;z-index:0!important}
+html body #sk-summary#sk-summary .sk-cards>.sk-card:before{content:''!important;display:block!important;inset:10px 35px 8px auto!important;width:85px!important;height:auto!important;background:url('../images/sakira-sasirangan-gold.webp') right center/80px auto repeat-y!important;opacity:.12!important;transform:none!important;pointer-events:none!important;z-index:0!important}
+html body #sk-summary#sk-summary .sk-cards>.sk-traffic{padding:13px 38px 14px 15px!important}
+html body #sk-summary#sk-summary .sk-cards>.sk-traffic:after{background-size:100px 33px,37px 100%!important}
+html body #sk-summary#sk-summary .sk-traffic-grid>div{overflow:hidden!important;min-height:99px!important;padding:10px 10px 24px!important}
+html body #sk-summary#sk-summary .sk-traffic-grid strong{font-size:clamp(24px,2.1vw,32px)!important}
+html body #sk-summary#sk-summary .sk-traffic-grid>div:after{inset:0!important;width:auto!important;height:auto!important;opacity:.45!important;background:url('../images/sakira-ornamen-gold.png') right 5px bottom 3px/78px 26px no-repeat,url('../images/sakira-sasirangan-gold.webp') right 4px center/45px auto no-repeat!important}
+html body #sk-summary#sk-summary .sk-tile-heading{position:relative!important;z-index:1!important}
+@media(min-width:761px) and (max-width:1250px){html body #sk-summary#sk-summary .sk-cards>.sk-feature{padding:14px 32px 22px 12px!important;gap:9px!important}html body #sk-summary#sk-summary .sk-feature h3{font-size:15px!important}html body #sk-summary#sk-summary .sk-feature-value strong,html body #sk-summary#sk-summary .sk-feature-sasaran-value{font-size:28px!important}html body #sk-summary#sk-summary .sk-cards>.sk-card:after{background-size:85px 28px,35px 100%!important}}
+@media(max-width:760px){html body #sk-summary#sk-summary .sk-cards>.sk-feature{min-height:118px!important;padding-right:54px!important}html body #sk-summary#sk-summary .sk-feature h3{font-size:16px!important}html body #sk-summary#sk-summary .sk-feature-value strong,html body #sk-summary#sk-summary .sk-feature-sasaran-value{font-size:34px!important}html body #sk-summary#sk-summary .sk-cards>.sk-traffic{padding-right:25px!important}html body #sk-summary#sk-summary .sk-cards>.sk-traffic:after{background-size:80px 27px,24px 100%!important}}
+
+/* Slightly smaller edition, preserving readable responsive content. */
+html body #sk-summary#sk-summary .sk-cards{gap:10px!important}
+html body #sk-summary#sk-summary .sk-cards>.sk-feature{min-height:112px!important;padding:12px 49px 18px 16px!important;gap:10px!important}
+html body #sk-summary#sk-summary .sk-feature-icon{width:48px!important;height:48px!important;flex-basis:48px!important}
+html body #sk-summary#sk-summary .sk-feature-icon svg{width:28px!important;height:28px!important}
+html body #sk-summary#sk-summary .sk-feature-copy{padding-left:12px!important}
+html body #sk-summary#sk-summary .sk-feature h3{font-size:16px!important;margin-bottom:5px!important}
+html body #sk-summary#sk-summary .sk-feature-value strong,html body #sk-summary#sk-summary .sk-feature-sasaran-value{font-size:clamp(28px,2.45vw,38px)!important}
+html body #sk-summary#sk-summary .sk-cards>.sk-traffic{padding:11px 34px 12px 13px!important}
+html body #sk-summary#sk-summary .sk-tile-heading h3{font-size:19px!important}
+html body #sk-summary#sk-summary .sk-traffic-grid{gap:8px!important}
+html body #sk-summary#sk-summary .sk-traffic-grid>div{min-height:90px!important;padding:8px 9px 22px!important}
+html body #sk-summary#sk-summary .sk-traffic-grid strong{font-size:clamp(23px,1.9vw,29px)!important}
+html body #sk-summary#sk-summary .sk-cards>.sk-card:after{background-size:100px 33px,51px 100%!important}
+html body #sk-summary#sk-summary .sk-cards>.sk-traffic:after{background-size:90px 30px,33px 100%!important}
+@media(min-width:761px) and (max-width:1250px){html body #sk-summary#sk-summary .sk-cards>.sk-feature{padding-left:11px!important;padding-right:30px!important;gap:8px!important}html body #sk-summary#sk-summary .sk-feature-icon{width:40px!important;height:40px!important;flex-basis:40px!important}html body #sk-summary#sk-summary .sk-feature h3{font-size:14px!important}html body #sk-summary#sk-summary .sk-feature-value strong,html body #sk-summary#sk-summary .sk-feature-sasaran-value{font-size:26px!important}html body #sk-summary#sk-summary .sk-cards>.sk-card:after{background-size:80px 27px,32px 100%!important}}
+@media(max-width:760px){html body #sk-summary#sk-summary .sk-feature-value strong,html body #sk-summary#sk-summary .sk-feature-sasaran-value{font-size:31px!important}html body #sk-summary#sk-summary .sk-cards>.sk-feature{min-height:108px!important}html body #sk-summary#sk-summary .sk-cards>.sk-traffic{padding-right:24px!important}}

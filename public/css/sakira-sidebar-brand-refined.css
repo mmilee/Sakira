@@ -1,0 +1,59 @@
+/* Refined SaKiRa sidebar, scoped to the existing navigation. */
+html body #sakira-sidebar#sakira-sidebar.unified-sidebar{background:linear-gradient(155deg,#00624b,#004334 65%,#003b2d)!important;border:1px solid #d2b45d!important;box-shadow:0 5px 16px #003e351c!important}
+html body #sakira-sidebar#sakira-sidebar .unified-wordmark{filter:none!important;border:0!important;padding:0!important;object-fit:contain;max-width:100%}
+html body:is(.oval-nav-expanded,.nav-mobile-open) #sakira-sidebar#sakira-sidebar .unified-brand .unified-wordmark{width:142px!important;height:48px!important;border:0!important;padding:0!important;max-width:100%}
+html body #sakira-sidebar#sakira-sidebar .brand small{color:#fff9e9!important;font:400 10px/1.45 'Segoe UI',Arial,sans-serif!important;white-space:normal!important;letter-spacing:0!important}
+html body #sakira-sidebar#sakira-sidebar .menu-title{display:flex;align-items:center;gap:11px;color:#e7c66c!important;letter-spacing:1.4px!important;font:600 9px/1.5 'Segoe UI',Arial,sans-serif!important}
+html body #sakira-sidebar#sakira-sidebar .menu-title:after{content:'';height:1px;flex:1;background:linear-gradient(90deg,#c8a84f88,transparent)}
+html body #sakira-sidebar#sakira-sidebar .sk-menu-label{font-family:'Segoe UI',Arial,sans-serif!important;font-size:14px!important;line-height:1.5!important;letter-spacing:0!important;text-shadow:none!important;white-space:normal!important;overflow-wrap:normal!important}
+html body #sakira-sidebar#sakira-sidebar .menu a.active .sk-menu-label{color:#004b3c!important;font-weight:700!important}
+html body #sakira-sidebar#sakira-sidebar .sidebar-sasirangan-field{display:none!important;background:none!important}
+html body #sakira-sidebar#sakira-sidebar.unified-sidebar:before{display:none!important}
+html body #sakira-sidebar#sakira-sidebar.unified-sidebar:after{content:''!important;position:absolute!important;inset:auto 0 93px auto!important;width:160px!important;height:88px!important;background:url('../images/sakira-ornamen-gold.png') right bottom/contain no-repeat!important;opacity:.65!important;transform:none!important;pointer-events:none!important;mask-image:none!important}
+html body #sakira-sidebar#sakira-sidebar .sidebar-account{z-index:2!important}
+html body #sakira-sidebar#sakira-sidebar .sidebar-account-name strong{font:600 13px/1.4 'Segoe UI',Arial,sans-serif!important}
+html body #sakira-sidebar#sakira-sidebar .sidebar-account-name small{font:400 11px/1.4 'Segoe UI',Arial,sans-serif!important}
+@media(min-width:761px){html body:not(.oval-nav-expanded) #sakira-sidebar#sakira-sidebar .menu-title:after{display:none}html body:not(.oval-nav-expanded) #sakira-sidebar#sakira-sidebar.unified-sidebar:after{width:65px!important;opacity:.3!important}}
+
+/* Keep brand proportions above the legacy theme selectors. */
+html body:is(.oval-nav-expanded,.nav-mobile-open) #sakira-sidebar#sakira-sidebar .unified-brand a>span{min-width:0!important;flex:1!important}
+html body:is(.oval-nav-expanded,.nav-mobile-open) #sakira-sidebar#sakira-sidebar .unified-brand .unified-wordmark{width:150px!important;height:53px!important;max-height:none!important;max-width:100%!important;display:block!important}
+
+/* Approved larger typography; scope both expanded desktop and mobile. */
+html body #sakira-sidebar#sakira-sidebar{--sk-brand-ivory:#fff9e9;--sk-brand-gold:#e7c66c}
+html body #sakira-sidebar#sakira-sidebar.unified-sidebar:after{display:block!important;z-index:0!important;width:150px!important;height:95px!important;bottom:82px!important;opacity:.85!important}
+html body #sakira-sidebar#sakira-sidebar.unified-sidebar:before{content:''!important;display:block!important;position:absolute!important;inset:auto 0 60px!important;height:205px!important;background:url('../images/sakira-sasirangan-gold.webp') center bottom/220px auto repeat-x!important;opacity:.07!important;pointer-events:none!important;z-index:0!important;border-radius:0!important}
+html body #sakira-sidebar#sakira-sidebar nav{min-height:0!important;flex:1 1 auto!important;overflow-y:auto!important;overflow-x:clip!important;scrollbar-width:thin;scrollbar-color:#c9ad64 transparent;padding-right:0!important;z-index:1!important}
+html body #sakira-sidebar#sakira-sidebar .sidebar-account{flex-shrink:0!important;position:relative!important;margin-top:10px!important;border:1px solid #d9b968!important;border-radius:22px!important;background:#004738b3!important;z-index:3!important}
+html body #sakira-sidebar#sakira-sidebar .sidebar-account-name strong{font:600 16px/1.35 'Segoe UI',Arial,sans-serif!important}
+html body #sakira-sidebar#sakira-sidebar .sidebar-account-name small{font:500 12px/1.4 'Segoe UI',Arial,sans-serif!important;color:#ecd38c!important}
+html body:is(.oval-nav-expanded,.nav-mobile-open) #sakira-sidebar#sakira-sidebar .unified-brand{flex-shrink:0!important;padding:14px 7px 17px!important;margin-bottom:6px!important}
+html body:is(.oval-nav-expanded,.nav-mobile-open) #sakira-sidebar#sakira-sidebar .unified-brand a{display:flex!important;align-items:center!important;gap:10px!important;width:100%!important}
+html body:is(.oval-nav-expanded,.nav-mobile-open) #sakira-sidebar#sakira-sidebar .unified-logo{width:38px!important;height:48px!important;flex:0 0 38px!important;object-fit:contain!important}
+html body:is(.oval-nav-expanded,.nav-mobile-open) #sakira-sidebar#sakira-sidebar .unified-brand a>span{display:block!important;min-width:0!important;flex:1!important}
+html body:is(.oval-nav-expanded,.nav-mobile-open) #sakira-sidebar#sakira-sidebar .unified-brand .unified-wordmark{width:100%!important;height:auto!important;max-height:62px!important;max-width:165px!important;object-position:left center!important}
+html body:is(.oval-nav-expanded,.nav-mobile-open) #sakira-sidebar#sakira-sidebar .brand small{font:500 11.5px/1.45 'Segoe UI',Arial,sans-serif!important;display:block!important;margin-top:2px!important;white-space:normal!important}
+html body:is(.oval-nav-expanded,.nav-mobile-open) #sakira-sidebar#sakira-sidebar .menu{gap:7px!important;margin:0 0 15px!important}
+html body:is(.oval-nav-expanded,.nav-mobile-open) #sakira-sidebar#sakira-sidebar .menu li.menu-title{display:flex!important;align-items:center!important;gap:9px!important;padding:16px 10px 7px!important;font:600 10.5px/1.5 'Segoe UI',Arial,sans-serif!important;letter-spacing:1.1px!important;white-space:nowrap!important}
+html body:is(.oval-nav-expanded,.nav-mobile-open) #sakira-sidebar#sakira-sidebar .menu-title:after{content:''!important;display:block!important;height:1px!important;flex:1!important;background:linear-gradient(90deg,#d8ba70aa,transparent)!important}
+html body:is(.oval-nav-expanded,.nav-mobile-open) #sakira-sidebar#sakira-sidebar .menu li a{min-height:55px!important;height:auto!important;padding:9px 10px!important;gap:10px!important;align-items:center!important}
+html body:is(.oval-nav-expanded,.nav-mobile-open) #sakira-sidebar#sakira-sidebar .menu li a .nav-icon{flex:0 0 36px!important;width:36px!important;height:36px!important;border-color:#e4c26c!important}
+html body:is(.oval-nav-expanded,.nav-mobile-open) #sakira-sidebar#sakira-sidebar .menu li a .sk-menu-label{font:600 16px/1.4 'Segoe UI',Arial,sans-serif!important;white-space:normal!important;overflow-wrap:normal!important;min-width:0!important;text-wrap:pretty}
+html body:is(.oval-nav-expanded,.nav-mobile-open) #sakira-sidebar#sakira-sidebar .menu li a.active .sk-menu-label{color:#004c3d!important;font-weight:700!important}
+html body #sakira-sidebar#sakira-sidebar .menu li a:focus-visible{outline:2px solid #e9c66b!important;outline-offset:-3px!important}
+@media(min-width:761px){html body:not(.oval-nav-expanded) #sakira-sidebar#sakira-sidebar.unified-sidebar:after{width:60px!important;height:60px!important;opacity:.45!important}html body:not(.oval-nav-expanded) #sakira-sidebar#sakira-sidebar.unified-sidebar:before{opacity:.04!important}}
+@media(prefers-reduced-motion:reduce){html body #sakira-sidebar#sakira-sidebar *{transition:none!important}}
+
+/* Decoration occupies its own row, so it never covers menu text. */
+html body #sakira-sidebar#sakira-sidebar.unified-sidebar:before,
+html body #sakira-sidebar#sakira-sidebar.unified-sidebar:after{display:none!important;content:none!important}
+html body #sakira-sidebar#sakira-sidebar .sidebar-sasirangan-field{display:none!important}
+html body:is(.oval-nav-expanded,.nav-mobile-open) #sakira-sidebar#sakira-sidebar .sidebar-sasirangan-field{display:block!important;position:relative!important;inset:auto!important;flex:0 0 70px!important;width:100%!important;height:70px!important;min-height:70px!important;margin:4px 0 0!important;padding:0!important;opacity:1!important;transform:none!important;pointer-events:none!important;z-index:0!important;background:url('../images/sakira-ornamen-gold.png') right bottom/125px 68px no-repeat!important;overflow:hidden!important}
+html body #sakira-sidebar#sakira-sidebar nav{position:relative!important;z-index:1!important}
+@media(max-height:740px){html body:is(.oval-nav-expanded,.nav-mobile-open) #sakira-sidebar#sakira-sidebar .sidebar-sasirangan-field{display:none!important}}
+
+/* Final preview: ornaments share a separate row, away from every label. */
+html body:is(.oval-nav-expanded,.nav-mobile-open) #sakira-sidebar#sakira-sidebar .sidebar-sasirangan-field{flex-basis:90px!important;height:90px!important;min-height:90px!important;background:url('../images/sakira-ornamen-gold.png') right bottom/130px 74px no-repeat!important}
+html body:is(.oval-nav-expanded,.nav-mobile-open) #sakira-sidebar#sakira-sidebar .sidebar-sasirangan-field:before{content:''!important;display:block!important;position:absolute!important;inset:0!important;background:url('../images/sakira-sasirangan-gold.webp') center bottom/210px auto repeat-x!important;opacity:.09!important;pointer-events:none!important;z-index:-1!important}
+html body:is(.oval-nav-expanded,.nav-mobile-open) #sakira-sidebar#sakira-sidebar .sidebar-sasirangan-field{isolation:isolate!important}
+@media(max-height:740px){html body:is(.oval-nav-expanded,.nav-mobile-open) #sakira-sidebar#sakira-sidebar .sidebar-sasirangan-field{display:none!important}}

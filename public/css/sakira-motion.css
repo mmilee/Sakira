@@ -1,0 +1,31 @@
+/* SAKIRA: short, event-driven motion. No continuous render loop. */
+:root{--sk-motion-ease:cubic-bezier(.2,.7,.2,1)}
+body :is(button,a,input,select,textarea,summary):focus-visible{outline:2px solid #b58d39;outline-offset:3px}
+body :is(button,a,summary){-webkit-tap-highlight-color:transparent}
+body :is(button,input,select,textarea,summary){transition:background-color .18s ease,border-color .18s ease,box-shadow .18s ease}
+body button:not(:disabled):active{translate:0 1px}
+body button:disabled{cursor:not-allowed}
+.sakira-shell :is(.sidebar a,.sidebar button,nav a){transition:background-color .18s ease,color .18s ease}
+.sakira-shell :is(.sidebar a,nav a):hover{background-color:#ffffff12}
+.sakira-shell :is(article,[class$="-card"]){border-radius:16px}
+.sakira-shell .sp-welcome h2{color:#f3d68c!important}
+.sakira-shell :is(.sp-about,.sp-function){box-shadow:0 3px 14px #003e3509}
+@media(hover:hover){
+ .sakira-shell :is(a[class*="card"],.sp-app-grid>a){transition:translate .2s var(--sk-motion-ease),box-shadow .2s ease}
+ .sakira-shell :is(a[class*="card"],.sp-app-grid>a):hover{translate:0 -3px;box-shadow:0 8px 20px #003e3518}
+}
+@media(prefers-reduced-motion:no-preference){
+ dialog[open]{animation:sk-dialog-in .2s var(--sk-motion-ease)}
+ dialog[open]::backdrop{animation:sk-backdrop-in .18s ease}
+ details[open]>:not(summary){animation:sk-detail-in .2s ease}
+ @keyframes sk-dialog-in{from{opacity:0;translate:0 8px}to{opacity:1;translate:0 0}}
+ @keyframes sk-backdrop-in{from{opacity:0}to{opacity:1}}
+ @keyframes sk-detail-in{from{opacity:0}to{opacity:1}}
+}
+@media(prefers-reduced-motion:reduce){
+ html{scroll-behavior:auto!important}
+ body *,body *::before,body *::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+@media print{
+ body *,body *::before,body *::after{animation:none!important;transition:none!important}
+}

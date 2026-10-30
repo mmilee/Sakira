@@ -1,0 +1,555 @@
+/* SaKiRa — oval emerald/champagne edition. Loaded last, scoped to the application. */
+body.sakira-oval{--ov-green:#045447;--ov-deep:#023c34;--ov-gold:#c9a65c;--ov-paper:#faf8f0;--ov-ink:#073f37;background:var(--ov-paper)!important;color:var(--ov-ink);font-family:system-ui,-apple-system,'Segoe UI',sans-serif}
+body.sakira-oval *,body.sakira-oval *:before,body.sakira-oval *:after{box-sizing:border-box}
+body.sakira-oval main.content{margin-left:112px!important;padding:16px 20px 20px!important;width:calc(100% - 112px)!important;max-width:none!important;min-width:0}
+body.sakira-oval .sakira-page-body{max-width:1500px;margin:auto;min-width:0}
+body.sakira-oval .sidebar.unified-sidebar{position:fixed!important;inset:12px auto 12px 12px!important;width:86px!important;height:calc(100dvh - 24px)!important;padding:12px 9px!important;border:1px solid var(--ov-gold)!important;border-radius:48px!important;background:linear-gradient(150deg,#08735c,#034d40 38%,#023d34)!important;box-shadow:0 5px 16px #003e361a!important;display:flex;flex-direction:column;overflow:visible!important;z-index:80;transform:none}
+body.sakira-oval .sidebar .brand{padding:7px 0 12px!important;margin:0!important;border:0!important;min-height:70px;display:flex;justify-content:center}
+body.sakira-oval .sidebar .brand a{display:flex;justify-content:center;align-items:center}
+body.sakira-oval .sidebar .unified-logo{width:39px!important;height:44px!important;object-fit:contain;margin:0!important}
+body.sakira-oval .sidebar .brand a>span,body.sakira-oval .unified-tagline,body.sakira-oval .sidebar .menu-title,body.sakira-oval .sidebar-account-name,body.sakira-oval .sidebar-account-chevron{display:none!important}
+body.sakira-oval .sidebar nav{flex:1;min-height:0;overflow:auto;scrollbar-width:thin;scrollbar-color:#c9a65c55 transparent;margin:0!important}
+body.sakira-oval .sidebar .menu{display:flex;flex-direction:column;align-items:center;gap:12px;margin:8px 0!important;padding:0!important;list-style:none}
+body.sakira-oval .sidebar .menu li{margin:0!important;padding:0!important;width:auto!important}
+body.sakira-oval .sidebar .menu a{display:flex!important;align-items:center!important;justify-content:center!important;width:54px!important;height:64px!important;min-height:64px!important;padding:12px!important;border:1px solid #d3b76c66!important;border-radius:50%!important;background:#013c344d!important;color:#fffbed!important;box-shadow:none!important;position:relative;transition:background .18s,border-color .18s,transform .18s;overflow:visible!important}
+body.sakira-oval .sidebar .menu a.active{background:linear-gradient(140deg,#43ac89,#087057)!important;border-color:#edcd7b!important;box-shadow:0 0 0 3px #cda44f14!important}
+body.sakira-oval .sidebar .menu a:hover{background:#128367!important;transform:translateY(-2px)}
+body.sakira-oval .sidebar .nav-icon{width:26px!important;height:26px!important;flex:none!important;margin:0!important;border:0!important;background:transparent!important;padding:0!important;color:inherit!important}
+body.sakira-oval .sidebar .nav-icon svg{width:26px;height:26px;stroke:currentColor;stroke-width:1.8;fill:none}
+body.sakira-oval .sidebar .sk-menu-label{position:absolute!important;width:1px!important;height:1px!important;padding:0!important;margin:-1px!important;overflow:hidden!important;clip:rect(0,0,0,0)!important;white-space:nowrap!important}
+body.sakira-oval .sidebar-account{margin:12px 0 6px!important;padding:8px 0 0!important;border-top:1px solid #c9a65c55!important;background:transparent!important;position:relative}
+body.sakira-oval .sidebar-account summary{justify-content:center!important;padding:4px!important;list-style:none;cursor:pointer}
+body.sakira-oval .sidebar-avatar{display:grid;place-items:center;width:44px;height:50px;background:#0a6c57;border:1px solid #d5ba77;border-radius:50%;color:#fff5d3}
+body.sakira-oval .sidebar-account-popup{left:75px!important;right:auto!important;bottom:0!important;width:260px!important;background:#fffdf7!important;border:1px solid #dbc58e!important;color:#074e40!important;border-radius:20px!important;box-shadow:0 10px 30px #003e3626!important;z-index:150}
+body.sakira-oval .sidebar-toggle{display:none!important}
+.oval-nav-tooltip{position:fixed;z-index:9999;max-width:230px;padding:9px 14px;border-radius:24px;background:#fffdf7;color:#064f40;border:1px solid #d9bf81;box-shadow:0 3px 12px #073e3618;font:500 13px/1.4 system-ui;pointer-events:none}
+body.sakira-oval .sakira-gold-topbar{position:relative;display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:76px;margin:0 auto 18px!important;padding:12px 22px!important;border:1px solid var(--ov-gold)!important;border-radius:44px!important;background:linear-gradient(115deg,#034a3e,#08745e 55%,#024b3e)!important;box-shadow:0 3px 12px #003e3614!important;overflow:visible!important;max-width:1500px;z-index:90}
+body.sakira-oval .sakira-gold-topbar:before{content:'';position:absolute;inset:0 0 0 55%;background:url('../images/sakira-sasirangan-gold.webp') right center/220px auto;opacity:.09;border-radius:0 44px 44px 0;pointer-events:none}
+body.sakira-oval .gold-page-heading{display:flex;gap:13px;align-items:center;text-decoration:none;position:relative;min-width:0}
+body.sakira-oval .gold-page-heading strong{font:600 29px/1.1 Georgia,serif!important;color:#efcf85!important;display:block}
+body.sakira-oval .gold-page-heading small{font:400 10px/1.6 system-ui!important;letter-spacing:3px;color:#fff4d8!important;display:block;text-transform:uppercase;margin-top:4px}
+body.sakira-oval .gold-home-icon{display:grid;place-items:center;width:40px;height:42px;background:#fff9e9;border:1px solid #d6b66b;border-radius:16px;color:#05604d}
+body.sakira-oval .gold-home-icon svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.8}
+body.sakira-oval .gold-topbar-actions{display:flex;gap:10px;align-items:center;position:relative}
+body.sakira-oval .oval-utility,body.sakira-oval .sx-more{position:static!important;display:grid;place-items:center;width:44px!important;height:48px!important;border:1px solid #d5b369!important;border-radius:50%!important;background:#035344!important;color:#f3d68d!important;box-shadow:none!important;cursor:pointer;padding:10px!important}
+body.sakira-oval .oval-utility svg{width:23px;height:23px;stroke:currentColor;stroke-width:1.7;fill:none}
+body.sakira-oval .sx-more svg{transform:rotate(90deg);width:22px;height:26px}
+body.sakira-oval .sx-tools{position:relative!important;inset:auto!important;margin:0!important;display:block!important;z-index:110}
+body.sakira-oval .sx-menu{position:absolute!important;inset:calc(100% + 12px) 0 auto auto!important;min-width:285px!important;max-width:calc(100vw - 28px);padding:12px!important;border:1px solid #d3b779!important;border-radius:24px!important;background:#fffdf7!important;box-shadow:0 12px 30px #003e3629!important;color:#074e40!important;z-index:120}
+body.sakira-oval .sx-menu[hidden]{display:none!important}
+body.sakira-oval .sx-menu button{display:flex;align-items:center;gap:12px;width:100%;padding:12px 13px!important;border:0!important;border-radius:24px!important;color:#074e40!important;font:500 13px/1.4 system-ui!important;background:transparent!important;text-align:left;cursor:pointer}
+body.sakira-oval .sx-menu button:hover,body.sakira-oval .sx-menu button:focus-visible{background:#e8f3eb!important}
+body.sakira-oval .sx-menu svg{width:22px;height:22px;flex:none;fill:none;stroke:currentColor;stroke-width:1.8}
+body.sakira-oval .sx-menu hr{border:0;border-top:1px solid #eadfc7;margin:7px 10px}
+body.sakira-oval .oval-menu-title{display:block;padding:4px 13px 8px;font:400 11px system-ui;color:#627b6b}
+body.sakira-oval .oval-admin{font:600 9px system-ui;background:#f3e0ab;padding:4px 6px;border-radius:12px;margin-left:auto}
+.oval-calendar-wrap{position:relative}.oval-calendar{position:absolute;right:0;top:calc(100% + 12px);width:295px;max-width:calc(100vw - 28px);padding:15px;background:#fffdf7;color:#064f40;border:1px solid #d3b779;border-radius:24px;box-shadow:0 12px 30px #003e3629;z-index:120}.oval-calendar[hidden]{display:none!important}.oval-calendar header{display:flex;align-items:center;justify-content:space-between;margin-bottom:12px}.oval-calendar button{border:0;background:#edf5ef;border-radius:20px;width:35px;height:35px;color:#064f40;font-size:22px;cursor:pointer}.oval-calendar strong{font-size:14px}.oval-calendar-days{display:grid;grid-template-columns:repeat(7,1fr);gap:3px;text-align:center;font:400 12px/2 system-ui}.oval-calendar-days span{padding:2px;border-radius:50%}.oval-calendar-days .is-today{background:#08624f;color:white}.oval-calendar>small{display:block;text-align:center;font-size:11px;margin-top:10px;color:#637c70}
+body.sakira-oval .sp-dashboard{padding:0!important;margin:0!important;max-width:none!important;background:transparent!important}
+.oval-welcome{display:flex;align-items:center;min-height:228px;padding:28px 48px;border:1px solid #d2b16c;border-radius:70px;background:#034c40;color:#fff7df;overflow:hidden;box-shadow:0 4px 12px #073e3612}
+.oval-welcome>div{max-width:52%;position:relative}.oval-welcome span{font:400 20px/1.4 Georgia,serif}.oval-welcome h1{font:500 clamp(48px,6vw,80px)/1.03 Georgia,serif!important;color:#efcd83!important;letter-spacing:-2px!important;margin:0 0 12px!important;padding:0 0 10px!important;position:relative;background:none!important;border:0!important;box-shadow:none!important;text-transform:none!important}.oval-welcome h1:after{content:'';position:absolute;left:0;bottom:0;width:95%;height:12px;border-bottom:2px solid #e6c472;border-radius:0 0 50% 50%}.oval-welcome p{font:400 17px/1.4 Georgia,serif;letter-spacing:1px;margin:0}
+.oval-intro{display:flex;align-items:center;gap:22px;margin:16px 0 22px;padding:18px 26px;border:1px solid #dfc891;border-radius:50px;background:#fffdf7;box-shadow:0 4px 12px #073e3609}.oval-intro-copy{flex:1;min-width:0}.oval-intro-copy h2{font:600 21px/1.3 Georgia,serif!important;margin:0 0 5px!important;color:#064f40!important}.oval-intro-copy p{font-size:13px;line-height:1.5;margin:0;color:#537465}.oval-intro-copy ul{display:flex;gap:16px;flex-wrap:wrap;padding:0;margin:12px 0 0;list-style:none;font-size:11px;color:#075344}.oval-intro-copy li:before{content:'✓';margin-right:6px;color:#9d7a28}
+.oval-conversation{display:grid;grid-template-columns:minmax(0,1fr) 64px;gap:12px;align-items:center;width:410px;max-width:100%;flex-shrink:0;min-width:0}.oval-chat-stack{display:grid;min-height:104px;align-items:center}.oval-chat{grid-area:1/1;position:relative;opacity:0;visibility:hidden;transform:translateY(5px);transition:opacity .35s,transform .35s,visibility .35s;padding:12px 17px;border:1px solid #c8a556;border-radius:28px;background:#edf5ef;color:#075344;box-shadow:0 3px 8px #073e3612}.oval-chat-female{background:linear-gradient(125deg,#086653,#02483d);color:#fff9e9}.oval-chat:after{content:'';width:12px;height:12px;position:absolute;right:-7px;top:calc(50% - 6px);background:inherit;border-right:1px solid #c8a556;border-top:1px solid #c8a556;transform:rotate(45deg)}.oval-chat p{font:400 12px/1.65 system-ui;margin:0!important}.oval-face-stack{display:grid;width:64px;height:64px}.oval-face{grid-area:1/1;width:64px;height:64px;background-image:url('../images/sakira-avatar-pair.webp');background-size:145px 72.5px;background-position:-4px -4px;border:1px solid #d4b265;border-radius:50%;opacity:0;visibility:hidden;transition:opacity .35s,visibility .35s;box-shadow:0 0 0 4px #f8f4e9}.oval-face-female{background-position:-76px -4px}.oval-chat.is-speaking,.oval-face.is-speaking{opacity:1;visibility:visible;transform:none}
+body.sakira-oval #sk-summary .sk-cards{display:grid!important;grid-template-columns:repeat(12,minmax(0,1fr))!important;gap:12px!important}
+body.sakira-oval #sk-summary .sk-cards>.sk-card{grid-column:span 4!important;border:1px solid #decb9d!important;border-radius:45px!important;padding:17px 22px!important;background:#fffdf8!important;box-shadow:0 3px 9px #073e3608!important;min-width:0!important}
+body.sakira-oval #sk-summary .sk-cards>.sk-traffic{grid-column:span 8!important;border-radius:38px!important}
+body.sakira-oval #sk-summary .sk-cards>.sk-documents-tile{grid-column:span 4!important;border-radius:38px!important}
+body.sakira-oval #sk-summary .sk-traffic-grid{display:grid!important;grid-template-columns:repeat(4,minmax(0,1fr))!important;gap:8px!important}
+body.sakira-oval #sk-summary .sk-traffic-grid>div{padding:9px!important;border-radius:20px!important;background:#eff6ef!important;border:0!important;min-width:0!important}
+body.sakira-oval #sk-summary h3{font-family:inherit!important;font-size:13px!important}
+body.sakira-oval #sk-summary .sk-sasaran-copy p,body.sakira-oval #sk-summary .sk-bkk-subtitle{display:none!important}
+body.sakira-oval #sk-summary h2{font:600 25px Georgia,serif!important;color:#064f40!important}
+body.sakira-oval #sk-summary .sk-inline-metric .sk-tile-body,body.sakira-oval #sk-summary .sk-document-total{background:transparent!important;border:0!important;padding:4px 0!important}
+body.sakira-oval #sk-summary p[data-sk-note]{display:none!important}
+body.sakira-oval #sk-summary .sk-card[data-error] p[data-sk-note]{display:block!important;color:#923b2e!important;font-size:11px!important}
+body.sakira-oval #sk-summary #sk-open{display:none!important}
+body.sakira-oval #sk-summary .sk-header-brand{display:none!important}
+body.sakira-oval .sap .sap-panel,body.sakira-oval .sp-panel{border:1px solid #decb9d!important;border-radius:32px!important;box-shadow:0 3px 9px #073e3608!important;background:#fffdf8!important;overflow:hidden}
+body.sakira-oval .sap .sap-card-band{background:#edf5ef!important;color:#064f40!important;border:0!important}
+body.sakira-oval .sap .sap-card-band h2{color:#064f40!important;font-size:17px!important}
+body.sakira-oval .sap-motion-badge,body.sakira-oval .sap-motion-control,body.sakira-oval .sp-footer{display:none!important}
+body.sakira-oval #sk-settings{border:1px solid #ccb06c!important;border-radius:30px!important;box-shadow:0 12px 35px #003e3633!important;background:#fffdf7!important;backdrop-filter:none!important;font-family:system-ui,sans-serif!important}
+body.sakira-oval #sk-settings::backdrop{background:#002f285c!important;backdrop-filter:none!important}
+body.sakira-oval #sk-settings header{background:linear-gradient(110deg,#045346,#08705b)!important;color:#fff6db;padding:18px 24px!important}
+body.sakira-oval #sk-settings header h2{color:#fff2ce!important;font:500 25px/1.3 Georgia,serif!important;margin:5px 0!important}
+body.sakira-oval #sk-settings header p{color:#e7eee5!important;font-size:12px}
+body.sakira-oval #sk-settings #sk-close{border-radius:50%!important;color:#fff3d4!important;width:36px;height:36px}
+body.sakira-oval #sk-settings .sk-source-nav{background:#fffef9!important;border-radius:24px!important;padding:10px!important}
+body.sakira-oval #sk-settings .sk-source-nav button{border-radius:25px!important;padding:11px 12px!important;min-height:40px}
+body.sakira-oval #sk-settings .sk-source-nav h3{font-size:10px!important;color:#778271!important}
+body.sakira-oval #sk-settings .sk-source-editor,body.sakira-oval #sk-settings #sk-connection-panel{border-radius:24px!important;padding:18px!important}
+body.sakira-oval #sk-settings .sk-settings-columns{grid-template-columns:230px minmax(0,1fr)!important}
+body.sakira-oval #sk-settings input:not([type=checkbox]):not([type=hidden]),body.sakira-oval #sk-settings select{border-radius:24px!important;font:400 13px/1.4 system-ui!important;min-height:40px;padding:9px 13px!important}
+body.sakira-oval #sk-settings .sk-period-toolbar{padding:10px 24px!important;gap:14px!important;align-items:center}
+body.sakira-oval #sk-settings .sk-period-toolbar small{display:none}
+body.sakira-oval #sk-settings .sk-map-grid{gap:12px!important}
+body.sakira-oval #sk-settings .sk-map-grid small{font-size:11px!important}
+body.sakira-oval #sk-settings .sk-settings-tabs button{border-radius:0!important}
+body.sakira-oval #sk-settings footer button,body.sakira-oval #sk-settings #sk-change-connection{border-radius:28px!important}
+body.sakira-oval #sk-settings .sk-connection-summary,body.sakira-oval #sk-settings .sk-source-preview,body.sakira-oval #sk-settings .sk-ready-box{border-radius:24px!important;margin-top:12px!important}
+body.sakira-oval #sk-settings footer{background:#fffdf7!important}
+body.sakira-oval #sk-settings #sk-result{font-size:12px;white-space:pre-line;max-height:160px;overflow:auto}
+body.sakira-oval .sk-panorama{display:none!important}
+body.sakira-oval .oval-toast{position:fixed;right:22px;bottom:22px;z-index:10000;max-width:min(420px,calc(100vw - 30px));background:#fffdf7;color:#075344;border:1px solid #d6bb7c;border-left:5px solid #08735b;border-radius:20px;box-shadow:0 7px 20px #003e3622;padding:14px 14px 14px 18px;display:flex;align-items:center;gap:12px;font:400 13px/1.5 system-ui}
+body.sakira-oval .oval-toast[hidden]{display:none!important}body.sakira-oval .oval-toast[data-error=true]{border-left-color:#a24635}body.sakira-oval .oval-toast button{background:transparent;border:0;font-size:21px;color:#075344;cursor:pointer;padding:4px}
+body.sakira-oval :is(.oval-utility,.sx-more,.sidebar .menu a):focus-visible{outline:3px solid #efca75!important;outline-offset:4px}
+@media(max-height:720px) and (min-width:761px){body.sakira-oval .sidebar .menu{gap:7px}body.sakira-oval .sidebar .menu a{width:46px!important;height:51px!important;min-height:51px!important;padding:10px!important}body.sakira-oval .sidebar .brand{min-height:50px;padding:0 0 7px!important}}
+@media(max-width:1100px){.oval-intro{flex-wrap:wrap;border-radius:35px}.oval-intro-copy{flex-basis:100%}.oval-conversation{margin-left:auto}.oval-welcome{padding:25px 34px}.oval-welcome>div{max-width:65%}body.sakira-oval #sk-summary .sk-traffic-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important}body.sakira-oval #sk-summary .sk-cards>.sk-traffic{grid-column:span 7!important}body.sakira-oval #sk-summary .sk-cards>.sk-documents-tile{grid-column:span 5!important}}
+@media(max-width:760px){body.sakira-oval main.content,body.sakira-oval.nav-collapsed main.content{margin-left:0!important;width:100%!important;padding:12px!important}body.sakira-oval .sidebar.unified-sidebar{transform:translateX(-120%)!important;transition:transform .22s;z-index:300}body.sakira-oval.nav-mobile-open .sidebar.unified-sidebar{transform:none!important}body.sakira-oval .sidebar-toggle{display:grid!important;position:fixed!important;left:5px!important;right:auto!important;top:110px!important;bottom:auto!important;border:1px solid #d0b06a!important;background:#065547!important;color:#fff6dc!important;border-radius:0 18px 18px 0!important;width:25px!important;height:44px!important;z-index:301}body.sakira-oval.nav-mobile-open .sidebar-toggle{left:98px!important}body.sakira-oval .sakira-gold-topbar{min-height:65px;padding:10px 15px!important;gap:8px}.gold-page-heading strong{font-size:24px!important}body.sakira-oval .gold-home-icon{display:none}body.sakira-oval .gold-page-heading small{font-size:9px!important;letter-spacing:1.5px}body.sakira-oval .gold-topbar-actions{gap:7px}body.sakira-oval .oval-utility,body.sakira-oval .sx-more{width:40px!important;height:44px!important}.oval-welcome{min-height:190px;border-radius:42px;padding:22px 28px;background-position:58% center}.oval-welcome>div{max-width:80%}.oval-welcome span{font-size:17px}.oval-welcome h1{font-size:56px!important}.oval-welcome p{font-size:13px}.oval-intro{padding:18px;border-radius:30px}.oval-intro-copy h2{font-size:19px!important}.oval-intro-copy ul{gap:10px}.oval-conversation{width:100%;grid-template-columns:minmax(0,1fr) 56px;gap:10px}.oval-face-stack,.oval-face{width:56px;height:56px}.oval-face{background-size:127px 63.5px;background-position:-3px -3px}.oval-face-female{background-position:-66.5px -3px}.oval-chat-stack{min-height:128px}.oval-chat p{font-size:12px}body.sakira-oval #sk-summary .sk-cards>.sk-card{grid-column:span 12!important;padding:16px 20px!important}body.sakira-oval #sk-summary .sk-cards>.sk-traffic,body.sakira-oval #sk-summary .sk-cards>.sk-documents-tile{grid-column:span 12!important}body.sakira-oval #sk-settings .sk-settings-columns{grid-template-columns:1fr!important}body.sakira-oval #sk-settings .sk-source-nav{display:flex!important;overflow:auto;gap:6px}body.sakira-oval #sk-settings .sk-source-nav h3{display:none}body.sakira-oval #sk-settings .sk-source-nav button{width:auto;flex:none}body.sakira-oval #sk-settings header h2{font-size:20px!important}body.sakira-oval #sk-settings .sk-period-toolbar{padding:10px 16px!important}body.sakira-oval #sk-settings .sk-period-toolbar select{min-width:82px!important}body.sakira-oval #sk-settings .sk-dialog-body{padding:12px 14px!important}body.sakira-oval #sk-settings footer{padding:12px 14px!important;gap:8px;flex-wrap:wrap}body.sakira-oval #sk-settings footer>div{margin-left:auto}.oval-calendar{right:-50px}body.sakira-oval .sx-menu{min-width:270px!important}}
+@media(prefers-reduced-motion:reduce){body.sakira-oval *,body.sakira-oval *:before,body.sakira-oval *:after{scroll-behavior:auto!important;animation:none!important;transition:none!important}}
+@media print{body.sakira-oval .sidebar,body.sakira-oval .sidebar-toggle,body.sakira-oval .sx-tools,body.sakira-oval .gold-topbar-actions,body.sakira-oval .oval-toast,.oval-nav-tooltip{display:none!important}body.sakira-oval main.content{margin:0!important;width:100%!important;padding:0!important}.oval-chat{opacity:0!important;visibility:hidden!important}.oval-chat.is-speaking{opacity:1!important;visibility:visible!important}}
+/* Override older ID-based sidebar and dashboard typography rules. */
+body.sakira-oval #sakira-sidebar.unified-sidebar{border-radius:48px!important;background:linear-gradient(150deg,#08735c,#034d40 38%,#023d34)!important;border:1px solid #c9a65c!important;box-shadow:0 5px 16px #003e361a!important}
+body.sakira-oval #sakira-sidebar.unified-sidebar:before{content:''!important;position:absolute!important;inset:62% 0 40px!important;background:url('../images/sakira-sasirangan-gold.webp') center/160px auto!important;opacity:.16!important;border-radius:0!important;pointer-events:none!important;z-index:0!important}
+body.sakira-oval #sakira-sidebar.unified-sidebar>*{position:relative;z-index:1}
+body.sakira-oval #sakira-sidebar.unified-sidebar .menu li a{border-radius:50%!important;background:#013c344d!important;color:#fffbed!important;border:1px solid #d3b76c66!important;height:64px!important;min-height:64px!important}
+body.sakira-oval #sakira-sidebar.unified-sidebar .menu li a.active{background:linear-gradient(140deg,#43ac89,#087057)!important;border-color:#edcd7b!important;color:#fffbed!important;box-shadow:0 0 0 3px #cda44f14!important}
+body.sakira-oval #sakira-sidebar.unified-sidebar .menu li a:before,body.sakira-oval #sakira-sidebar.unified-sidebar .menu li a:after{display:none!important}
+body.sakira-oval #sakira-sidebar.unified-sidebar .menu li a:hover{background:#128367!important}
+body.sakira-oval .sp-dashboard .oval-welcome h1{font:500 clamp(48px,6vw,80px)/1.03 Georgia,serif!important;letter-spacing:-2px!important}
+body.sakira-oval #sk-settings footer #sk-test{flex:0 0 auto!important;width:auto!important;max-width:none!important;padding:11px 18px!important}
+body.sakira-oval #sk-settings footer #sk-save{min-width:180px;white-space:nowrap}
+body.sakira-oval #sk-settings footer>div{flex:0 0 auto!important}
+body.sakira-oval #sk-settings footer{flex-wrap:wrap!important}
+body.sakira-oval #sk-settings footer button{min-height:43px}
+body.sakira-oval #sk-summary.sk-horizontal .sk-toolbar.sk-header-refined:not(.sk-toolbar-ivory){background:transparent!important;border:0!important;border-radius:0!important;box-shadow:none!important;padding:0 5px 10px!important;margin-bottom:5px!important}
+body.sakira-oval #sk-summary.sk-horizontal .sk-toolbar.sk-header-refined:before,body.sakira-oval #sk-summary.sk-horizontal .sk-toolbar.sk-header-refined:after{display:none!important}
+body.sakira-oval #sk-summary.sk-horizontal #sk-status{font-size:11px!important}
+body.sakira-oval .sakira-gold-topbar.oval-topbar:before{background:url('../images/sakira-sasirangan-gold.webp') right center/220px auto!important;opacity:.16!important}
+body.sakira-oval .sakira-gold-topbar.oval-topbar:after{content:'';position:absolute;right:0;top:0;width:30%;height:100%;border-top:1px solid #d4b168;border-radius:50% 50% 0 0;pointer-events:none}
+body.sakira-oval .sp-app-grid a{min-width:0!important}body.sakira-oval .sp-app-grid a div{min-width:0!important}body.sakira-oval .sp-app-grid a img{max-width:66px!important;width:27%!important;height:66px!important;object-fit:cover}
+body.sakira-oval #sk-settings .sk-connection-summary{flex-wrap:wrap;gap:10px}
+body.sakira-oval #sk-settings .sk-connection-summary>div{min-width:0}
+body.sakira-oval .sx-dialog::backdrop{backdrop-filter:none!important}
+@media(max-height:720px) and (min-width:761px){body.sakira-oval #sakira-sidebar.unified-sidebar .menu li a{height:51px!important;min-height:51px!important}}
+@media(max-width:760px){body.sakira-oval .sp-dashboard .oval-welcome h1{font-size:56px!important}body.sakira-oval #sk-settings footer{justify-content:flex-end!important}body.sakira-oval #sk-settings footer #sk-save{min-width:140px}body.sakira-oval #sk-settings footer #sk-test{padding:10px 13px!important}body.sakira-oval #sk-settings footer>div{gap:6px!important}body.sakira-oval .sp-app-grid a{padding:12px!important}body.sakira-oval .sp-app-grid a img{max-width:40px!important;height:48px!important}}
+
+/* Pemetaan data berderet — 25 Oktober 2026 */
+body.sakira-oval #sk-settings{width:min(1440px,calc(100vw - 32px))!important;max-width:calc(100vw - 32px)!important}
+body.sakira-oval #sk-settings .sk-settings-columns{grid-template-columns:190px minmax(0,1fr)!important}
+body.sakira-oval #sk-settings fieldset[data-sk-mapping]:not([hidden]){display:grid!important;grid-template-columns:1.2fr .85fr 1fr .85fr 1.4fr;gap:16px 12px;min-width:0}
+body.sakira-oval #sk-settings fieldset[data-sk-mapping]>legend,body.sakira-oval #sk-settings .sk-seven-help{grid-column:1/-1}
+body.sakira-oval #sk-settings fieldset[data-sk-mapping] .sk-advanced,body.sakira-oval #sk-settings fieldset[data-sk-mapping] .sk-map-grid{display:contents!important}
+body.sakira-oval #sk-settings fieldset[data-sk-mapping] .sk-advanced>summary{display:none!important}
+body.sakira-oval #sk-settings fieldset[data-sk-mapping] label:not(legend label){display:flex;flex-direction:column;gap:8px;min-width:0;margin:0!important;font-size:12px}
+body.sakira-oval #sk-settings fieldset[data-sk-mapping] input:not([type=checkbox]),body.sakira-oval #sk-settings fieldset[data-sk-mapping] select{width:100%!important;min-width:0;box-sizing:border-box}
+@media(max-width:1100px){body.sakira-oval #sk-settings fieldset[data-sk-mapping]:not([hidden]){grid-template-columns:repeat(2,minmax(0,1fr))!important}}
+@media(max-width:760px){body.sakira-oval #sk-settings .sk-settings-columns{grid-template-columns:1fr!important}}
+@media(max-width:520px){body.sakira-oval #sk-settings fieldset[data-sk-mapping]:not([hidden]){grid-template-columns:1fr!important}}
+
+/* Identitas banner: kantor BKK asli. Animasi hanya pada foto. */
+body.sakira-oval .oval-welcome{position:relative;isolation:isolate;background:#034c40!important}
+body.sakira-oval .oval-welcome::before{content:'';position:absolute;inset:-3%;z-index:-2;pointer-events:none;background:url('../images/bkk-kantor-tanpa-orang.jpg') center 45%/cover no-repeat;transform-origin:center;animation:sakira-office-pan 18s ease-in-out infinite alternate;will-change:transform}
+body.sakira-oval .oval-welcome::after{content:'';position:absolute;inset:0;z-index:-1;pointer-events:none;background:linear-gradient(90deg,#003e36f7 0%,#004b40e6 29%,#004b4073 53%,#004b4010 85%);height:auto;border:0}
+body.sakira-oval .oval-welcome>div{z-index:1}
+@keyframes sakira-office-pan{from{transform:translateX(-.6%) scale(1.015)}to{transform:translateX(.6%) scale(1.055)}}
+@media(max-width:760px){body.sakira-oval .oval-welcome::before{background-position:56% center}body.sakira-oval .oval-welcome::after{background:linear-gradient(90deg,#003e36f5,#004b40b3 60%,#004b4040)}}
+@media(prefers-reduced-motion:reduce){body.sakira-oval .oval-welcome::before{animation:none;will-change:auto}}
+
+/* Satu banner kantor dengan percakapan di kanan. */
+body.sakira-oval .oval-welcome-unified{gap:32px;justify-content:space-between;margin-bottom:18px;min-height:230px}
+body.sakira-oval .oval-welcome-unified>.oval-welcome-copy{max-width:52%;flex:1;min-width:0}
+body.sakira-oval .oval-welcome-unified>.oval-conversation{max-width:420px;width:38%;flex:0 1 420px;z-index:1;margin:0;align-self:center}
+body.sakira-oval .oval-welcome-unified .oval-welcome-copy>span{font:500 18px/1.5 'Segoe UI',Arial,sans-serif;letter-spacing:.2px;color:#fffaec}
+body.sakira-oval .sp-dashboard .oval-welcome-unified h1{font:600 clamp(48px,5.4vw,76px)/1.08 Georgia,serif!important;letter-spacing:-1.5px!important;color:#f6d58c!important;text-shadow:0 1px 2px #00382c80}
+body.sakira-oval .oval-welcome-unified .oval-welcome-copy>p{font:500 14px/1.6 'Segoe UI',Arial,sans-serif;letter-spacing:.5px;color:#fffaec}
+body.sakira-oval .oval-welcome-unified .oval-chat{background:#fffdf4;color:#064d40;border-color:#d2b16c;box-shadow:0 4px 12px #003a332b}
+body.sakira-oval .oval-welcome-unified .oval-chat-female{background:#075747;color:#fffdf4}
+body.sakira-oval .oval-welcome-unified .oval-chat p{font:500 13px/1.65 'Segoe UI',Arial,sans-serif!important;letter-spacing:.1px;margin:0!important}
+body.sakira-oval .oval-welcome-unified .oval-face{box-shadow:0 0 0 4px #fff5dcdd}
+@media(max-width:900px){body.sakira-oval .oval-welcome-unified{gap:22px;padding:24px 28px}body.sakira-oval .oval-welcome-unified>.oval-conversation{width:44%}}
+@media(max-width:600px){body.sakira-oval .oval-welcome-unified{flex-direction:column;align-items:stretch;gap:14px;border-radius:36px;padding:24px;min-height:0}body.sakira-oval .oval-welcome-unified>.oval-welcome-copy{max-width:100%;flex:auto}body.sakira-oval .oval-welcome-unified>.oval-conversation{width:100%;max-width:100%;flex:auto;margin:0;align-self:stretch}body.sakira-oval .oval-welcome-unified .oval-chat-stack{min-height:110px}body.sakira-oval .sp-dashboard .oval-welcome-unified h1{font-size:54px!important}body.sakira-oval .oval-welcome-unified::after{background:linear-gradient(90deg,#003e36f0,#004b40aa)}}
+
+/* Tulisan pengantar tetap utuh dalam banner, tanpa kotak terpisah. */
+body.sakira-oval .oval-welcome-unified{min-height:285px}
+body.sakira-oval .oval-welcome-unified .oval-banner-benefits{margin-top:16px;max-width:100%;background:none;border:0;box-shadow:none;padding:0}
+body.sakira-oval .sp-dashboard .oval-banner-benefits h2{font:600 21px/1.35 Georgia,serif!important;color:#f5d694!important;margin:0 0 5px!important;letter-spacing:0}
+body.sakira-oval .oval-banner-benefits p{font:400 13px/1.6 'Segoe UI',Arial,sans-serif!important;color:#fffbed;margin:0 0 9px!important;letter-spacing:.1px}
+body.sakira-oval .oval-banner-benefits ul{display:flex;flex-wrap:wrap;gap:7px 18px;list-style:none;margin:0;padding:0;color:#fffbed}
+body.sakira-oval .oval-banner-benefits li{font:500 12px/1.5 'Segoe UI',Arial,sans-serif;letter-spacing:.1px}
+body.sakira-oval .oval-banner-benefits li::before{content:'✓';color:#f5d694;margin-right:6px}
+body.sakira-oval .sp-dashboard .oval-welcome-unified h1{width:fit-content;max-width:100%}
+@media(max-width:600px){body.sakira-oval .oval-welcome-unified{min-height:0}body.sakira-oval .sp-dashboard .oval-banner-benefits h2{font-size:19px!important}body.sakira-oval .oval-banner-benefits ul{gap:6px 13px}}
+
+/* Desain disetujui: Sasirangan, avatar kanan bawah, balon diagonal. */
+body.sakira-oval .oval-welcome-diagonal{min-height:320px;padding:30px 36px 30px 92px;gap:30px;border-color:#cfb474;border-radius:62px}
+body.sakira-oval .oval-welcome-diagonal>.oval-banner-ornament{position:absolute;left:-12px;top:0;bottom:0;width:78px;max-width:none;pointer-events:none;z-index:0;background:url('../images/sakira-banner-ornament-v2.webp') left center/300% 100% no-repeat;opacity:.7}
+body.sakira-oval .oval-welcome-diagonal>.oval-welcome-copy{max-width:59%}
+body.sakira-oval .oval-welcome-diagonal .oval-banner-benefits{margin-top:19px}
+body.sakira-oval .oval-welcome-diagonal .oval-banner-benefits h2{font-size:23px!important}
+body.sakira-oval .oval-welcome-diagonal .oval-banner-benefits li{display:flex;align-items:center;gap:7px}
+body.sakira-oval .oval-welcome-diagonal .oval-banner-benefits li::before{display:inline-grid;place-items:center;width:20px;height:20px;border:1px solid #e2c276;border-radius:50%;margin:0;flex-shrink:0}
+body.sakira-oval .oval-welcome-diagonal>.oval-conversation{width:36%;max-width:380px;flex:0 1 380px;display:grid;grid-template-columns:minmax(0,1fr) 66px;grid-template-rows:minmax(100px,auto) 66px;gap:3px 0;min-height:182px;align-self:flex-end;margin:0 0 -5px;transform:none}
+body.sakira-oval .oval-welcome-diagonal .oval-chat-stack{grid-column:1/-1;grid-row:1;min-height:105px;margin-right:28px;align-items:end;padding:0 0 13px}
+body.sakira-oval .oval-welcome-diagonal .oval-chat{border-radius:29px;padding:15px 18px;transform:rotate(-5deg) translateY(5px);transform-origin:90% 100%;background:#064f42;color:#fffbed;border:1px solid #d6b96f;box-shadow:0 5px 12px #002e3540}
+body.sakira-oval .oval-welcome-diagonal .oval-chat.is-speaking{transform:rotate(-5deg) translateY(0)}
+body.sakira-oval .oval-welcome-diagonal .oval-chat::after{top:auto;right:8px;bottom:-22px;width:30px;height:24px;background:#d6b96f;clip-path:polygon(0 0,45% 0,100% 100%);transform:none;border:0}
+body.sakira-oval .oval-welcome-diagonal .oval-face-stack{grid-column:2;grid-row:2;align-self:end;justify-self:end;width:64px;height:64px}
+body.sakira-oval .oval-welcome-diagonal .oval-face{width:64px;height:64px;background-size:145px 72.5px;background-position:-4px -4px;border:2px solid #d6b96f;box-shadow:0 0 0 4px #fff5dce6}
+body.sakira-oval .oval-welcome-diagonal .oval-face-female{background-position:-76px -4px}
+@media(max-width:1100px){body.sakira-oval .oval-welcome-diagonal{padding-left:70px;gap:22px}body.sakira-oval .oval-welcome-diagonal>.oval-banner-ornament{width:58px}body.sakira-oval .oval-welcome-diagonal>.oval-conversation{width:40%}}
+@media(max-width:700px){body.sakira-oval .oval-welcome-diagonal{flex-direction:column;align-items:stretch;min-height:0;padding:25px 26px 25px 58px;border-radius:36px;gap:18px}body.sakira-oval .oval-welcome-diagonal>.oval-welcome-copy{max-width:100%}body.sakira-oval .oval-welcome-diagonal>.oval-conversation{width:100%;max-width:380px;flex:auto;align-self:flex-end;min-height:180px;margin:0}body.sakira-oval .oval-welcome-diagonal>.oval-banner-ornament{width:48px;opacity:.5}body.sakira-oval .oval-welcome-diagonal .oval-banner-benefits h2{font-size:20px!important}body.sakira-oval .oval-welcome-diagonal .oval-chat p{font-size:12px!important}}
+@media(prefers-reduced-motion:reduce){body.sakira-oval .oval-welcome-diagonal .oval-chat{transition:none}}
+
+/* Ringkasan emerald–gold sesuai desain disetujui, 25 Oktober. */
+body.sakira-oval #sk-summary{font-family:'Segoe UI',Arial,sans-serif!important}
+body.sakira-oval #sk-summary .sk-cards{gap:14px!important}
+body.sakira-oval #sk-summary .sk-cards>.sk-card{border-radius:25px!important;border-color:#cba84e!important;box-shadow:0 4px 12px #073e360c!important;position:relative;isolation:isolate}
+body.sakira-oval #sk-summary .sk-cards>.sk-card:nth-child(1),body.sakira-oval #sk-summary .sk-cards>.sk-documents-tile{background:linear-gradient(115deg,#065c4a,#003e36)!important;color:#fffdf0!important}
+body.sakira-oval #sk-summary .sk-cards>.sk-card:nth-child(2){background:linear-gradient(115deg,#078783,#005249)!important;color:#fffdf0!important}
+body.sakira-oval #sk-summary .sk-cards>.sk-card:nth-child(3){background:linear-gradient(115deg,#075c70,#002d41)!important;color:#fffdf0!important}
+body.sakira-oval #sk-summary .sk-cards>.sk-card:not(.sk-traffic)::after{content:'';position:absolute;inset:0 0 0 auto;width:64px;border-radius:0 25px 25px 0;background:url('../images/sakira-summary-ornament.webp') right center/cover no-repeat;opacity:.23;pointer-events:none;z-index:-1}
+body.sakira-oval #sk-summary .sk-cards>.sk-card:not(.sk-traffic) h3,body.sakira-oval #sk-summary .sk-cards>.sk-card:not(.sk-traffic) [data-sk-value],body.sakira-oval #sk-summary .sk-cards>.sk-card:not(.sk-traffic) [data-sk-unit],body.sakira-oval #sk-summary .sk-detail-link{color:#fffdf0!important}
+body.sakira-oval #sk-summary .sk-sasaran-value{background:#004f44!important;color:#f3d78f!important;border:1px solid #cba84e!important;border-radius:13px!important;padding:8px 12px!important;font-size:32px!important}
+body.sakira-oval #sk-summary .sk-icon{color:#edcb78!important;background:transparent!important}
+body.sakira-oval #sk-summary .sk-traffic .sk-icon,body.sakira-oval #sk-summary .sk-traffic h4 svg{color:#b58a20!important}
+body.sakira-oval #sk-summary .sk-traffic-grid>div{border-radius:16px!important;padding:12px!important;background:#e6f5ec!important}
+body.sakira-oval #sk-summary .sk-traffic-grid>div:nth-child(2){background:#e1f1fd!important}
+body.sakira-oval #sk-summary .sk-traffic-grid>div:nth-child(3){background:#fbf1d8!important}
+body.sakira-oval #sk-summary .sk-traffic-grid>div:nth-child(4){background:#e7f3df!important}
+body.sakira-oval #sk-summary .sk-traffic-grid h4{color:#073e36!important;font:600 12px/1.4 'Segoe UI',Arial,sans-serif!important;min-height:24px}
+body.sakira-oval #sk-summary [data-sk-unit=traffic_people]{display:none!important}
+body.sakira-oval #sk-summary .sk-traffic-grid strong{font:700 clamp(21px,2vw,30px)/1.25 Georgia,serif!important;color:#063f3b!important;font-variant-numeric:tabular-nums;letter-spacing:-.4px;white-space:normal;overflow-wrap:anywhere}
+body.sakira-oval #sk-summary .sk-tile-body strong{font:700 clamp(25px,2.6vw,36px)/1.2 Georgia,serif!important;font-variant-numeric:tabular-nums;letter-spacing:-.5px}
+body.sakira-oval #sk-summary .sk-document-total strong{font:700 44px/1.2 Georgia,serif!important}
+body.sakira-oval #sk-summary .sk-card[data-error]:not(.sk-traffic) p[data-sk-note]{color:#ffe4bd!important}
+body.sakira-oval .sap .sap-panel{border-radius:25px!important;border-color:#cba84e!important}
+body.sakira-oval .sap .sap-card-band{position:relative;isolation:isolate;background:linear-gradient(110deg,#075e4e,#003f37)!important;color:#fffdf0!important;padding:16px 20px!important;min-height:60px;display:flex;align-items:center;gap:12px}
+body.sakira-oval .sap .sap-card-band::after{content:'';position:absolute;inset:0 0 0 auto;width:65px;background:url('../images/sakira-summary-ornament.webp') right center/cover no-repeat;opacity:.3;pointer-events:none;z-index:-1}
+body.sakira-oval .sap .sap-card-band h2{color:#fffdf0!important;font:600 18px/1.4 Georgia,serif!important;margin:0!important}
+body.sakira-oval .sap .sap-card-band>span:first-child{color:#efcf82;display:flex;flex-shrink:0}
+body.sakira-oval .sap .sap-card-band svg{width:25px;height:25px}
+body.sakira-oval .sap .sap-grid{align-items:stretch!important;gap:16px}
+body.sakira-oval .sap .sap-recap-compact{align-self:stretch!important}
+body.sakira-oval .sap .sap-stats span{border-color:#b6d9ce!important;background:#f4faf6!important;color:#124c45!important}
+body.sakira-oval .sap .sap-stats b{color:#064f40!important}
+body.sakira-oval .sap .sap-goal{color:#335d61!important}
+@media(max-width:1100px){body.sakira-oval #sk-summary .sk-traffic-grid strong{font-size:27px!important}}
+@media(max-width:760px){body.sakira-oval #sk-summary .sk-cards>.sk-card{border-radius:24px!important}body.sakira-oval #sk-summary .sk-traffic-grid strong{font-size:25px!important}body.sakira-oval #sk-summary h3{font-size:13px!important}body.sakira-oval .sap .sap-card-band{padding:14px 16px!important}body.sakira-oval .sap .sap-card-band h2{font-size:17px!important}}
+
+/* Panel grafik sejajar dengan isi rekap lebih ringkas. */
+body.sakira-oval .sap .sap-grid{align-items:stretch!important;grid-template-columns:repeat(2,minmax(0,1fr))!important}
+body.sakira-oval .sap .sap-grid>.sap-panel{min-width:0;min-height:0!important;margin-bottom:0!important}
+body.sakira-oval .sap .sap-grid>.sap-recap-compact{display:grid!important;grid-template-columns:minmax(110px,.8fr) minmax(0,1.2fr);grid-template-rows:auto auto auto 1fr;padding-bottom:12px!important}
+body.sakira-oval .sap .sap-recap-compact>.sap-card-band,body.sakira-oval .sap .sap-recap-compact>.sap-eyebrow,body.sakira-oval .sap .sap-recap-compact>.sap-goal{grid-column:1/-1}
+body.sakira-oval .sap .sap-recap-compact>.sap-stats{grid-column:1;grid-row:4;display:grid!important;grid-template-columns:1fr!important;align-content:center;gap:8px!important;margin:8px 10px 8px 18px!important}
+body.sakira-oval .sap .sap-recap-compact>.sap-stats span{padding:9px 5px!important;font-size:11px!important}
+body.sakira-oval .sap .sap-recap-compact>.sap-stats b{font-size:25px!important}
+body.sakira-oval .sap .sap-recap-compact>.sap-donut-wrap{grid-column:2;grid-row:4;align-self:center;padding:4px 12px 4px 0!important;margin:0!important}
+body.sakira-oval .sap .sap-recap-compact #dash-donut{max-width:260px!important;width:100%!important}
+body.sakira-oval .sap .sap-grid>.sap-panel:not(.sap-recap-compact){display:flex;flex-direction:column}
+body.sakira-oval .sap .sap-grid>.sap-panel>.sap-card-band{flex-shrink:0}
+body.sakira-oval .sap .sap-grid>.sap-panel>.sap-scroll{flex:1;display:flex;align-items:center;min-height:0!important;padding:10px 12px!important}
+body.sakira-oval .sap #dash-line{width:100%;min-width:0}
+body.sakira-oval .sap #dash-line svg{display:block;width:100%;height:auto}
+@media(max-width:900px){body.sakira-oval .sap .sap-grid{grid-template-columns:1fr!important}}
+@media(max-width:400px){body.sakira-oval .sap .sap-grid>.sap-recap-compact{grid-template-columns:minmax(85px,.75fr) minmax(0,1.25fr)}body.sakira-oval .sap .sap-recap-compact>.sap-stats{margin-left:12px!important;margin-right:5px!important}body.sakira-oval .sap .sap-recap-compact>.sap-stats span{font-size:10px!important}}
+
+body.sakira-oval .sap .sap-grid>.sap-panel>.sap-scroll{width:100%!important;max-width:none!important;margin:0!important;box-sizing:border-box}
+body.sakira-oval .sap #dash-line svg{min-width:0!important;max-width:100%!important}
+@media(max-width:600px){body.sakira-oval .sap #dash-line{min-width:500px}body.sakira-oval .sap .sap-grid>.sap-panel>.sap-scroll{overflow-x:auto;display:block}}
+/* Rekap hijau–emas: ikon, legenda dan capaian pada pita bawah. */
+body.sakira-oval .sap .sap-grid>.sap-recap-compact{grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);grid-template-rows:auto auto auto 1fr auto;padding-bottom:12px!important}
+body.sakira-oval .sap .sap-recap-compact>.sap-recap-rows{gap:9px!important;margin:10px 8px 12px 16px!important}
+body.sakira-oval .sap .sap-recap-rows>span{display:grid!important;grid-template-columns:43px minmax(0,1fr) auto;align-items:center;gap:9px;padding:13px 10px!important;position:relative;isolation:isolate;overflow:hidden;border:1px solid #cba84e!important;border-radius:15px!important;background:linear-gradient(110deg,#07604b,#003f35)!important;color:#fffdf0!important;text-align:left!important;min-height:70px}
+body.sakira-oval .sap .sap-recap-rows>span:nth-child(2){background:linear-gradient(110deg,#16784f,#075b3d)!important}
+body.sakira-oval .sap .sap-recap-rows>span:nth-child(3){background:linear-gradient(110deg,#fff4cc,#f5df9d)!important;color:#06473b!important}
+body.sakira-oval .sap .sap-recap-rows>span::after{content:'';position:absolute;right:0;inset-block:0;width:40px;background:url('../images/sakira-summary-ornament.webp') right center/cover;opacity:.22;z-index:-1;pointer-events:none}
+body.sakira-oval .sap .sap-recap-rows i{width:42px;height:42px;display:flex;align-items:center;justify-content:center;border-radius:50%;background:#ffffff1c;color:#efce77;gap:0}
+body.sakira-oval .sap .sap-recap-rows i svg{width:25px;height:25px;flex-shrink:0}
+body.sakira-oval .sap .sap-recap-rows>span:first-child i svg{width:20px;height:20px}
+body.sakira-oval .sap .sap-recap-rows>span:nth-child(3) i{color:#9c7018;background:#fffcf0cc}
+body.sakira-oval .sap .sap-recap-rows em{font:500 12px/1.45 'Segoe UI',Arial,sans-serif;color:inherit;overflow-wrap:normal}
+body.sakira-oval .sap .sap-recap-rows>span b{font:700 29px/1.1 'Segoe UI',Arial,sans-serif;color:inherit!important;margin:0!important;min-width:18px;text-align:right}
+body.sakira-oval .sap .sap-recap-compact>.sap-donut-wrap{padding:6px 14px 6px 4px!important}
+body.sakira-oval .sap .sap-recap-legend{padding:0 6px}
+body.sakira-oval .sap .sap-recap-legend p{display:grid;grid-template-columns:9px minmax(0,1fr) auto;gap:7px;align-items:center;margin:5px 0!important;font:400 11px/1.5 'Segoe UI',Arial,sans-serif;color:#154b45}
+body.sakira-oval .sap .sap-recap-legend i{width:9px;height:9px;border-radius:50%;background:#00836e}
+body.sakira-oval .sap .sap-recap-legend p:nth-child(2) i{background:#d0a03b}
+body.sakira-oval .sap .sap-recap-legend b{font-size:13px}
+body.sakira-oval .sap .sap-recap-total{grid-column:1/-1;grid-row:5;display:flex;align-items:center;gap:11px;margin:5px 14px 0;padding:13px 16px;border:1px solid #cba84e;border-radius:16px;background:linear-gradient(110deg,#075c4c,#003e36);color:#fffbea;position:relative;isolation:isolate;overflow:hidden}
+body.sakira-oval .sap .sap-recap-total::after{content:'';position:absolute;inset:0 0 0 auto;width:48px;background:url('../images/sakira-summary-ornament.webp') right center/cover;opacity:.25;z-index:-1;pointer-events:none}
+body.sakira-oval .sap .sap-recap-total svg{width:23px;height:23px;color:#efce77;flex-shrink:0}
+body.sakira-oval .sap .sap-recap-total>span{font:500 12px/1.4 'Segoe UI',Arial,sans-serif}
+body.sakira-oval .sap .sap-recap-total strong{margin-left:auto;color:#efce77;font:600 29px/1.15 Georgia,serif;white-space:nowrap}
+@media(max-width:1100px) and (min-width:901px){body.sakira-oval .sap .sap-recap-rows>span{grid-template-columns:30px minmax(0,1fr) auto;gap:6px;padding:10px 7px!important}body.sakira-oval .sap .sap-recap-rows i{width:30px;height:30px}body.sakira-oval .sap .sap-recap-rows em{font-size:11px}}
+@media(max-width:600px){body.sakira-oval .sap .sap-grid>.sap-recap-compact{grid-template-columns:1fr!important;grid-template-rows:auto auto auto auto auto auto}body.sakira-oval .sap .sap-recap-compact>.sap-recap-rows{grid-row:4;grid-column:1;display:grid!important;grid-template-columns:1fr!important;margin:8px 14px!important}body.sakira-oval .sap .sap-recap-rows>span{min-height:58px;grid-template-columns:38px minmax(0,1fr) auto;padding:9px 12px!important}body.sakira-oval .sap .sap-recap-rows i{width:36px;height:36px}body.sakira-oval .sap .sap-recap-compact>.sap-donut-wrap{grid-column:1;grid-row:5;max-width:260px;width:100%;justify-self:center;padding:8px 10px!important}body.sakira-oval .sap .sap-recap-total{grid-row:6;padding:12px;gap:7px}body.sakira-oval .sap .sap-recap-total strong{font-size:25px}body.sakira-oval .sap .sap-recap-total>span{font-size:11px}}
+/* Dukungan Manajemen dan akses aplikasi: emerald–gold. */
+body.sakira-oval .sap .sap-management>.sap-card-band{display:flex!important;justify-content:flex-start!important;gap:12px!important;min-height:60px;padding:15px 20px!important}
+body.sakira-oval .sap .sap-management>.sap-card-band>span:first-child{width:26px!important;margin:0!important;flex:0 0 26px!important;justify-content:center}
+body.sakira-oval .sap .sap-management>.sap-card-band h2{margin:0!important;text-align:left!important;flex:0 1 auto!important;letter-spacing:0!important}
+body.sakira-oval .sap .sap-management>.sap-eyebrow{display:block;margin:18px 24px 6px!important;font-size:10px!important;letter-spacing:1.3px;color:#a47620}
+body.sakira-oval .sap .sap-management>.sap-goal{margin:0 24px 6px!important;font:500 13px/1.6 'Segoe UI',Arial,sans-serif!important}
+body.sakira-oval .sap .sap-management>.sap-help{margin:0 24px 12px!important;font:400 11px/1.5 'Segoe UI',Arial,sans-serif!important;color:#56736a}
+body.sakira-oval .sap .sap-management>.sap-scroll{width:100%!important;max-width:none!important;margin:0!important;padding:0 20px!important;box-sizing:border-box}
+body.sakira-oval .sap .sap-management #dash-lollipop{width:100%}
+body.sakira-oval .sap .sap-management #dash-lollipop svg{width:100%!important;max-width:100%!important;height:auto;min-width:880px!important}
+body.sakira-oval .oval-management-footer{padding:4px 20px 17px;display:flex;justify-content:flex-end}
+body.sakira-oval .oval-management-footer .cg-dashboard-link{display:inline-flex;align-items:center;padding:9px 15px;border:1px solid #368b72;border-radius:22px;color:#075c49!important;background:#fbfff9;font:500 12px/1.5 'Segoe UI',Arial,sans-serif;text-decoration:none;margin:0!important}
+body.sakira-oval .oval-apps-refined{padding:20px!important;margin-top:20px!important}
+body.sakira-oval .oval-apps-refined>h2{font:600 24px/1.35 Georgia,serif!important;color:#064d40!important;margin:0 0 14px!important}
+body.sakira-oval .oval-apps-refined .sp-app-grid{display:grid!important;grid-template-columns:repeat(5,minmax(0,1fr))!important;gap:12px!important}
+body.sakira-oval .oval-apps-refined .sp-app-grid>a{display:flex!important;align-items:center;gap:11px;padding:19px 14px!important;min-height:112px;border:1px solid #c5a44f!important;border-radius:17px!important;background:linear-gradient(115deg,#086451,#003e36)!important;position:relative;isolation:isolate;overflow:hidden;color:#fffbed!important;box-shadow:0 3px 9px #003f3517!important;text-decoration:none;transition:transform .2s,box-shadow .2s}
+body.sakira-oval .oval-apps-refined .sp-app-grid>a::after{content:'';position:absolute;right:0;bottom:0;width:50px;height:70px;background:url('../images/sakira-summary-ornament.webp') right bottom/cover;opacity:.3;z-index:-1;pointer-events:none}
+body.sakira-oval .oval-apps-refined .sp-app-grid>a:hover{transform:translateY(-3px);box-shadow:0 7px 15px #003f3520!important}
+body.sakira-oval .oval-apps-refined .sp-app-grid>a:focus-visible{outline:3px solid #d1b05c;outline-offset:3px}
+body.sakira-oval .oval-apps-refined .sp-app-grid h3{font:600 13px/1.4 'Segoe UI',Arial,sans-serif!important;color:#fffbed!important;margin:0 0 5px!important}
+body.sakira-oval .oval-apps-refined .sp-app-grid p{font:400 11px/1.5 'Segoe UI',Arial,sans-serif!important;color:#e5f0df!important;margin:0!important}
+body.sakira-oval .oval-app-icon{display:grid;place-items:center;width:43px;height:51px;flex:0 0 43px;border:1px solid #d1b05c;border-radius:12px;background:#ffffff08;color:#efcf7f}
+body.sakira-oval .oval-app-icon svg{width:28px;height:28px}
+body.sakira-oval .oval-apps-refined .oval-app-external{position:absolute!important;top:6px!important;right:9px!important;bottom:auto!important;color:#efcf7f!important;font:500 17px/1 Arial,sans-serif}
+@media(max-width:1200px){body.sakira-oval .oval-apps-refined .sp-app-grid{grid-template-columns:repeat(3,minmax(0,1fr))!important}}
+@media(max-width:760px){body.sakira-oval .oval-apps-refined .sp-app-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important}body.sakira-oval .oval-apps-refined{padding:15px!important}body.sakira-oval .oval-apps-refined .sp-app-grid>a{padding:20px 12px 14px!important;gap:9px;flex-direction:column;align-items:flex-start;min-height:145px}body.sakira-oval .sap .sap-management>.sap-scroll{padding:0 10px!important}body.sakira-oval .oval-management-footer{padding:10px 14px 16px}body.sakira-oval .oval-management-footer a{font-size:11px!important}body.sakira-oval .sap .sap-management>.sap-goal,body.sakira-oval .sap .sap-management>.sap-help{margin-inline:16px!important}}
+@media(prefers-reduced-motion:reduce){body.sakira-oval .oval-apps-refined .sp-app-grid>a{transition:none}}
+/* Kartu aplikasi: ukuran isi dan panah sesuai pratinjau. */
+body.sakira-oval .oval-apps-refined{padding:18px 20px 20px!important;border-radius:23px!important}
+body.sakira-oval .oval-apps-refined>h2{font-size:27px!important;margin-bottom:13px!important;letter-spacing:-.35px}
+body.sakira-oval .oval-apps-refined .sp-app-grid{gap:12px!important}
+body.sakira-oval .oval-apps-refined .sp-app-grid>a{min-height:120px!important;padding:20px 15px!important;gap:14px!important;border-radius:16px!important;background:linear-gradient(115deg,#07594d,#003e37)!important}
+body.sakira-oval .oval-apps-refined .sp-app-grid>a>div{flex:1;min-width:0}
+body.sakira-oval .oval-apps-refined .sp-app-grid h3{font:650 15px/1.35 'Segoe UI',Arial,sans-serif!important;letter-spacing:0!important;margin:0 0 7px!important;text-transform:none!important}
+body.sakira-oval .oval-apps-refined .sp-app-grid p{font:400 13px/1.5 'Segoe UI',Arial,sans-serif!important;letter-spacing:0!important;color:#f0f5e9!important}
+body.sakira-oval .oval-apps-refined .oval-app-icon{width:48px;height:62px;flex-basis:48px;border-radius:11px!important;background:transparent!important}
+body.sakira-oval .oval-apps-refined .oval-app-icon svg{width:31px;height:31px}
+body.sakira-oval .oval-apps-refined .sp-app-grid>a>.oval-app-external{display:block!important;position:absolute!important;right:12px!important;top:10px!important;left:auto!important;bottom:auto!important;width:auto!important;height:auto!important;min-width:0!important;padding:0!important;margin:0!important;border:0!important;border-radius:0!important;background:transparent!important;box-shadow:none!important;color:#e4c16a!important;font:500 22px/1 Arial,sans-serif!important}
+body.sakira-oval .oval-apps-refined .sp-app-grid>a::after{width:65px;height:83px;opacity:.48}
+@media(min-width:1201px) and (max-width:1450px){body.sakira-oval .oval-apps-refined .sp-app-grid>a{padding:22px 12px 16px!important;gap:11px!important}body.sakira-oval .oval-apps-refined .oval-app-icon{width:44px;flex-basis:44px;height:58px}body.sakira-oval .oval-apps-refined .sp-app-grid h3{font-size:14px!important}body.sakira-oval .oval-apps-refined .sp-app-grid p{font-size:12px!important}}
+@media(max-width:760px){body.sakira-oval .oval-apps-refined{padding:16px!important}body.sakira-oval .oval-apps-refined>h2{font-size:23px!important}body.sakira-oval .oval-apps-refined .sp-app-grid>a{padding:25px 14px 17px!important;min-height:180px!important;gap:12px!important}body.sakira-oval .oval-apps-refined .oval-app-icon{width:43px;flex-basis:auto;height:48px}body.sakira-oval .oval-apps-refined .sp-app-grid h3{font-size:14px!important}body.sakira-oval .oval-apps-refined .sp-app-grid p{font-size:12px!important}}
+/* Ringkasan lengkap: ikon medali, label di atas nilai, tanpa unit dokumen. */
+body.sakira-oval #sk-summary.sk-summary-complete .sk-cards{gap:14px!important}
+body.sakira-oval #sk-summary.sk-summary-complete .sk-feature{display:flex!important;flex-direction:row!important;align-items:center!important;gap:18px!important;min-height:148px!important;padding:22px!important;border-radius:24px!important;background:linear-gradient(115deg,#08634e,#003e35)!important;color:#fffbed!important}
+body.sakira-oval #sk-summary.sk-summary-complete .sk-feature:nth-child(2){background:linear-gradient(115deg,#008978,#005747)!important}
+body.sakira-oval #sk-summary.sk-summary-complete .sk-feature:nth-child(3){background:linear-gradient(115deg,#075d48,#003f35)!important}
+body.sakira-oval #sk-summary.sk-summary-complete .sk-feature-icon{display:grid;place-items:center;width:72px;height:72px;flex:0 0 72px;border:2px solid #e1c372;border-radius:50%;background:#ffffff05;color:#efcf7e;box-sizing:border-box}
+body.sakira-oval #sk-summary.sk-summary-complete .sk-feature-icon svg{width:43px;height:43px}
+body.sakira-oval #sk-summary.sk-summary-complete .sk-feature-copy{min-width:0;flex:1;border-left:1px solid #d9c78666;padding-left:18px}
+body.sakira-oval #sk-summary.sk-summary-complete .sk-feature h3{font:600 15px/1.4 'Segoe UI',Arial,sans-serif!important;color:#fffbed!important;margin:0 0 7px!important;text-align:left!important}
+body.sakira-oval #sk-summary.sk-summary-complete .sk-feature-value{display:flex;align-items:baseline;gap:5px;flex-wrap:wrap}
+body.sakira-oval #sk-summary.sk-summary-complete .sk-feature-value strong,body.sakira-oval #sk-summary.sk-summary-complete .sk-feature-sasaran-value{font:700 clamp(28px,2.9vw,43px)/1.12 Georgia,serif!important;letter-spacing:-.7px!important;font-variant-numeric:tabular-nums;color:#fffbed!important;white-space:nowrap}
+body.sakira-oval #sk-summary.sk-summary-complete .sk-feature-sasaran-value{display:block;color:#efcf7e!important;margin-bottom:3px}
+body.sakira-oval #sk-summary.sk-summary-complete .sk-feature-value [data-sk-unit]{font:600 16px/1.3 'Segoe UI',Arial,sans-serif!important;color:#efcf7e!important}
+body.sakira-oval #sk-summary.sk-summary-complete .sk-detail-link{font:400 12px/1.4 'Segoe UI',Arial,sans-serif!important;color:#fffbed!important}
+body.sakira-oval #sk-summary.sk-summary-complete .sk-documents-tile{min-height:225px!important}
+body.sakira-oval #sk-summary.sk-summary-complete .sk-documents-tile .sk-feature-value strong{font-size:clamp(38px,3.5vw,53px)!important}
+body.sakira-oval #sk-summary.sk-summary-complete .sk-traffic{padding:18px 20px 20px!important;border-radius:24px!important}
+body.sakira-oval #sk-summary.sk-summary-complete .sk-traffic>.sk-tile-heading{display:flex!important;align-items:center!important;gap:12px!important;margin-bottom:14px!important}
+body.sakira-oval #sk-summary.sk-summary-complete .sk-traffic>.sk-tile-heading .sk-icon{display:grid;place-items:center;width:42px;height:42px;flex:0 0 42px;border:1px solid #ddc17d;border-radius:50%;background:#fcf0c8!important;color:#997015!important}
+body.sakira-oval #sk-summary.sk-summary-complete .sk-traffic>.sk-tile-heading h3{font:600 19px/1.3 Georgia,serif!important;color:#064a3c!important;margin:0!important}
+body.sakira-oval #sk-summary.sk-summary-complete .sk-traffic-grid{gap:10px!important}
+body.sakira-oval #sk-summary.sk-summary-complete .sk-traffic-grid>div{padding:13px 11px!important;border-radius:16px!important;min-height:112px;background:linear-gradient(120deg,#075e4a,#003e35)!important}
+body.sakira-oval #sk-summary.sk-summary-complete .sk-traffic-grid>div:nth-child(2){background:linear-gradient(120deg,#199475,#056c55)!important}
+body.sakira-oval #sk-summary.sk-summary-complete .sk-traffic-grid>div:nth-child(3){background:linear-gradient(120deg,#fcf0c9,#f7e5b7)!important}
+body.sakira-oval #sk-summary.sk-summary-complete .sk-traffic-grid>div:nth-child(4){background:linear-gradient(120deg,#dff1d6,#cce9c2)!important}
+body.sakira-oval #sk-summary.sk-summary-complete .sk-traffic-grid h4{display:flex;align-items:center;gap:8px;min-height:34px;margin:0 0 9px!important;font:600 12px/1.4 'Segoe UI',Arial,sans-serif!important;color:#fffbed!important}
+body.sakira-oval #sk-summary.sk-summary-complete .sk-traffic-grid h4 i{display:grid;place-items:center;width:33px;height:33px;flex:0 0 33px;border:1px solid #d5b35f;border-radius:50%;background:#fff5d51a;color:#efcf7e}
+body.sakira-oval #sk-summary.sk-summary-complete .sk-traffic-grid h4 svg{width:22px;height:22px;color:inherit!important}
+body.sakira-oval #sk-summary.sk-summary-complete .sk-traffic-grid strong{display:block;font:700 clamp(22px,2.15vw,32px)/1.2 Georgia,serif!important;color:#fffbed!important;letter-spacing:-.6px;white-space:nowrap;overflow-wrap:normal}
+body.sakira-oval #sk-summary.sk-summary-complete .sk-traffic-grid>div:nth-child(n+3) h4,body.sakira-oval #sk-summary.sk-summary-complete .sk-traffic-grid>div:nth-child(n+3) strong{color:#064c3b!important}
+body.sakira-oval #sk-summary.sk-summary-complete .sk-traffic-grid>div:nth-child(n+3) h4 i{background:#fff9e4;color:#285a40}
+body.sakira-oval #sk-summary.sk-summary-complete .sk-traffic-grid small[data-sk-unit]{display:none!important}
+body.sakira-oval #sk-summary.sk-summary-complete .sk-traffic[data-error] .sk-traffic-grid>div:nth-child(-n+2) p[data-sk-note]{color:#ffe7b8!important}
+@media(max-width:1250px) and (min-width:1001px){body.sakira-oval #sk-summary.sk-summary-complete .sk-feature{gap:12px!important;padding:17px!important}body.sakira-oval #sk-summary.sk-summary-complete .sk-feature-icon{width:56px;height:56px;flex-basis:56px}body.sakira-oval #sk-summary.sk-summary-complete .sk-feature-icon svg{width:33px;height:33px}body.sakira-oval #sk-summary.sk-summary-complete .sk-feature-copy{padding-left:12px}body.sakira-oval #sk-summary.sk-summary-complete .sk-feature h3{font-size:13px!important}body.sakira-oval #sk-summary.sk-summary-complete .sk-feature-value strong{font-size:30px!important}body.sakira-oval #sk-summary.sk-summary-complete .sk-traffic-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important}}
+@media(max-width:1000px){body.sakira-oval #sk-summary.sk-summary-complete .sk-cards>.sk-card{grid-column:span 12!important}body.sakira-oval #sk-summary.sk-summary-complete .sk-feature{min-height:130px!important}body.sakira-oval #sk-summary.sk-summary-complete .sk-documents-tile{min-height:145px!important}}
+@media(max-width:760px){body.sakira-oval #sk-summary.sk-summary-complete .sk-traffic-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important}body.sakira-oval #sk-summary.sk-summary-complete .sk-feature{gap:15px!important;padding:20px!important}body.sakira-oval #sk-summary.sk-summary-complete .sk-feature-icon{width:62px;height:62px;flex-basis:62px}body.sakira-oval #sk-summary.sk-summary-complete .sk-feature-icon svg{width:36px;height:36px}body.sakira-oval #sk-summary.sk-summary-complete .sk-feature-copy{padding-left:15px}body.sakira-oval #sk-summary.sk-summary-complete .sk-feature h3{font-size:14px!important}body.sakira-oval #sk-summary.sk-summary-complete .sk-feature-value strong{font-size:32px!important}body.sakira-oval #sk-summary.sk-summary-complete .sk-traffic-grid strong{font-size:24px!important}body.sakira-oval #sk-summary.sk-summary-complete .sk-traffic-grid h4{gap:5px;font-size:11px!important}body.sakira-oval #sk-summary.sk-summary-complete .sk-traffic-grid h4 i{width:27px;height:27px;flex-basis:27px}body.sakira-oval #sk-summary.sk-summary-complete .sk-traffic-grid h4 svg{width:19px;height:19px}body.sakira-oval #sk-summary.sk-summary-complete .sk-traffic>.sk-tile-heading h3{font-size:18px!important}}
+@media(max-width:370px){body.sakira-oval #sk-summary.sk-summary-complete .sk-traffic-grid strong{font-size:21px!important}body.sakira-oval #sk-summary.sk-summary-complete .sk-feature{padding:17px!important;gap:12px!important}body.sakira-oval #sk-summary.sk-summary-complete .sk-feature-copy{padding-left:12px}}
+/* Proporsi isi diperbesar mengikuti desain ringkasan yang dipilih. */
+body.sakira-oval #sk-summary.sk-summary-complete h2{font-size:31px!important;letter-spacing:-.5px!important}
+body.sakira-oval #sk-summary.sk-summary-complete .sk-feature{min-height:176px!important;gap:20px!important;padding:23px!important}
+body.sakira-oval #sk-summary.sk-summary-complete .sk-feature-icon{width:88px;height:88px;flex-basis:88px;border:3px solid #e4c77b;box-shadow:inset 0 0 0 1px #fff0b533}
+body.sakira-oval #sk-summary.sk-summary-complete .sk-feature-icon svg{width:52px;height:52px}
+body.sakira-oval #sk-summary.sk-summary-complete .sk-feature-copy{padding-left:20px}
+body.sakira-oval #sk-summary.sk-summary-complete .sk-feature h3{font-size:18px!important;line-height:1.35!important;margin-bottom:9px!important}
+body.sakira-oval #sk-summary.sk-summary-complete .sk-feature-value strong,body.sakira-oval #sk-summary.sk-summary-complete .sk-feature-sasaran-value{font-size:50px!important;line-height:1.08!important;letter-spacing:-1.2px!important}
+body.sakira-oval #sk-summary.sk-summary-complete .sk-feature-sasaran-value{font-size:57px!important}
+body.sakira-oval #sk-summary.sk-summary-complete .sk-detail-link{font-size:14px!important}
+body.sakira-oval #sk-summary.sk-summary-complete .sk-feature-value [data-sk-unit]{font-size:20px!important}
+body.sakira-oval #sk-summary.sk-summary-complete .sk-cards>.sk-card:not(.sk-traffic)::after{width:68px;opacity:.42}
+body.sakira-oval #sk-summary.sk-summary-complete .sk-documents-tile{min-height:240px!important}
+body.sakira-oval #sk-summary.sk-summary-complete .sk-documents-tile .sk-feature-value strong{font-size:60px!important}
+body.sakira-oval #sk-summary.sk-summary-complete .sk-traffic{padding:19px 20px 22px!important}
+body.sakira-oval #sk-summary.sk-summary-complete .sk-traffic>.sk-tile-heading h3{font-size:23px!important}
+body.sakira-oval #sk-summary.sk-summary-complete .sk-traffic-grid{gap:12px!important}
+body.sakira-oval #sk-summary.sk-summary-complete .sk-traffic-grid>div{min-height:125px;padding:13px!important}
+body.sakira-oval #sk-summary.sk-summary-complete .sk-traffic-grid h4{font-size:14px!important;gap:9px;margin-bottom:10px!important}
+body.sakira-oval #sk-summary.sk-summary-complete .sk-traffic-grid h4 i{width:40px;height:40px;flex-basis:40px;border-width:2px}
+body.sakira-oval #sk-summary.sk-summary-complete .sk-traffic-grid h4 svg{width:26px;height:26px}
+body.sakira-oval #sk-summary.sk-summary-complete .sk-traffic-grid strong{font-size:35px!important;letter-spacing:-.8px}
+@media(min-width:1001px) and (max-width:1450px){body.sakira-oval #sk-summary.sk-summary-complete .sk-feature{gap:15px!important;padding:20px!important}body.sakira-oval #sk-summary.sk-summary-complete .sk-feature-icon{width:74px;height:74px;flex-basis:74px}body.sakira-oval #sk-summary.sk-summary-complete .sk-feature-icon svg{width:45px;height:45px}body.sakira-oval #sk-summary.sk-summary-complete .sk-feature-copy{padding-left:15px}body.sakira-oval #sk-summary.sk-summary-complete .sk-feature h3{font-size:16px!important}body.sakira-oval #sk-summary.sk-summary-complete .sk-feature-value strong{font-size:43px!important}body.sakira-oval #sk-summary.sk-summary-complete .sk-documents-tile .sk-feature-value strong{font-size:54px!important}body.sakira-oval #sk-summary.sk-summary-complete .sk-traffic-grid strong{font-size:30px!important}body.sakira-oval #sk-summary.sk-summary-complete .sk-traffic-grid h4{font-size:13px!important;gap:7px}body.sakira-oval #sk-summary.sk-summary-complete .sk-traffic-grid h4 i{width:34px;height:34px;flex-basis:34px}}
+@media(max-width:1000px){body.sakira-oval #sk-summary.sk-summary-complete .sk-feature{min-height:156px!important}body.sakira-oval #sk-summary.sk-summary-complete .sk-documents-tile{min-height:176px!important}}
+@media(max-width:760px){body.sakira-oval #sk-summary.sk-summary-complete h2{font-size:27px!important}body.sakira-oval #sk-summary.sk-summary-complete .sk-feature{min-height:145px!important;gap:15px!important;padding:20px!important}body.sakira-oval #sk-summary.sk-summary-complete .sk-feature-icon{width:66px;height:66px;flex-basis:66px;border-width:2px}body.sakira-oval #sk-summary.sk-summary-complete .sk-feature-icon svg{width:40px;height:40px}body.sakira-oval #sk-summary.sk-summary-complete .sk-feature-copy{padding-left:15px}body.sakira-oval #sk-summary.sk-summary-complete .sk-feature h3{font-size:15px!important}body.sakira-oval #sk-summary.sk-summary-complete .sk-feature-value strong{font-size:35px!important}body.sakira-oval #sk-summary.sk-summary-complete .sk-feature-sasaran-value{font-size:44px!important}body.sakira-oval #sk-summary.sk-summary-complete .sk-documents-tile .sk-feature-value strong{font-size:45px!important}body.sakira-oval #sk-summary.sk-summary-complete .sk-traffic>.sk-tile-heading h3{font-size:20px!important}body.sakira-oval #sk-summary.sk-summary-complete .sk-traffic-grid>div{padding:11px!important;min-height:112px}body.sakira-oval #sk-summary.sk-summary-complete .sk-traffic-grid h4{font-size:12px!important;gap:6px}body.sakira-oval #sk-summary.sk-summary-complete .sk-traffic-grid h4 i{width:29px;height:29px;flex-basis:29px}body.sakira-oval #sk-summary.sk-summary-complete .sk-traffic-grid h4 svg{width:21px;height:21px}body.sakira-oval #sk-summary.sk-summary-complete .sk-traffic-grid strong{font-size:26px!important}}
+@media(max-width:370px){body.sakira-oval #sk-summary.sk-summary-complete .sk-traffic-grid strong{font-size:22px!important}body.sakira-oval #sk-summary.sk-summary-complete .sk-feature-value strong{font-size:32px!important}body.sakira-oval #sk-summary.sk-summary-complete .sk-feature h3{font-size:14px!important}body.sakira-oval #sk-summary.sk-summary-complete .sk-feature{padding:17px!important}}
+@media(min-width:1001px) and (max-width:1100px){body.sakira-oval #sk-summary.sk-summary-complete .sk-cards>.sk-card{grid-column:span 12!important}body.sakira-oval #sk-summary.sk-summary-complete .sk-feature{min-height:150px!important}body.sakira-oval #sk-summary.sk-summary-complete .sk-traffic-grid{grid-template-columns:repeat(4,minmax(0,1fr))!important}}
+/* Bar atas ivory–gold sesuai pilihan terbaru. */
+body.sakira-oval .sakira-gold-topbar.oval-topbar-ivory{display:grid!important;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);gap:20px;min-height:76px;padding:11px 22px!important;border:1px solid #dbc17d!important;border-radius:46px!important;background:#fffdf5!important;color:#064e40!important;box-shadow:0 3px 10px #003e3614!important}
+body.sakira-oval .oval-topbar-ivory::before{inset:0 95px 0 auto!important;width:220px;background:url('../images/sakira-sasirangan-gold.webp') right center/170px auto!important;opacity:.24!important;border-radius:0;z-index:0}
+body.sakira-oval .oval-topbar-ivory .gold-page-heading{gap:14px;width:fit-content;max-width:100%;z-index:1}
+body.sakira-oval .oval-topbar-ivory .gold-page-heading strong{color:#064e40!important;font:600 32px/1.05 Georgia,serif!important;letter-spacing:.5px}
+body.sakira-oval .oval-topbar-ivory .gold-page-heading small{color:#b18b3e!important;font:500 9px/1.5 'Segoe UI',Arial,sans-serif!important;letter-spacing:3.5px!important;margin-top:5px}
+body.sakira-oval .oval-topbar-ivory .gold-home-icon{display:grid!important;width:49px;height:45px;flex-shrink:0;border-radius:50%!important;background:#075a48!important;color:#efd184!important;border:1px solid #c5a85c!important}
+body.sakira-oval .oval-topbar-ivory .gold-home-icon svg{width:23px;height:23px;stroke-width:1.7}
+body.sakira-oval .oval-topbar-ivory .oval-institution{display:flex;align-items:center;justify-content:center;gap:16px;min-width:0;position:relative;z-index:1}
+body.sakira-oval .oval-topbar-ivory .oval-institution p{margin:0!important;white-space:nowrap;font:600 16px/1.4 'Segoe UI',Arial,sans-serif;color:#064e40;letter-spacing:.3px}
+body.sakira-oval .oval-topbar-ivory .oval-institution>span{width:34px;height:1px;background:#cfad61;flex-shrink:0}
+body.sakira-oval .oval-topbar-ivory .gold-topbar-actions{justify-self:end;position:relative;z-index:2;gap:10px!important}
+body.sakira-oval .oval-topbar-ivory .oval-utility,body.sakira-oval .oval-topbar-ivory .sx-more{width:54px!important;height:44px!important;background:#065441!important;border:1px solid #ccb066!important;border-radius:50%!important;color:#efcf7f!important;padding:9px!important}
+body.sakira-oval .oval-topbar-ivory .oval-utility:hover,body.sakira-oval .oval-topbar-ivory .sx-more:hover{background:#08735a!important}
+body.sakira-oval .oval-topbar-ivory button:focus-visible,body.sakira-oval .oval-topbar-ivory a:focus-visible{outline:2px solid #b18b3e;outline-offset:4px}
+@media(max-width:1100px){body.sakira-oval .oval-topbar-ivory .oval-institution{gap:10px}body.sakira-oval .oval-topbar-ivory .oval-institution p{font-size:13px}body.sakira-oval .oval-topbar-ivory .oval-institution>span{width:20px}}
+@media(max-width:900px){body.sakira-oval .sakira-gold-topbar.oval-topbar-ivory{grid-template-columns:minmax(0,1fr) auto;gap:12px}body.sakira-oval .oval-topbar-ivory .oval-institution{display:none}}
+@media(max-width:760px){body.sakira-oval .sakira-gold-topbar.oval-topbar-ivory{min-height:68px;padding:10px 14px!important;gap:8px}body.sakira-oval .oval-topbar-ivory .gold-page-heading{gap:9px}body.sakira-oval .oval-topbar-ivory .gold-page-heading strong{font-size:26px!important}body.sakira-oval .oval-topbar-ivory .gold-page-heading small{font-size:8px!important;letter-spacing:2px!important}body.sakira-oval .oval-topbar-ivory .gold-home-icon{width:36px;height:39px}body.sakira-oval .oval-topbar-ivory .gold-home-icon svg{width:20px;height:20px}body.sakira-oval .oval-topbar-ivory .oval-utility,body.sakira-oval .oval-topbar-ivory .sx-more{width:43px!important;height:39px!important}body.sakira-oval .oval-topbar-ivory .gold-topbar-actions{gap:7px!important}body.sakira-oval .oval-topbar-ivory::before{right:85px!important;width:110px;opacity:.13!important}}
+/* Tipografi banner: huruf asli web tetap tajam pada layar dan ekspor. */
+body.sakira-oval .sp-dashboard .oval-welcome-diagonal h1{font:600 clamp(64px,6.9vw,96px)/1.03 Georgia,serif!important;letter-spacing:-2px!important;color:#f3d48a!important;text-shadow:none!important}
+body.sakira-oval .oval-welcome-diagonal .oval-welcome-copy>span{font:500 22px/1.4 'Segoe UI',Arial,sans-serif!important}
+body.sakira-oval .oval-welcome-diagonal .oval-welcome-copy>p{font-size:16px!important;letter-spacing:.2px}
+body.sakira-oval .sp-dashboard .oval-welcome-diagonal .oval-banner-benefits h2{font:600 26px/1.3 Georgia,serif!important}
+body.sakira-oval .oval-welcome-diagonal .oval-banner-benefits p{font-size:16px!important}
+body.sakira-oval .oval-welcome-diagonal .oval-banner-benefits li{font-size:14px!important}
+body.sakira-oval .oval-welcome-diagonal .oval-chat p{font-size:14px!important;line-height:1.65!important}
+body.sakira-oval .oval-welcome-diagonal{min-height:342px}
+@media(max-width:760px){body.sakira-oval .sp-dashboard .oval-welcome-diagonal h1{font-size:64px!important;letter-spacing:-1px!important}body.sakira-oval .oval-welcome-diagonal .oval-welcome-copy>span{font-size:18px!important}body.sakira-oval .oval-welcome-diagonal .oval-welcome-copy>p{font-size:14px!important}body.sakira-oval .sp-dashboard .oval-welcome-diagonal .oval-banner-benefits h2{font-size:22px!important}body.sakira-oval .oval-welcome-diagonal .oval-banner-benefits p{font-size:14px!important}body.sakira-oval .oval-welcome-diagonal .oval-banner-benefits li{font-size:12px!important}body.sakira-oval .oval-welcome-diagonal .oval-chat p{font-size:13px!important}body.sakira-oval .oval-welcome-diagonal{min-height:0}}
+/* Motif berupa elemen tersendiri agar tidak tertimpa pseudo-elemen tema lama. */
+body.sakira-oval .oval-topbar-ivory .oval-topbar-pattern{display:block!important;position:absolute!important;top:0!important;bottom:0!important;right:128px!important;width:285px!important;pointer-events:none!important;background:url('../images/sakira-sasirangan-gold.webp') right center/135px auto repeat-x!important;opacity:.42!important;mask-image:linear-gradient(90deg,transparent,#000 38%);border:0!important;z-index:0!important}
+body.sakira-oval .oval-topbar-ivory .oval-institution p{font:600 20px/1.4 'Segoe UI',Arial,sans-serif!important;letter-spacing:.3px!important;color:#064e40!important;margin:0!important}
+body.sakira-oval .oval-topbar-ivory .oval-institution>span{display:block!important;width:44px!important;height:2px!important;background:#d0ad61!important;border:0!important;opacity:1!important}
+body.sakira-oval .oval-topbar-ivory .gold-page-heading>div{border-right:1px solid #d0ad61;padding-right:25px}
+@media(max-width:1100px){body.sakira-oval .oval-topbar-ivory .oval-institution p{font-size:16px!important}body.sakira-oval .oval-topbar-ivory .oval-institution>span{width:23px!important}body.sakira-oval .oval-topbar-ivory .oval-topbar-pattern{width:170px!important;opacity:.32!important}body.sakira-oval .oval-topbar-ivory .gold-page-heading>div{padding-right:14px}}
+@media(max-width:900px){body.sakira-oval .oval-topbar-ivory .gold-page-heading>div{border-right:0;padding-right:0}}
+@media(max-width:760px){body.sakira-oval .oval-topbar-ivory .oval-topbar-pattern{right:106px!important;width:110px!important;background-size:80px auto!important;opacity:.27!important}}
+/* Judul Ringkasan Kinerja mengikuti bar atas ivory–gold. */
+body.sakira-oval #sk-summary .sk-toolbar.sk-toolbar-ivory{display:flex!important;align-items:center!important;justify-content:space-between!important;gap:16px!important;position:relative!important;isolation:isolate;min-height:84px!important;padding:15px 24px!important;border:1px solid #d9bf7d!important;border-radius:46px!important;background:#fffdf5!important;box-shadow:0 3px 10px #003e360c!important;margin:0 0 17px!important;overflow:hidden!important}
+body.sakira-oval #sk-summary .sk-toolbar-ivory .sk-toolbar-pattern{position:absolute!important;top:0;right:0;bottom:0;width:300px;background:url('../images/sakira-sasirangan-gold.webp') right center/135px auto repeat-x;opacity:.3;mask-image:linear-gradient(90deg,transparent,#000 45%);pointer-events:none;z-index:-1}
+body.sakira-oval #sk-summary .sk-toolbar-ivory .sk-header-main{display:flex!important;min-width:0!important;flex:1;align-items:center!important;gap:0!important;background:none!important;border:0!important;padding:0!important}
+body.sakira-oval #sk-summary .sk-toolbar-ivory .sk-header-copy{min-width:0!important;padding:0!important}
+body.sakira-oval #sk-summary.sk-summary-complete .sk-toolbar-ivory h2{font:600 30px/1.2 Georgia,serif!important;color:#064d40!important;letter-spacing:-.4px!important;margin:0 0 5px!important}
+body.sakira-oval #sk-summary .sk-toolbar-ivory #sk-status{font:400 11px/1.5 'Segoe UI',Arial,sans-serif!important;color:#617a71!important;letter-spacing:0!important;margin:0!important;overflow-wrap:anywhere}
+body.sakira-oval #sk-summary .sk-toolbar-ivory .sk-actions{display:flex!important;flex:0 0 auto;align-items:center!important;margin:0!important;padding:0!important;background:none!important;border:0!important}
+body.sakira-oval #sk-summary .sk-toolbar-ivory #sk-refresh{display:grid!important;place-items:center;width:54px!important;height:43px!important;min-width:54px!important;padding:10px!important;border-radius:50%!important;border:1px solid #c8a75d!important;background:#075a48!important;color:#efcf7e!important;box-shadow:none!important}
+body.sakira-oval #sk-summary .sk-toolbar-ivory #sk-refresh svg{width:24px;height:24px;stroke:currentColor!important}
+body.sakira-oval #sk-summary .sk-toolbar-ivory #sk-refresh:hover{background:#087459!important}
+body.sakira-oval #sk-summary .sk-toolbar-ivory #sk-refresh:focus-visible{outline:2px solid #ac8734;outline-offset:3px}
+@media(max-width:760px){body.sakira-oval #sk-summary .sk-toolbar.sk-toolbar-ivory{padding:15px 18px!important;border-radius:30px!important;min-height:88px!important;gap:10px!important;flex-wrap:nowrap!important}body.sakira-oval #sk-summary.sk-summary-complete .sk-toolbar-ivory h2{font-size:24px!important}body.sakira-oval #sk-summary .sk-toolbar-ivory #sk-status{font-size:10px!important;line-height:1.5!important}body.sakira-oval #sk-summary .sk-toolbar-ivory #sk-refresh{width:43px!important;min-width:43px!important;height:39px!important;padding:8px!important}body.sakira-oval #sk-summary .sk-toolbar-ivory .sk-toolbar-pattern{width:130px;opacity:.2}}
+/* Sidebar oval yang dapat diperluas; isi halaman mengikuti lebarnya. */
+body.sakira-oval main.content{transition:margin-left .26s ease,width .26s ease}
+body.sakira-oval .sidebar.unified-sidebar{transition:width .26s ease,border-radius .26s ease,transform .26s ease}
+body.sakira-oval #oval-nav-toggle{display:grid;place-items:center;position:absolute;right:-14px;top:32px;width:29px;height:37px;padding:5px;border:1px solid #d9bd71;border-radius:50%;background:#064e40;color:#f5dc96;box-shadow:0 2px 6px #003d3525;cursor:pointer;z-index:3}
+body.sakira-oval #oval-nav-toggle svg{width:19px;height:19px;transition:transform .22s}
+body.sakira-oval #oval-nav-toggle:hover{background:#118367}
+body.sakira-oval #oval-nav-toggle:focus-visible{outline:2px solid #efcf7e;outline-offset:3px}
+@media(min-width:761px){body.sakira-oval.oval-nav-expanded .sidebar.unified-sidebar{width:270px!important;border-radius:38px!important;padding:14px 13px!important}body.sakira-oval.oval-nav-expanded main.content{margin-left:296px!important;width:calc(100% - 296px)!important}body.sakira-oval.oval-nav-expanded #oval-nav-toggle svg{transform:rotate(180deg)}}
+body.sakira-oval.oval-nav-expanded .sidebar .brand,body.sakira-oval.nav-mobile-open .sidebar .brand{justify-content:flex-start!important;padding:6px 10px 12px!important;min-height:85px}
+body.sakira-oval.oval-nav-expanded .sidebar .brand a,body.sakira-oval.nav-mobile-open .sidebar .brand a{gap:12px;justify-content:flex-start}
+body.sakira-oval.oval-nav-expanded .sidebar .brand a>span,body.sakira-oval.nav-mobile-open .sidebar .brand a>span{display:block!important;min-width:0}
+body.sakira-oval.oval-nav-expanded .sidebar .unified-wordmark,body.sakira-oval.nav-mobile-open .sidebar .unified-wordmark{display:block!important;width:135px!important;height:37px!important;object-fit:contain;object-position:left center}
+body.sakira-oval.oval-nav-expanded .sidebar .brand small,body.sakira-oval.nav-mobile-open .sidebar .brand small{display:block;font:400 10px/1.5 'Segoe UI',Arial,sans-serif;color:#f3d78e;margin-top:3px}
+body.sakira-oval.oval-nav-expanded .sidebar .menu,body.sakira-oval.nav-mobile-open .sidebar .menu{align-items:stretch!important;gap:10px;margin-top:8px!important}
+body.sakira-oval.oval-nav-expanded .sidebar .menu li,body.sakira-oval.nav-mobile-open .sidebar .menu li{width:100%!important}
+body.sakira-oval.oval-nav-expanded .sidebar .menu a,body.sakira-oval.nav-mobile-open .sidebar .menu a{width:100%!important;height:auto!important;min-height:58px!important;padding:10px 12px!important;gap:11px!important;justify-content:flex-start!important;border-radius:32px!important;overflow:hidden!important}
+body.sakira-oval.oval-nav-expanded .sidebar .nav-icon,body.sakira-oval.nav-mobile-open .sidebar .nav-icon{display:grid;place-items:center;width:34px!important;height:34px!important;flex:0 0 34px!important}
+body.sakira-oval.oval-nav-expanded .sidebar .sk-menu-label,body.sakira-oval.nav-mobile-open .sidebar .sk-menu-label{position:static!important;width:auto!important;height:auto!important;clip:auto!important;overflow:visible!important;white-space:normal!important;margin:0!important;font:500 13px/1.45 'Segoe UI',Arial,sans-serif!important;color:#fffbed}
+body.sakira-oval.oval-nav-expanded .sidebar-account summary,body.sakira-oval.nav-mobile-open .sidebar-account summary{display:flex!important;justify-content:flex-start!important;gap:11px!important}
+body.sakira-oval.oval-nav-expanded .sidebar-account-name,body.sakira-oval.nav-mobile-open .sidebar-account-name{display:block!important;min-width:0}
+body.sakira-oval.oval-nav-expanded .sidebar-account-name strong,body.sakira-oval.nav-mobile-open .sidebar-account-name strong{display:block;font:600 13px/1.4 'Segoe UI',Arial,sans-serif;color:#fffbed;overflow-wrap:anywhere}
+body.sakira-oval.oval-nav-expanded .sidebar-account-name small,body.sakira-oval.nav-mobile-open .sidebar-account-name small{display:block;font:400 11px/1.5 'Segoe UI',Arial,sans-serif;color:#ead69e}
+body.sakira-oval.oval-nav-expanded .sidebar-account-popup,body.sakira-oval.nav-mobile-open .sidebar-account-popup{left:0!important;bottom:65px!important;width:242px!important;max-width:calc(100vw - 45px)}
+body.sakira-oval.oval-nav-expanded .oval-nav-tooltip,body.sakira-oval.nav-mobile-open .oval-nav-tooltip{display:none!important}
+@media(max-width:760px){body.sakira-oval .sidebar.unified-sidebar{width:270px!important;border-radius:36px!important;padding:14px 13px!important}body.sakira-oval.nav-mobile-open .sidebar-toggle{left:282px!important}body.sakira-oval main.content,body.sakira-oval.oval-nav-expanded main.content{margin-left:0!important;width:100%!important}body.sakira-oval.nav-mobile-open #oval-nav-toggle svg{transform:rotate(180deg)}body.sakira-oval .sidebar-backdrop:not([hidden]){position:fixed;inset:0;z-index:250;display:block;background:#003d3540;border:0}body.sakira-oval #oval-nav-toggle{right:12px;top:20px}body.sakira-oval.nav-mobile-open .sidebar .unified-wordmark{width:112px!important}}
+@media(prefers-reduced-motion:reduce){body.sakira-oval main.content,body.sakira-oval .sidebar.unified-sidebar,body.sakira-oval #oval-nav-toggle svg{transition:none!important}}
+/* Kartu dan grafik menanggapi ruang isi, termasuk saat sidebar melebar. */
+body.sakira-oval #sk-summary,body.sakira-oval .sap,body.sakira-oval .oval-apps-refined{container-type:inline-size}
+@container(max-width:1000px){body.sakira-oval #sk-summary.sk-summary-complete .sk-cards>.sk-card{grid-column:span 12!important}body.sakira-oval #sk-summary.sk-summary-complete .sk-feature{min-height:150px!important}}
+@container(max-width:850px){body.sakira-oval .sap .sap-grid{grid-template-columns:1fr!important}}
+@container(max-width:1100px){body.sakira-oval .oval-apps-refined .sp-app-grid{grid-template-columns:repeat(3,minmax(0,1fr))!important}}
+@container(max-width:650px){body.sakira-oval .oval-apps-refined .sp-app-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important}}
+body.sakira-oval #sakira-sidebar #oval-nav-toggle{position:absolute!important;display:grid!important;place-items:center!important;left:auto!important;right:-14px!important;top:32px!important;bottom:auto!important;width:29px!important;min-width:29px!important;height:37px!important;min-height:37px!important;margin:0!important;padding:5px!important;z-index:100!important;pointer-events:auto!important;transform:none!important}
+@media(max-width:760px){body.sakira-oval #sakira-sidebar #oval-nav-toggle{right:12px!important;top:20px!important}}
+body.sakira-oval.oval-nav-expanded #sakira-sidebar .menu a,body.sakira-oval.nav-mobile-open #sakira-sidebar .menu a{width:100%!important;min-height:60px!important;height:auto!important;border-radius:32px!important;justify-content:flex-start!important;padding:11px 12px!important;gap:11px!important;overflow:hidden!important}
+
+/* Menu aktif keluar sedikit; panel akun mengikuti posisi profil. */
+body.sakira-oval #sakira-sidebar.unified-sidebar{border-radius:24px!important}
+body.sakira-oval #sakira-sidebar .sidebar-account-menu{margin-top:auto!important;flex-shrink:0}
+body.sakira-oval #sakira-sidebar .sidebar-account-chevron{display:block!important;margin-left:auto;font-size:25px;color:#e2c27c;transition:transform .2s}
+body.sakira-oval #sakira-sidebar details[open] .sidebar-account-chevron{transform:rotate(180deg)}
+body.sakira-oval #sakira-sidebar .sidebar-avatar{border-radius:50%;background:#e8d39c;color:#075544;display:grid;place-items:center;width:40px;height:40px;flex-shrink:0}
+body.sakira-oval #sakira-sidebar .sidebar-account-popup{position:fixed!important;left:var(--account-left,110px)!important;top:var(--account-top,auto)!important;bottom:auto!important;right:auto!important;width:var(--account-width,260px)!important;max-width:calc(100vw - 24px)!important;padding:18px!important;border-radius:24px!important;background:#fffdf5!important;border:1px solid #c8a75d!important;box-shadow:0 12px 30px #003d3533!important;z-index:1000!important;color:#064e40!important}
+body.sakira-oval #sakira-sidebar details:not([open]) .sidebar-account-popup{display:none!important}
+body.sakira-oval #sakira-sidebar details[open] .sidebar-account-popup{display:block!important;animation:account-enter .2s ease-out}
+body.sakira-oval #sakira-sidebar .sidebar-account-info{display:grid;gap:5px;padding:0 0 13px;border-bottom:1px solid #dcc895;overflow-wrap:anywhere}
+body.sakira-oval #sakira-sidebar .sidebar-account-info small{font:600 21px/1.3 Georgia,serif;color:#064e40}
+body.sakira-oval #sakira-sidebar .sidebar-account-info strong{font:600 15px/1.4 'Segoe UI',sans-serif;color:#064e40}
+body.sakira-oval #sakira-sidebar .sidebar-account-info span{font:400 12px/1.5 'Segoe UI',sans-serif;color:#526d61}
+body.sakira-oval #sakira-sidebar .sidebar-sign-out{display:flex;gap:12px;align-items:center;width:100%;padding:12px 14px;margin-top:10px;background:#f9eee7;border:0;border-radius:24px;color:#9c3c24;font:600 14px/1.4 'Segoe UI',sans-serif;cursor:pointer}
+body.sakira-oval #sakira-sidebar summary:focus-visible,body.sakira-oval #sakira-sidebar .sidebar-sign-out:focus-visible{outline:2px solid #c9a65c;outline-offset:3px}
+@keyframes account-enter{from{opacity:0;transform:translateX(-7px)}to{opacity:1;transform:none}}
+@media(min-width:761px){
+body.sakira-oval.oval-nav-expanded #sakira-sidebar.unified-sidebar .menu li a{border-radius:30px!important;background:transparent!important;border-color:transparent!important;color:#fffbed!important;font:500 14px/1.45 'Segoe UI',sans-serif!important}
+body.sakira-oval.oval-nav-expanded #sakira-sidebar.unified-sidebar .menu li a.active{width:calc(100% + 32px)!important;background:#fffdf5!important;color:#064e40!important;border:1px solid #d4b66d!important;box-shadow:3px 4px 10px #003d3526!important}
+body.sakira-oval.oval-nav-expanded #sakira-sidebar.unified-sidebar .menu li a.active .nav-icon{color:#064e40!important;background:transparent!important}
+body.sakira-oval.oval-nav-expanded #sakira-sidebar nav,body.sakira-oval.oval-nav-expanded #sakira-sidebar .menu,body.sakira-oval.oval-nav-expanded #sakira-sidebar .menu li{overflow:visible!important}
+body.sakira-oval.oval-nav-expanded main.content{margin-left:318px!important;width:calc(100% - 318px)!important}
+}
+@media(prefers-reduced-motion:reduce){body.sakira-oval #sakira-sidebar details[open] .sidebar-account-popup{animation:none}}
+/* Perbaikan kontras label aktif dan keterbacaan sidebar. */
+body.sakira-oval #sakira-sidebar.unified-sidebar .menu li a.active .sk-menu-label{color:#064e40!important;text-shadow:none!important;font-weight:650!important;opacity:1!important}
+body.sakira-oval #sakira-sidebar.unified-sidebar .menu li a.active:hover{background:#fff8e9!important;color:#064e40!important}
+body.sakira-oval.oval-nav-expanded #sakira-sidebar.unified-sidebar .menu li a .sk-menu-label,body.sakira-oval.nav-mobile-open #sakira-sidebar.unified-sidebar .menu li a .sk-menu-label{font:500 15px/1.5 'Segoe UI',Arial,sans-serif!important;letter-spacing:.05px!important;opacity:1!important}
+body.sakira-oval.oval-nav-expanded #sakira-sidebar.unified-sidebar .menu li a.active .sk-menu-label{font-weight:650!important;color:#064e40!important}
+body.sakira-oval.nav-mobile-open #sakira-sidebar.unified-sidebar .menu li a.active{background:#fffdf5!important;color:#064e40!important;border-color:#d4b66d!important}
+body.sakira-oval #sakira-sidebar.unified-sidebar:before{background:url('../images/sakira-sasirangan-gold.webp') center bottom/220px auto repeat!important;opacity:.24!important;inset:65% 0 85px!important}
+/* Menu menyatu ke halaman dengan dua lekukan cekung. */
+@media(min-width:761px){
+body.sakira-oval.oval-nav-expanded #sakira-sidebar.unified-sidebar .menu li a.active{width:calc(100% + 14px)!important;border-radius:30px 0 0 30px!important;background:var(--ov-paper)!important;border:0!important;box-shadow:none!important;overflow:visible!important;isolation:isolate}
+body.sakira-oval.oval-nav-expanded #sakira-sidebar.unified-sidebar .menu li a.active:before,body.sakira-oval.oval-nav-expanded #sakira-sidebar.unified-sidebar .menu li a.active:after{content:''!important;display:block!important;position:absolute!important;left:auto!important;right:0!important;width:24px!important;height:24px!important;pointer-events:none!important;transform:none!important;border:0!important;border-radius:0!important;opacity:1!important;box-shadow:none!important;z-index:-1!important}
+body.sakira-oval.oval-nav-expanded #sakira-sidebar.unified-sidebar .menu li a.active:before{top:-24px!important;bottom:auto!important;background:radial-gradient(circle at 0 0,transparent 23.5px,var(--ov-paper) 24px)!important}
+body.sakira-oval.oval-nav-expanded #sakira-sidebar.unified-sidebar .menu li a.active:after{top:auto!important;bottom:-24px!important;background:radial-gradient(circle at 0 100%,transparent 23.5px,var(--ov-paper) 24px)!important}
+body.sakira-oval.oval-nav-expanded #sakira-sidebar.unified-sidebar .menu li a.active:hover{background:var(--ov-paper)!important}
+body.sakira-oval.oval-nav-expanded #sakira-sidebar.unified-sidebar{background:#034d40!important}
+body.sakira-oval.oval-nav-expanded #sakira-sidebar.unified-sidebar .brand{border-bottom:1px solid #c9a65c88!important;margin-bottom:12px!important}
+body.sakira-oval.oval-nav-expanded #sakira-sidebar.unified-sidebar .menu{gap:13px!important}
+body.sakira-oval.oval-nav-expanded #sakira-sidebar.unified-sidebar .menu li:not(:last-child){border-bottom:1px solid #c9a65c40!important;padding-bottom:4px!important}
+body.sakira-oval.oval-nav-expanded main.content{margin-left:296px!important;width:calc(100% - 296px)!important}
+}
+body.sakira-oval #sakira-sidebar.unified-sidebar .sidebar-identity{border:1px solid #c9a65c88!important;border-radius:26px!important;padding:10px!important}
+body.sakira-oval #sakira-sidebar.unified-sidebar .sidebar-account-info small{letter-spacing:0!important}
+/* Penyederhanaan sidebar: pembatas hanya pada merek dan akun. */
+body.sakira-oval.oval-nav-expanded #sakira-sidebar.unified-sidebar .menu li,body.sakira-oval.nav-mobile-open #sakira-sidebar.unified-sidebar .menu li{border:0!important;padding:0!important;margin:0!important}
+body.sakira-oval.oval-nav-expanded #sakira-sidebar.unified-sidebar .menu,body.sakira-oval.nav-mobile-open #sakira-sidebar.unified-sidebar .menu{gap:12px!important;margin-top:14px!important}
+body.sakira-oval.oval-nav-expanded #sakira-sidebar.unified-sidebar .menu li a,body.sakira-oval.nav-mobile-open #sakira-sidebar.unified-sidebar .menu li a{min-height:58px!important;padding:12px 14px!important;gap:12px!important;text-decoration:none!important;transform:none!important}
+body.sakira-oval.oval-nav-expanded #sakira-sidebar.unified-sidebar .menu li a .sk-menu-label,body.sakira-oval.nav-mobile-open #sakira-sidebar.unified-sidebar .menu li a .sk-menu-label{font-family:'Segoe UI',system-ui,-apple-system,Arial,sans-serif!important;font-size:16px!important;font-weight:500!important;line-height:1.45!important;letter-spacing:.1px!important;text-shadow:none!important;-webkit-font-smoothing:antialiased}
+body.sakira-oval.oval-nav-expanded #sakira-sidebar.unified-sidebar .menu li a.active .sk-menu-label,body.sakira-oval.nav-mobile-open #sakira-sidebar.unified-sidebar .menu li a.active .sk-menu-label{font-weight:600!important;color:#064e40!important}
+body.sakira-oval.oval-nav-expanded #sakira-sidebar.unified-sidebar .menu li a .nav-icon,body.sakira-oval.nav-mobile-open #sakira-sidebar.unified-sidebar .menu li a .nav-icon{width:28px!important;height:28px!important;flex:0 0 28px!important}
+body.sakira-oval #sakira-sidebar.unified-sidebar .sidebar-account-name strong{font:600 15px/1.4 'Segoe UI',system-ui,sans-serif!important;letter-spacing:.1px!important}
+body.sakira-oval #sakira-sidebar.unified-sidebar .sidebar-account-name small{font:400 12px/1.5 'Segoe UI',system-ui,sans-serif!important;color:#e6d7af!important}
+@media(min-width:761px){body.sakira-oval.oval-nav-expanded #sakira-sidebar.unified-sidebar .menu li a.active:before{top:-18px!important;width:18px!important;height:18px!important;background:radial-gradient(circle at 0 0,transparent 17.5px,var(--ov-paper) 18px)!important}body.sakira-oval.oval-nav-expanded #sakira-sidebar.unified-sidebar .menu li a.active:after{bottom:-18px!important;width:18px!important;height:18px!important;background:radial-gradient(circle at 0 100%,transparent 17.5px,var(--ov-paper) 18px)!important}}
+@media(max-height:720px){body.sakira-oval.oval-nav-expanded #sakira-sidebar.unified-sidebar .menu,body.sakira-oval.nav-mobile-open #sakira-sidebar.unified-sidebar .menu{gap:6px!important}body.sakira-oval.oval-nav-expanded #sakira-sidebar.unified-sidebar .menu li a,body.sakira-oval.nav-mobile-open #sakira-sidebar.unified-sidebar .menu li a{min-height:50px!important;padding:9px 12px!important}}
+
+/* Sidebar Sasirangan — emerald/gold, compact groups, seamless active tab. */
+body.sakira-oval #sakira-sidebar.unified-sidebar{background:linear-gradient(120deg,#00483f,#00634f 65%,#004b40)!important;border:1px solid #c9ac65!important;border-right:0!important;border-radius:25px!important;isolation:isolate}
+body.sakira-oval #sakira-sidebar.unified-sidebar:before{content:''!important;inset:0!important;background:url('../images/sakira-sidebar-diamond.svg') left top/38px 143px repeat-y!important;opacity:.33!important;border-radius:24px 0 0 24px!important;z-index:-1!important;pointer-events:none!important}
+body.sakira-oval #sakira-sidebar.unified-sidebar .brand{border-bottom:0!important;margin-bottom:8px!important}
+body.sakira-oval #sakira-sidebar.unified-sidebar nav{position:relative;min-height:0;scrollbar-width:thin}
+body.sakira-oval #sakira-sidebar.unified-sidebar .menu li{border:0!important}
+body.sakira-oval #sakira-sidebar.unified-sidebar .sidebar-account{background:#00473c80!important;border:1px solid #cdb374!important;border-radius:20px!important;padding:7px!important;margin-top:auto!important}
+body.sakira-oval #sakira-sidebar.unified-sidebar .sidebar-identity{border:0!important;border-radius:14px!important;padding:5px!important}
+body.sakira-oval #sakira-sidebar.unified-sidebar .sidebar-avatar{width:38px!important;height:38px!important;background:#005446!important;color:#fff8e8!important;border:1px solid #dbbd76!important;font:500 20px/1 'Segoe UI',sans-serif!important}
+body.sakira-oval #sakira-sidebar.unified-sidebar .sidebar-account-name small{color:#ecd7a2!important}
+body.sakira-oval:is(.oval-nav-expanded,.nav-mobile-open) #sakira-sidebar.unified-sidebar .menu{gap:5px!important;margin:4px 0 12px!important;align-items:stretch!important}
+body.sakira-oval:is(.oval-nav-expanded,.nav-mobile-open) #sakira-sidebar.unified-sidebar .menu li.menu-title{display:block!important;width:auto!important;min-height:0!important;padding:13px 12px 5px!important;margin:0!important;border:0!important;font:500 9px/1.5 'Segoe UI',sans-serif!important;letter-spacing:1.6px!important;color:#e6ca86!important;background:none!important}
+body.sakira-oval:is(.oval-nav-expanded,.nav-mobile-open) #sakira-sidebar.unified-sidebar .menu li a{display:flex!important;min-height:51px!important;height:auto!important;padding:8px 12px!important;gap:12px!important;border:0!important;border-radius:26px!important;background:transparent!important;box-shadow:none!important;transform:none!important}
+body.sakira-oval:is(.oval-nav-expanded,.nav-mobile-open) #sakira-sidebar.unified-sidebar .menu li a .nav-icon{display:grid!important;place-items:center!important;flex:0 0 35px!important;width:35px!important;height:35px!important;border:1px solid #d9b968!important;border-radius:50%!important;background:#004d4080!important;color:#ecd28a!important;padding:6px!important}
+body.sakira-oval:is(.oval-nav-expanded,.nav-mobile-open) #sakira-sidebar.unified-sidebar .menu li a .nav-icon svg{width:22px!important;height:22px!important;stroke-width:1.65!important}
+body.sakira-oval:is(.oval-nav-expanded,.nav-mobile-open) #sakira-sidebar.unified-sidebar .menu li a .sk-menu-label{font:500 14px/1.4 'Segoe UI',Arial,sans-serif!important;letter-spacing:0!important;color:#fff9e9!important;text-shadow:none!important}
+body.sakira-oval:is(.oval-nav-expanded,.nav-mobile-open) #sakira-sidebar.unified-sidebar .menu li a.active{width:calc(100% + 15px)!important;border:0!important;border-radius:27px 0 0 27px!important;background:var(--ov-paper,#faf8f0)!important;box-shadow:none!important;overflow:visible!important;isolation:isolate}
+body.sakira-oval:is(.oval-nav-expanded,.nav-mobile-open) #sakira-sidebar.unified-sidebar .menu li a.active .sk-menu-label{color:#005043!important;font-weight:600!important}
+body.sakira-oval:is(.oval-nav-expanded,.nav-mobile-open) #sakira-sidebar.unified-sidebar .menu li a.active .nav-icon{background:#005446!important;color:#fff7dc!important}
+body.sakira-oval:is(.oval-nav-expanded,.nav-mobile-open) #sakira-sidebar.unified-sidebar .menu li a.active:before,body.sakira-oval:is(.oval-nav-expanded,.nav-mobile-open) #sakira-sidebar.unified-sidebar .menu li a.active:after{content:''!important;display:block!important;position:absolute!important;right:0!important;left:auto!important;width:18px!important;height:18px!important;border:0!important;box-shadow:none!important;opacity:1!important;z-index:-1!important;pointer-events:none!important;transform:none!important}
+body.sakira-oval:is(.oval-nav-expanded,.nav-mobile-open) #sakira-sidebar.unified-sidebar .menu li a.active:before{top:-18px!important;bottom:auto!important;background:radial-gradient(circle at 0 0,transparent 17.5px,var(--ov-paper,#faf8f0) 18px)!important}
+body.sakira-oval:is(.oval-nav-expanded,.nav-mobile-open) #sakira-sidebar.unified-sidebar .menu li a.active:after{bottom:-18px!important;top:auto!important;background:radial-gradient(circle at 0 100%,transparent 17.5px,var(--ov-paper,#faf8f0) 18px)!important}
+@media(max-height:650px){body.sakira-oval:is(.oval-nav-expanded,.nav-mobile-open) #sakira-sidebar.unified-sidebar .menu{gap:3px!important}body.sakira-oval:is(.oval-nav-expanded,.nav-mobile-open) #sakira-sidebar.unified-sidebar .menu li a{min-height:44px!important;padding:6px 11px!important}body.sakira-oval:is(.oval-nav-expanded,.nav-mobile-open) #sakira-sidebar.unified-sidebar .menu li.menu-title{padding-top:8px!important}}
+
+/* Fix legacy expanded-state rules overriding Sasirangan and separators. */
+body.sakira-oval.oval-nav-expanded #sakira-sidebar.unified-sidebar,body.sakira-oval.nav-mobile-open #sakira-sidebar.unified-sidebar{background:url('../images/sakira-sidebar-diamond.svg') left top/42px 158px repeat-y,linear-gradient(120deg,#00483f,#00634f 65%,#004b40)!important;border-right:0!important}
+body.sakira-oval.oval-nav-expanded #sakira-sidebar.unified-sidebar:before,body.sakira-oval.nav-mobile-open #sakira-sidebar.unified-sidebar:before,body.sakira-oval #sakira-sidebar.unified-sidebar:after{display:none!important}
+body.sakira-oval.oval-nav-expanded #sakira-sidebar.unified-sidebar .menu li:not(:last-child),body.sakira-oval.nav-mobile-open #sakira-sidebar.unified-sidebar .menu li:not(:last-child),body.sakira-oval.oval-nav-expanded #sakira-sidebar.unified-sidebar .menu li,body.sakira-oval.nav-mobile-open #sakira-sidebar.unified-sidebar .menu li{border:0!important;border-bottom:0!important;padding-bottom:0!important;box-shadow:none!important}
+body.sakira-oval.oval-nav-expanded #sakira-sidebar.unified-sidebar .brand,body.sakira-oval.nav-mobile-open #sakira-sidebar.unified-sidebar .brand{border:0!important;border-bottom:0!important;margin-bottom:8px!important}
+body.sakira-oval #sakira-sidebar.unified-sidebar .menu-title:before,body.sakira-oval #sakira-sidebar.unified-sidebar .menu-title:after{display:none!important}
+body.sakira-oval #sakira-sidebar.unified-sidebar .sidebar-switch-account{display:flex!important;align-items:center!important;justify-content:center!important;gap:10px!important;color:#fff6dc!important;font:500 13px/1.5 'Segoe UI',sans-serif!important;min-height:38px!important}
+body.sakira-oval:not(.oval-nav-expanded):not(.nav-mobile-open) #sakira-sidebar.unified-sidebar .sidebar-login-label{display:none!important}

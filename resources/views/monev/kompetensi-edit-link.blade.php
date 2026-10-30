@@ -1,0 +1,5 @@
+@can('manage-kinerja')
+@php $recoverEdit = $errors->any() && old('year_action') !== 'create' && (int) old('year') === (int) $editYear; @endphp
+<dialog class="oy-dialog" id="ka-edit-{{ $editYear }}" aria-labelledby="ka-edit-title-{{ $editYear }}" @if($recoverEdit) data-oy-reopen @endif><header><h2 id="ka-edit-title-{{ $editYear }}">Edit Link {{ $editYear }}</h2><button type="button" data-oy-close aria-label="Tutup popup">×</button></header>
+<form method="POST" action="{{ route('monev.documents.store', ['category' => $category]) }}">@csrf<input type="hidden" name="year" value="{{ $editYear }}"><label for="ka-edit-url-{{ $editYear }}">Link dokumen</label><input id="ka-edit-url-{{ $editYear }}" name="url" type="url" maxlength="2048" value="{{ $recoverEdit ? old('url') : $editUrl }}" placeholder="https://docs.google.com/spreadsheets/d/..."><small>Kosongkan untuk menonaktifkan dokumen tahun ini.</small><div class="oy-actions"><button type="submit">Simpan Link</button><button type="button" data-oy-close>Batal</button></div></form></dialog>
+@endcan

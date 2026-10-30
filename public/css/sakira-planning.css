@@ -1,0 +1,48 @@
+body.planning-design .content{max-width:none}
+.planning{max-width:1440px;margin:0 auto;color:#194d49}
+.planning .plan-hero{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:26px 30px;margin-bottom:18px;border-radius:24px;border:1px solid #ffffffdf;background:linear-gradient(115deg,#fffffff2,#daf0e7e8);box-shadow:0 8px 28px #164f4210;backdrop-filter:blur(8px)}
+.plan-eyebrow{display:block;font-size:10px;font-weight:700;letter-spacing:1.8px;color:#448377;margin-bottom:10px}
+.planning .plan-hero h1{font-size:clamp(26px,2.4vw,34px);font-weight:700;letter-spacing:-.8px;margin:0 0 10px;line-height:1.2}
+.planning .plan-hero p{font-size:13px;line-height:1.7;color:#5e7b73;margin:0}
+.planning .plan-art{width:132px;flex-shrink:0}
+.planning .plan-art svg{display:block;width:100%;height:auto}
+.planning .manage{padding:16px 20px;border:1px solid #d5e8ddb5;border-radius:15px;background:#f4fff7e8;margin-bottom:18px;backdrop-filter:blur(8px)}
+.planning .manage summary{cursor:pointer;font-size:13px;font-weight:600;color:#216c59}
+.planning .plan-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.planning .year-card{position:relative;min-width:0;padding:22px;border:1px solid #ffffffed;border-radius:22px;background:linear-gradient(145deg,#fffffff0,#edf8f1e8);backdrop-filter:blur(8px);box-shadow:0 8px 24px #15473a0d}
+.planning .year-card:before{content:'';position:absolute;left:24px;top:0;width:52px;height:3px;background:#d7b86a;border-radius:0 0 4px 4px}
+.planning .year-top{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:17px}
+.planning .year-label{font-size:9px;letter-spacing:1.4px;font-weight:600;color:#749085}
+.planning .year-top h2{font-size:32px;font-weight:700;letter-spacing:-1px;line-height:1;margin:6px 0 0;color:#1c6054}
+.planning .year-tag{padding:7px 10px;border:1px solid #e6d5a55c;border-radius:20px;background:#f7efd8;color:#85713d;font-size:10px;white-space:nowrap}
+.planning .sheet-link,.planning .disabled-sheet{display:flex;align-items:center;gap:13px;padding:15px;margin-top:10px;border:1px solid #cfe5d9;border-radius:13px;background:#ffffffa6;min-height:76px;text-decoration:none}
+.planning .sheet-link{transition:background .15s,border-color .15s,transform .15s}
+.planning .sheet-link:hover{background:#e0f3e9;border-color:#86bdaa;transform:translateY(-2px)}
+.planning .sheet-icon{width:30px;height:35px;color:#208c6b;flex-shrink:0}
+.planning .sheet-text{min-width:0;flex:1}
+.planning .sheet-text strong,.planning .disabled-sheet strong{display:block;font-size:13px;font-weight:600;line-height:1.5;overflow-wrap:anywhere}
+.planning .sheet-text small,.planning .disabled-sheet small{display:block;font-size:10px;color:#789487;line-height:1.5;margin-top:4px}
+.planning .external{display:grid;place-items:center;margin-left:auto;width:28px;height:28px;border-radius:9px;background:#e2f3ea;color:#36826c;font-size:17px;flex-shrink:0}
+.planning .disabled-sheet{background:#f3f7f37a;border-style:dashed;color:#80988c}
+.planning .empty-sheet-icon{display:grid;place-items:center;width:30px;flex-shrink:0;font-size:28px;color:#b1c4b7}
+.planning .detail-link{display:inline-block;font-size:11px;font-weight:600;color:#28755f;text-decoration:none;margin-top:16px;line-height:1.5}
+.planning .detail-link:hover{text-decoration:underline}
+.planning .card-settings{margin-top:15px;padding-top:13px;border-top:1px solid #d9e8de}
+.planning .card-settings summary{cursor:pointer;font-size:11px;color:#628978}
+.planning .link-form{margin-top:16px}
+.planning .link-form label{display:block;margin:13px 0 7px;font-size:12px;font-weight:600;color:#365d55}
+.planning .link-form input{width:100%;padding:12px;border:1px solid #cbded4;border-radius:9px;background:#fcfdfc;font-size:13px;min-height:44px}
+.planning .link-form button{margin-top:14px;padding:12px 18px;min-height:44px;border:0;border-radius:10px;background:#226c58;color:#fff;cursor:pointer;font-size:12px;font-weight:600}
+.planning .hint,.planning .plan-note{font-size:11px;line-height:1.7;color:#6b8477;margin-top:12px}
+.planning .plan-note{padding:12px 16px;background:#ffffffc7;border-radius:12px}
+.planning .message{padding:14px;margin-bottom:18px;border-radius:12px;background:#e3f4e8;color:#245b3d;font-size:13px}
+.planning .message.error{background:#fcebec;color:#9a293d}
+@media(max-width:1050px){.planning .plan-grid{grid-template-columns:1fr}.planning .plan-hero{padding:24px}}
+@media(max-width:600px){.planning .plan-hero{padding:20px;gap:10px}.planning .plan-art{width:75px}.planning .plan-hero h1{font-size:25px}.planning .plan-hero p{font-size:12px}.planning .year-card{padding:18px}.planning .year-top h2{font-size:29px}.planning .year-tag{font-size:9px}.planning .sheet-link,.planning .disabled-sheet{padding:12px;min-height:76px}.planning .link-form input{font-size:16px}.planning .manage{padding:16px}}
+@media(prefers-reduced-motion:reduce){.planning .sheet-link{transition:none}}
+
+/* Align planning cards with the top bar instead of centering a capped column. */
+body.planning-design .planning{width:100%;max-width:none;margin:0}
+body.planning-design .content{max-width:none;min-width:0}
+@media(min-width:761px){body.sakira-shell.planning-design:not(.nav-collapsed) .content{margin-left:308px;padding-left:16px;padding-right:24px}body.sakira-shell.planning-design.nav-collapsed .content{margin-left:0;padding-left:24px}}
+@media(max-width:760px){body.sakira-shell.planning-design .content{margin-left:0;padding:14px}}

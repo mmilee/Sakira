@@ -1,0 +1,20 @@
+PAKET DASHBOARD SaKiRa
+
+1. Ekstrak seluruh ZIP; jangan pindahkan index.html tanpa folder assets.
+2. Klik dua kali index.html untuk melihat dashboard. Tidak perlu internet.
+3. Untuk XAMPP: salin folder sakira-dashboard ke C:\xampp\htdocs, jalankan Apache, buka http://localhost/sakira-dashboard/ . index.php adalah pembungkus halaman mandiri.
+4. Tautan menu aplikasi di assets/config.js bagian menu. Isi alamat/rute aplikasi SaKiRa yang sudah ada.
+5. Tautan e-Monev dapat diatur melalui tombol Atur tautan (tersimpan per browser), atau permanen untuk semua pengguna melalui assets/config.js bagian apps. Tidak ada alamat resmi yang ditebak.
+6. CSS: assets/style.css. Interaksi dan data contoh: assets/app.js.
+7. Klik menu lipat, pilih tahun, buka rincian atau penjelasan, dan atur tautan untuk mencoba interaksi.
+
+CAKUPAN
+Paket ini adalah implementasi halaman Beranda dari desain pilihan, bukan aplikasi PHP/MySQL lengkap. Tidak ada login, database, modul kinerja lain atau penghitung pengguna nyata. Semua angka dan profil adalah ilustrasi. Data pengguna aktif 3 adalah contoh statis. Grafik indikator menampilkan 4 dari 12 indikator ilustrasi; bukan semua indikator. Foto, logo dan motif pada tampilan berasal dari desain referensi yang dipilih, bukan berkas asli instansi. Ganti dengan berkas resmi ketika integrasi. Desain asli ada di assets/desain-referensi.png.
+
+Layout mengikuti desain pilihan dan responsif; HTML/teks/grafik dapat berbeda sedikit karena font dan ukuran layar. Paket tidak diklaim identik piksel. Menu yang belum terhubung menampilkan pemberitahuan, bukan modul palsu. Untuk menerapkan ke Laravel dan menjaga fungsi lama, diperlukan ZIP kode aplikasi lama. Jangan menimpa proyek lama dengan paket ini.
+
+PERUBAHAN TERBARU
+Banner Selamat datang dibuat menyambung secara visual dengan menu kiri: tanpa celah putih dan tanpa sudut melengkung. Header putih tetap berada di atas area konten. Tata letak kartu di bawah dipertahankan.
+
+VALIDASI
+Sintaks JavaScript dan kelengkapan berkas/aset diperiksa. Pemeriksaan browser otomatis belum dapat dilakukan karena browser pengujian tidak tersedia. PHP tidak dijalankan di lingkungan pembuatan paket ini.

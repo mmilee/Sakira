@@ -1,0 +1,116 @@
+{
+  "2025": [
+    {
+      "title": "Meningkatnya Pelayanan Kekarantinaan di Pintu Masuk Negara dan Wilayah",
+      "rows": [
+        {
+          "code": "INDIKATOR 01",
+          "name": "Indeks deteksi faktor risiko penyakit di Pelabuhan / Bandara / PLBDN",
+          "value": "0,97",
+          "unit": "Nilai"
+        },
+        {
+          "code": "INDIKATOR 02",
+          "name": "Persentase faktor risiko penyakit di pintu masuk yang dikendalikan pada orang, alat angkut, barang dan lingkungan",
+          "value": "100%",
+          "unit": "Persen"
+        },
+        {
+          "code": "INDIKATOR 03",
+          "name": "Indeks Pengendalian Faktor Risiko di Pelabuhan / Bandara / PLBDN",
+          "value": "1",
+          "unit": "Nilai"
+        }
+      ]
+    },
+    {
+      "title": "Meningkatnya Dukungan Manajemen dan Pelaksanaan Tugas Teknis lainnya pada Program Penanggulangan Penyakit",
+      "rows": [
+        {
+          "code": "INDIKATOR 01",
+          "name": "Nilai Kinerja Anggaran",
+          "value": "88",
+          "unit": "Nilai"
+        },
+        {
+          "code": "INDIKATOR 02",
+          "name": "Nilai Indikator Kinerja Pelaksanaan Anggaran",
+          "value": "94",
+          "unit": "Nilai"
+        },
+        {
+          "code": "INDIKATOR 03",
+          "name": "Kinerja implementasi WBK satker",
+          "value": "75",
+          "unit": "Nilai"
+        },
+        {
+          "code": "INDIKATOR 04",
+          "name": "Persentase ASN yang ditingkatkan kompetensinya",
+          "value": "92%",
+          "unit": "Persen"
+        },
+        {
+          "code": "INDIKATOR 05",
+          "name": "Persentase Realisasi Anggaran",
+          "value": "96%",
+          "unit": "Persen"
+        }
+      ]
+    }
+  ],
+  "2026": [
+    {
+      "title": "Meningkatnya Pintu Masuk yang Melaksanakan Deteksi Penyakit dan Faktor Risiko Kesehatan Berpotensi KLB / Wabah",
+      "rows": [
+        {
+          "code": "IKK. 24.2.1",
+          "name": "Persentase Pintu Masuk yang Melaksanakan Deteksi Penyakit dan Faktor Risiko Kesehatan Berpotensi KLB / Wabah",
+          "value": "76%",
+          "unit": "Persen"
+        }
+      ]
+    },
+    {
+      "title": "Meningkatnya Kualitas Layanan Dukungan Manajemen dan Pelaksanaan Tugas Teknis Lainnya",
+      "rows": [
+        {
+          "code": "IKM 33.1.1",
+          "name": "Nilai Sistem Akuntabilitas Kinerja Instansi Pemerintah",
+          "value": "83",
+          "unit": "Nilai"
+        },
+        {
+          "code": "IKM 33.2.1",
+          "name": "Nilai Kinerja Anggaran",
+          "value": "92,75",
+          "unit": "Nilai"
+        },
+        {
+          "code": "IKM 33.4.1",
+          "name": "Persentase Rekomendasi Hasil Pemeriksaan BPK yang telah tuntas ditindaklanjuti",
+          "value": "95%",
+          "unit": "Persen"
+        },
+        {
+          "code": "IKD 33.1.1",
+          "name": "Persentase Realisasi Anggaran",
+          "value": "96%",
+          "unit": "Persen"
+        },
+        {
+          "code": "IKD 33.1.2",
+          "name": "Penerbitan Dokumen Layanan Kekarantinaan Kesehatan untuk Alat Angkut Dalam Kategori Merah kurang dari 2×24 jam",
+          "value": "95%",
+          "unit": "Persen"
+        },
+        {
+          "code": "IKD 33.1.3",
+          "name": "Penyalahgunaan Kewenangan Kepala Balai Kekarantinaan Kesehatan Zero Tolerance",
+          "value": "0",
+          "unit": "Penemuan"
+        }
+      ]
+    }
+  ]
+}

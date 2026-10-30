@@ -1,0 +1,40 @@
+body.sakira-shell .monev-workspace .ma-year-tabs{display:flex;gap:12px;overflow-x:auto;margin:0 0 16px;padding:3px 0 6px;scrollbar-width:thin}
+body.sakira-shell .monev-workspace .ma-year-tabs a{display:flex;align-items:center;justify-content:center;gap:12px;flex:1 0 115px;min-height:55px;padding:12px 20px;border:1px solid #dfd9c3;border-radius:18px;background:#fffdf6;color:#24574b;text-decoration:none;font:600 16px 'Segoe UI',Arial,sans-serif;transition:background .2s}
+body.sakira-shell .monev-workspace .ma-year-tabs a.is-active{background:linear-gradient(135deg,#166c56,#075044);color:white;border-color:#166c56;box-shadow:0 4px 12px #13584418}
+body.sakira-shell .monev-workspace .ma-year-tabs a:hover{box-shadow:0 4px 12px #13584418}
+body.sakira-shell .monev-workspace .ma-year-tabs svg{width:22px;height:22px;flex-shrink:0}
+body.sakira-shell .monev-workspace .monev-year{position:relative;border-radius:23px;background:#fffdf7;padding:20px!important;border:1px solid #ded9c2}
+body.sakira-shell .monev-workspace .monev-year-content{display:grid!important;grid-template-columns:145px minmax(180px,280px) minmax(0,1fr)!important;align-items:center;gap:24px!important;padding:8px 0!important;min-height:220px!important}
+body.sakira-shell .content .monev-workspace .monev-year-heading h2{font-size:46px!important;line-height:1.15!important;margin:14px 0!important;color:#0d5548}
+body.sakira-shell .monev-workspace .monev-year-label{font-size:10px!important;padding:7px 10px;letter-spacing:.6px}
+body.sakira-shell .monev-workspace .monev-status{font-size:10px!important;padding:5px 8px}
+body.sakira-shell .monev-workspace .monev-art{width:100%!important;height:210px!important;min-height:0!important;border-radius:17px!important;overflow:hidden;display:block}
+body.sakira-shell .monev-workspace .monev-art img{width:100%;height:100%;object-fit:cover}
+body.sakira-shell .monev-workspace .monev-year-copy{min-width:0;padding:32px 8px 4px 22px!important;border-left:1px solid #e4dfca}
+body.sakira-shell .content .monev-workspace .monev-year-copy h3{font-size:23px!important;line-height:1.3!important;margin:0 0 12px!important;color:#105345}
+body.sakira-shell .content .monev-workspace .monev-year-copy p{font-size:13px!important;line-height:1.75!important;margin:0 0 12px!important;color:#688067}
+body.sakira-shell .monev-workspace .ma-helper{display:block;font-size:11px!important;color:#70826e;margin-top:18px}
+body.sakira-shell .monev-workspace .ma-edit{position:absolute;right:18px;top:15px;display:flex;align-items:center;gap:7px;border:1px solid #d4e3ce;background:#eaf3e3;color:#285e49;border-radius:22px;padding:8px 14px;font:600 12px 'Segoe UI',Arial,sans-serif;cursor:pointer;z-index:2}
+body.sakira-shell .monev-workspace .ma-edit svg{width:17px;height:17px}
+body.sakira-shell .monev-workspace .im-documents>summary{display:flex;justify-content:space-between;align-items:center;font-size:14px!important;font-weight:600;padding:16px 20px}
+body.sakira-shell .monev-workspace .im-documents>summary>span{transition:transform .2s}
+body.sakira-shell .monev-workspace .im-documents[open]>summary>span{transform:rotate(180deg)}
+body.sakira-shell .monev-workspace .ma-dialog{position:fixed!important;inset:0!important;margin:auto!important;width:min(510px,calc(100vw - 30px))!important;height:fit-content;max-height:calc(100dvh - 36px);overflow:auto;padding:24px!important;border:1px solid #b9a265;border-radius:23px;background:#fffdf4;color:#1b5947;box-shadow:0 25px 80px #052e2855}
+body.sakira-shell .monev-workspace .ma-dialog:not([open]){display:none!important}
+body.sakira-shell .monev-workspace .ma-dialog[open]{display:block!important}
+body.sakira-shell .monev-workspace .ma-dialog::backdrop{background:#05292399;backdrop-filter:blur(3px)}
+body.sakira-shell .monev-workspace .ma-dialog header{display:flex;justify-content:space-between;align-items:start;gap:15px;margin-bottom:18px}
+body.sakira-shell .monev-workspace .ma-dialog header small{font-size:9px;letter-spacing:1.4px;color:#8a7439}
+body.sakira-shell .content .monev-workspace .ma-dialog h2{font-size:22px!important;margin:7px 0 0}
+body.sakira-shell .monev-workspace .ma-dialog header button{border:1px solid #d6dec8;border-radius:50%;width:32px;height:32px;background:white;color:#456a54;font-size:23px;cursor:pointer}
+body.sakira-shell .monev-workspace .ma-dialog form{display:grid;gap:10px;margin:0}
+body.sakira-shell .monev-workspace .ma-dialog label{font-size:13px!important;font-weight:600}
+body.sakira-shell .monev-workspace .ma-dialog input{width:100%;min-width:0;box-sizing:border-box;border:1px solid #c5d8c2;border-radius:12px;padding:12px;color:#205544;background:white;font-size:14px!important}
+body.sakira-shell .monev-workspace .ma-dialog form small{font-size:11px!important;line-height:1.6;color:#75856d}
+body.sakira-shell .monev-workspace .ma-dialog button[type=submit]{border:1px solid #175b46;border-radius:24px;padding:11px 18px;background:linear-gradient(#247b5e,#115741);color:white;font-size:13px;cursor:pointer;margin-top:6px}
+body.sakira-shell .monev-workspace .ma-cancel{width:100%;border:1px solid #d7ddc5;border-radius:24px;padding:10px;margin-top:10px;background:#f6f7ee;color:#60725b;cursor:pointer}
+body.sakira-shell .monev-workspace .ma-edit:focus-visible,body.sakira-shell .monev-workspace .ma-year-tabs a:focus-visible,body.sakira-shell .monev-workspace .ma-dialog input:focus-visible{outline:3px solid #c39c42;outline-offset:3px}
+@media(max-width:1100px){body.sakira-shell .monev-workspace .monev-year-content{grid-template-columns:110px 220px minmax(0,1fr)!important;gap:16px!important}body.sakira-shell .monev-workspace .monev-art{height:190px!important}body.sakira-shell .content .monev-workspace .monev-year-heading h2{font-size:39px!important}}
+@media(max-width:900px){body.sakira-shell .monev-workspace .monev-year-content{grid-template-columns:120px minmax(0,1fr)!important;padding-top:35px!important}body.sakira-shell .monev-workspace .monev-year-copy{grid-column:1/-1;border-left:0;border-top:1px solid #e4dfca;padding:17px 0 0!important}body.sakira-shell .monev-workspace .monev-art{height:190px!important}}
+@media(max-width:520px){body.sakira-shell .monev-workspace .monev-year{padding:14px!important}body.sakira-shell .monev-workspace .monev-year-content{grid-template-columns:95px minmax(0,1fr)!important;gap:12px!important}body.sakira-shell .monev-workspace .monev-art{height:150px!important}body.sakira-shell .content .monev-workspace .monev-year-heading h2{font-size:34px!important}body.sakira-shell .monev-workspace .ma-year-tabs a{flex-basis:95px;padding:10px 14px;min-height:48px;font-size:14px}body.sakira-shell .content .monev-workspace .monev-year-copy h3{font-size:20px!important}}
+@media(prefers-reduced-motion:reduce){body.sakira-shell .monev-workspace .im-documents>summary>span{transition:none}}

@@ -1,0 +1,68 @@
+.sakira-password-field{position:relative}.form-field .sakira-password-field input{padding-right:136px}.sakira-password-toggle{position:absolute;right:7px;top:50%;transform:translateY(-50%);display:flex;align-items:center;gap:6px;min-height:34px;padding:6px 9px;border:0;border-radius:7px;background:#e8f3ee;color:#246e62;font:inherit;font-size:11px;font-weight:600;cursor:pointer}.sakira-password-toggle[hidden]{display:none}.sakira-password-toggle:hover{background:#d7eae2}.sakira-password-toggle svg{width:18px;height:18px;flex-shrink:0}.sakira-password-toggle [hidden]{display:none}.auth-divider{display:flex;align-items:center;gap:14px;font-size:11px;color:#7c9494;margin:24px 0 16px}.auth-divider:before,.auth-divider:after{content:"";height:1px;background:#deebe5;flex:1}.auth-register-link{display:block;width:100%;text-decoration:none;text-align:center;padding:13px 18px;border:1px solid #98c5b7;border-radius:11px;background:#f0f8f4;color:#1d6659;font-size:13px;font-weight:600}.auth-register-link:hover{background:#e0f2e9}.auth-account-switch{text-align:center;font-size:12px!important;line-height:1.8;color:#6c8588;margin:22px 0 0!important}.auth-account-switch a{color:#256f60;font-weight:600;text-decoration:underline;text-underline-offset:3px}.register-panel{max-width:980px}.register-panel .login-form{padding-top:36px;padding-bottom:32px}.register-panel .login-form>p{margin-bottom:24px}.register-panel .form-field{margin-bottom:16px}.register-panel .login-caption{margin-top:20px}.auth-hint{font-size:11px!important;line-height:1.6;color:#728b87;margin:7px 0 0!important}
+@media(max-width:420px){.form-field .sakira-password-field input{padding-right:125px}.sakira-password-toggle{font-size:10px;padding:6px}.register-panel .login-form{padding:28px 22px}}
+/* Keep the form readable when the phone keyboard or larger text is used. */
+.login-panel>section{min-width:0}
+.login-page{background-image:linear-gradient(120deg,rgba(10,54,58,.32),rgba(226,246,235,.18)),url('../images/bkk-kantor-tanpa-orang.jpg')}
+.login-panel{border:1px solid rgba(255,255,255,.8);background:rgba(246,253,249,.92);box-shadow:0 28px 80px rgba(8,44,47,.25);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px)}
+.login-intro{position:relative;isolation:isolate;background:radial-gradient(circle at 0 0,rgba(100,223,183,.24),transparent 60%),linear-gradient(155deg,rgba(20,91,92,.97),rgba(9,51,62,.97))}
+.login-intro:after{content:"";position:absolute;z-index:-1;width:260px;height:260px;right:-120px;bottom:-130px;border:1px solid rgba(176,237,214,.24);border-radius:50%;box-shadow:0 0 0 40px rgba(176,237,214,.04),0 0 0 80px rgba(176,237,214,.025);pointer-events:none}
+.login-intro .eyebrow{color:#c1eadb}
+.login-intro h1{line-height:1.18}
+.login-form h2{color:#124b4e}
+.form-field input{background:rgba(255,255,255,.88);border-color:#cadfd6;box-shadow:0 2px 6px rgba(24,78,65,.025)}
+.form-field input:focus{background:#fff;border-color:#379b80;outline-color:#379b80}
+.login-options input[type=checkbox]{accent-color:#197762}
+.login-submit{background:linear-gradient(110deg,#14695f,#25876a);box-shadow:0 8px 20px rgba(23,109,86,.18)}
+.login-submit:hover{background:linear-gradient(110deg,#10554e,#1c725b)}
+.auth-register-link{background:rgba(255,255,255,.6);border-color:#8fbfad;color:#165b4c}
+.login-caption{padding-top:18px;border-top:1px solid #d9e9e1}
+@media(prefers-reduced-transparency:reduce){.login-panel{background:#f6fdf9;backdrop-filter:none;-webkit-backdrop-filter:none}}
+.login-form .form-error,.login-form .form-notice{overflow-wrap:anywhere}
+.auth-highlight{color:#f4e498}
+.auth-features{list-style:none;padding:0;margin:22px 0 6px;display:grid;gap:14px}
+.auth-features li{display:flex;align-items:center;gap:13px}
+.auth-feature-icon{display:grid;place-items:center;width:38px;height:38px;flex-shrink:0;border-radius:12px;background:rgba(189,242,218,.1);border:1px solid rgba(210,247,232,.15);color:#d1edb4;font-size:23px}
+.auth-features strong{display:block;font-size:13px;line-height:1.5;font-weight:600;color:#f1fbf7}
+.auth-features small{display:block;font-size:11px;line-height:1.6;color:#c0ddd5;margin-top:2px}
+.login-intro footer{padding-top:28px}
+.auth-mobile-brand{display:none}
+.login-panel{grid-template-columns:1fr 1.05fr;border-radius:38px;border-color:rgba(255,255,255,.48);background:radial-gradient(ellipse at 90% 10%,rgba(255,255,255,.93),transparent 65%),linear-gradient(130deg,rgba(169,220,204,.9),rgba(240,252,246,.94));box-shadow:0 32px 90px rgba(8,44,47,.22),inset 0 1px 0 rgba(255,255,255,.7)}
+.login-form{background:radial-gradient(ellipse at 100% 0%,rgba(255,255,255,.48),transparent 65%),linear-gradient(145deg,rgba(215,244,233,.18),rgba(255,255,255,.28))}
+.login-intro{overflow:hidden;padding:46px 40px;background:radial-gradient(ellipse at 0% 0%,rgba(83,193,157,.5),transparent 70%),linear-gradient(135deg,#166e68 0%,#0d5259 55%,rgba(17,92,87,.84) 100%);border-radius:0 64px 64px 0;box-shadow:12px 0 36px rgba(24,97,81,.08)}
+.login-intro h1{font-size:38px;letter-spacing:-1px}
+.login-intro footer:before{content:"";display:block;width:42px;height:1px;background:#99c8bb;margin-bottom:18px}
+.login-submit{border-radius:16px}
+.login-caption{font-size:10px}
+@media(max-width:760px){
+    .login-page{min-height:100vh;min-height:100svh;padding:20px 16px;align-items:start}
+    .login-panel{width:100%;max-width:460px;grid-template-columns:1fr;border-radius:30px;margin:auto;background:radial-gradient(ellipse at 0% 0%,rgba(173,227,209,.93),transparent 70%),linear-gradient(150deg,rgba(239,252,245,.96),rgba(224,246,236,.9))}
+    .login-intro{display:none}
+    .auth-mobile-brand{display:flex;align-items:center;justify-content:center;gap:10px;margin:0 0 22px;color:#143f44;font-size:20px}
+    .auth-mobile-brand img{width:40px;height:40px;object-fit:contain}
+    .login-form h2,.login-form>p{text-align:center}
+    .login-logo{width:90px;height:56px}
+    .login-intro .eyebrow{margin-top:14px;font-size:10px;line-height:1.6;letter-spacing:1.2px}
+    .login-intro h1{font-size:28px;line-height:1.2;letter-spacing:-.8px}
+    .login-intro p{font-size:12px;line-height:1.6;margin-top:8px}
+    .login-intro footer{font-size:11px;line-height:1.6;padding-top:14px}
+    .login-form,.register-panel .login-form{padding:30px 24px}
+    .login-form h2{font-size:25px;line-height:1.25}
+    .login-form>p{margin-bottom:22px}
+    .form-field input{font-size:16px;min-height:50px}
+    .form-field label{font-size:13px;line-height:1.5}
+    .sakira-password-toggle{min-width:44px;min-height:44px;font-size:11px;padding:8px}
+    .form-field .sakira-password-field input{padding-right:136px}
+    .login-submit,.auth-register-link{min-height:48px;font-size:14px;line-height:1.5}
+    .login-options{gap:8px 16px;line-height:1.5;margin-bottom:18px}
+    .login-options label,.login-options a{min-height:44px;display:flex;align-items:center}
+    .login-options input[type=checkbox]{width:18px;height:18px;flex-shrink:0}
+    .auth-account-switch a{display:inline-block;padding:10px 0}
+}
+@media(max-width:360px){
+    .login-page{padding:12px 10px}
+    .login-intro{padding:20px}
+    .login-form,.register-panel .login-form{padding:24px 18px}
+    .login-intro h1{font-size:25px}
+    .sakira-password-toggle [data-password-label]{display:none}
+    .form-field .sakira-password-field input{padding-right:62px}
+}

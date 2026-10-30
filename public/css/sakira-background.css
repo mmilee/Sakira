@@ -1,0 +1,17 @@
+.sakira-shell,.login-page{background-image:linear-gradient(120deg,rgba(248,251,250,.20),rgba(242,248,247,.26)),url('../images/bkk-kantor-tanpa-orang.jpg');background-position:center;background-size:cover;background-repeat:no-repeat;background-attachment:fixed}.topbar{background:rgba(255,255,255,.78);padding:12px 18px;border:1px solid rgba(255,255,255,.7);border-radius:18px;backdrop-filter:blur(8px)}@media(max-width:700px){.sakira-shell,.login-page{background-attachment:scroll}}
+.sakira-shell .sidebar{background:radial-gradient(ellipse at 0 0,rgba(67,181,151,.27),transparent 55%),linear-gradient(165deg,#104f55,#07303d);border-right:1px solid rgba(187,237,222,.15);box-shadow:8px 0 30px rgba(6,46,48,.14)}
+.sakira-shell .sidebar .brand{gap:12px;padding:0 0 8px}
+.sakira-shell .sidebar .brand h2{font-size:27px;letter-spacing:-.6px;color:#f1fcf7}
+.sakira-shell .sidebar .brand p{color:#c0ddd6;font-size:11px;line-height:1.6}
+.sakira-shell .sidebar .instansi{color:#c5ded7;font-size:12px;line-height:1.8;border-bottom-color:rgba(185,230,214,.16)}
+.sakira-shell .sidebar .menu li{margin:6px 0}
+.sakira-shell .sidebar .menu-title{font-size:10px;font-weight:600;letter-spacing:1px;color:#9fc7bc;padding:24px 12px 8px}
+.sakira-shell .sidebar .menu a{display:flex;align-items:center;gap:11px;min-height:48px;padding:11px 12px;border:1px solid transparent;border-radius:13px;color:#e1f1eb;font-size:13px;line-height:1.5;text-decoration:none}
+.sakira-shell .sidebar .nav-icon{display:grid;place-items:center;width:30px;height:30px;flex-shrink:0;border-radius:9px;background:rgba(186,238,214,.07);color:#aadaca;font-size:19px}
+.sakira-shell .sidebar .menu a:hover{background:rgba(211,245,230,.1);border-color:rgba(204,239,221,.12);color:#fff}
+.sakira-shell .sidebar .menu a.active{background:linear-gradient(110deg,#def3e9,#bbdfd1);border-color:rgba(255,255,255,.6);color:#134e49;font-weight:600;box-shadow:0 6px 16px rgba(0,25,29,.14)}
+.sakira-shell .sidebar .menu a.active .nav-icon{background:rgba(255,255,255,.48);color:#187b65}
+.sakira-shell .sidebar .menu-unavailable{margin-top:16px;padding:13px 15px;border:1px dashed rgba(193,226,212,.2);background:rgba(218,245,232,.035);color:#a2c3bc;font-size:12px;line-height:1.7;border-radius:12px}
+.sakira-shell .sidebar .menu-unavailable small{color:#91b5ac}
+@media(max-width:760px){.sakira-shell .sidebar .menu{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}.sakira-shell .sidebar .menu-title{grid-column:1/-1;padding-top:14px}.sakira-shell .sidebar .menu li{min-width:0;margin:0}.sakira-shell .sidebar .menu a{font-size:12px;padding:9px 8px;gap:8px}.sakira-shell .sidebar .nav-icon{width:25px;height:25px;font-size:17px}.sakira-shell .sidebar .menu-unavailable{margin-top:0;height:100%}}
+@media(max-width:360px){.sakira-shell .sidebar .menu{grid-template-columns:1fr}}

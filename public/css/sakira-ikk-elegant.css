@@ -1,0 +1,44 @@
+/* Scoped IKK Tim Kerja: live text, vector icons and responsive spacing. */
+body:has(.ikk-elegant){background:#faf8f1!important}
+.ikk-elegant{font-family:'Segoe UI',Arial,sans-serif!important;color:#104c40}
+.ikk-elegant .monev-heading{position:relative!important;isolation:isolate;overflow:hidden;border:1px solid #d4bd7c!important;border-radius:22px!important;padding:34px 32px!important;min-height:200px!important;background:#00483e!important;box-shadow:0 6px 20px #003f3510!important;margin-bottom:20px!important}
+.ikk-elegant .monev-heading:before{content:''!important;position:absolute!important;inset:0!important;background:linear-gradient(90deg,#00483ef5 0%,#00483ee8 38%,#00483e10 80%),url('../images/sakira-monev-ikk-tim-v2.png') right 48%/cover no-repeat!important;z-index:-2!important;opacity:1!important;mask-image:none!important}
+.ikk-elegant .monev-heading:after{content:''!important;position:absolute!important;inset:auto -4% -30px 24%!important;height:65px!important;border-top:1px solid #d7b66c!important;border-radius:50%!important;background:none!important;pointer-events:none;z-index:-1!important}
+.ikk-elegant .monev-heading>div{position:relative;z-index:1;max-width:70%}
+.ikk-elegant .monev-heading span:not(.monev-heading-icon){font:500 10px/1.6 'Segoe UI',sans-serif!important;letter-spacing:2px!important;color:#f3d797!important}
+.ikk-elegant .monev-heading h1{font:600 clamp(28px,3.2vw,44px)/1.2 Georgia,serif!important;font-style:normal!important;letter-spacing:-.5px!important;color:#f0d28e!important;margin:12px 0!important;background:none!important}
+.ikk-elegant .monev-heading p{font:400 14px/1.7 'Segoe UI',sans-serif!important;color:#fff9ec!important;margin:0!important}
+.ikk-elegant .monev-heading-icon{display:none!important}
+.ikk-elegant .im-guide{display:flex!important;align-items:center;gap:15px!important;background:#fffdf7!important;border:1px solid #e4d6b3!important;border-left:3px solid #c3a15b!important;border-radius:16px!important;padding:18px 22px!important;margin:0 0 20px!important;box-shadow:0 3px 12px #154b3b06!important}
+.ikk-elegant .im-guide-icon{display:none!important}
+.ikk-elegant .im-guide strong{font:600 15px/1.5 'Segoe UI',sans-serif!important;color:#084c3e!important}
+.ikk-elegant .im-guide p{font:400 13px/1.7 'Segoe UI',sans-serif!important;color:#5a7269!important;margin:5px 0 0!important}
+.ikk-elegant .sm-panel{border:1px solid #d9c99c!important;border-radius:22px!important;overflow:hidden;background:#fffdf7!important;box-shadow:0 6px 22px #164b3910!important}
+.ikk-elegant .sm-panel>summary{display:flex;align-items:center;gap:14px!important;padding:23px 26px!important;background:linear-gradient(110deg,#005343,#14664e)!important;border-bottom:1px solid #d2ba7c!important;list-style:none}
+.ikk-elegant .sm-panel>summary:before{display:none!important}
+.ikk-elegant .sm-panel>summary strong{font:500 clamp(20px,2.2vw,28px)/1.3 Georgia,serif!important;font-style:normal!important;color:#f3dba3!important}
+.ikk-elegant .sm-panel .sm-eyebrow{font:500 10px/1.5 'Segoe UI',sans-serif!important;letter-spacing:1.7px!important;color:#dfc17c!important}
+.ikk-elegant .sm-mark{width:45px!important;height:45px!important;border:1px solid #d8c18488!important;background:#ffffff0a!important;color:#efd694!important;border-radius:15px!important;flex:0 0 45px}
+.ikk-elegant .sm-body{padding:24px!important}
+.ikk-elegant .sm-semester-choices{display:flex;gap:14px!important;flex-wrap:wrap}
+.ikk-elegant .sm-semester-choice{flex:1 1 220px;max-width:340px;min-height:85px!important;padding:17px 19px!important;border:1px solid #d9caa6!important;border-radius:17px!important;background:#fcfbf4!important;box-shadow:none!important;gap:14px!important;text-decoration:none}
+.ikk-elegant .sm-semester-choice strong{font:600 17px/1.4 'Segoe UI',sans-serif!important}
+.ikk-elegant .sm-semester-choice small{font:400 12px/1.5 'Segoe UI',sans-serif!important}
+.ikk-elegant .sm-semester-choice.is-active{background:linear-gradient(120deg,#005543,#08745a)!important;border-color:#c7a65c!important;color:#fff9e9!important;box-shadow:0 4px 12px #07554018!important}
+.ikk-elegant .sm-semester-symbol{width:40px!important;height:40px!important;border-radius:50%!important;font:500 22px/1 Georgia,serif!important;color:#9b7835!important;background:#f1e7cc!important}
+.ikk-elegant .is-active .sm-semester-symbol{background:#ffffff15!important;color:#f4d891!important;border:1px solid #d9c38b66!important}
+.ikk-elegant .sm-semester-help{font:400 13px/1.7 'Segoe UI',sans-serif!important;color:#60766b!important;margin:13px 0 17px!important}
+.ikk-elegant .sm-toolbar{background:#f4f6ed!important;border:1px solid #dfe5d5!important;border-radius:16px!important;padding:18px!important}
+.ikk-elegant .sm-filter{display:flex;gap:12px;align-items:flex-end;flex-wrap:wrap}
+.ikk-elegant label{font:500 12px/1.6 'Segoe UI',sans-serif!important;color:#315c4c!important}
+.ikk-elegant input,.ikk-elegant select{font:400 14px/1.5 'Segoe UI',sans-serif!important;min-height:43px!important;border:1px solid #d3ddce!important;border-radius:11px!important;background:#fffef9!important;color:#134f40!important;padding:10px 13px!important;max-width:100%;box-shadow:none!important}
+.ikk-elegant button,.ikk-elegant .sm-sheet-link{font:500 13px/1.5 'Segoe UI',sans-serif!important;border-radius:999px!important;min-height:40px!important}
+.ikk-elegant .sm-filter button{padding:10px 21px!important;background:#075a46!important;color:#fff9ea!important;border:1px solid #c6aa66!important}
+.ikk-elegant .sm-stats>div{border-radius:17px!important;box-shadow:none!important;border-width:1px!important}
+.ikk-elegant .sm-stats strong{font:600 29px/1.2 'Segoe UI',sans-serif!important}
+.ikk-elegant .sm-chart,.ikk-elegant .sm-register{border-radius:18px!important;border:1px solid #dce3d4!important;background:#fffefa!important;box-shadow:none!important}
+.ikk-elegant .sm-chart h3,.ikk-elegant .sm-register h3{font:600 21px/1.4 Georgia,serif!important;font-style:normal!important;color:#0c5141!important}
+.ikk-elegant table{font:400 13px/1.6 'Segoe UI',sans-serif!important}
+.ikk-elegant th{font-weight:600!important;background:#eef3e9!important;color:#195b45!important}
+.ikk-elegant :is(a,button,input,select,summary):focus-visible{outline:2px solid #ae893c!important;outline-offset:3px}
+@media(max-width:650px){.ikk-elegant .monev-heading{padding:25px 20px!important;min-height:190px!important}.ikk-elegant .monev-heading>div{max-width:100%}.ikk-elegant .monev-heading:before{background:linear-gradient(90deg,#00483ee8,#00483eb5),url('../images/sakira-monev-ikk-tim-v2.png') center/cover!important}.ikk-elegant .sm-panel>summary{padding:18px!important;flex-wrap:wrap!important}.ikk-elegant .sm-body{padding:16px!important}.ikk-elegant .sm-semester-choice{max-width:none;flex-basis:100%}.ikk-elegant .sm-sheet-actions{margin-left:0!important}.ikk-elegant .im-guide{padding:16px!important}.ikk-elegant .sm-chart-heading{flex-wrap:wrap!important}}

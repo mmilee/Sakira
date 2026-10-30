@@ -1,0 +1,27 @@
+#cd-source.cs-source-dialog{box-sizing:border-box;width:min(660px,calc(100% - 28px));max-height:calc(100dvh - 32px);margin:auto;padding:26px;border:1px solid #c7a54d;border-radius:24px;background:#fffef8;color:#075343;box-shadow:0 24px 80px #002e3666;font-family:Arial,Helvetica,sans-serif;overflow:auto}
+#cd-source.cs-source-dialog:not([open]){display:none!important}
+#cd-source::backdrop{background:rgba(8,31,25,.57);backdrop-filter:blur(2px)}
+#cd-source .cs-source-heading{display:flex;align-items:center;gap:15px;padding-bottom:20px;margin-bottom:22px;border-bottom:1px solid #cfb369}
+#cd-source .cs-source-icon{display:grid;place-items:center;flex-shrink:0;width:52px;height:52px;border:1px solid #d5b85c;border-radius:50%;background:linear-gradient(135deg,#138269,#004b3d);color:#fff3c4;font-size:27px}
+#cd-source .cs-source-heading h2{margin:0;font-size:24px;line-height:1.3;color:#075343;font-weight:750}
+#cd-source .cs-source-heading p{margin:5px 0 0;color:#547468;font-size:13px}
+#cd-source .cs-source-close{margin-left:auto;align-self:flex-start;border:1px solid #e6dfc9;background:transparent;color:#8a7135;border-radius:50%;width:34px;height:34px;font-size:25px;cursor:pointer}
+#cd-source .pc-fields{display:grid!important;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:18px}
+#cd-source .pc-fields label{display:flex;flex-direction:column;gap:8px;min-width:0;font-size:13px;font-weight:700;color:#075343}
+#cd-source .pc-full{grid-column:1/-1}
+#cd-source .pc-fields :is(input,select){box-sizing:border-box;width:100%;min-width:0;min-height:44px;border:1px solid #c5d9cf;border-radius:9px;background:#fff;padding:10px 12px;color:#134f40;font:inherit;font-weight:500}
+#cd-source .pm-note{margin:15px 0 0;color:#617b70;font-size:12px;line-height:1.6}
+#cd-source .cs-source-actions{display:flex;justify-content:flex-end;gap:12px;margin-top:24px}
+#cd-source .cs-source-actions button{min-height:44px;padding:10px 22px;border-radius:12px;font:inherit;font-size:14px;font-weight:700;cursor:pointer}
+#cd-source .cs-source-cancel{border:1px solid #bc9a47;color:#665127;background:#fffef8}
+#cd-source .cs-source-save{border:1px solid #075f4b;background:linear-gradient(135deg,#087c60,#004d3e);color:white}
+#cd-source :is(button,input,select):focus-visible{outline:3px solid #be9a40;outline-offset:3px}
+@media(max-width:520px){#cd-source.cs-source-dialog{padding:20px;border-radius:18px}#cd-source .pc-fields{grid-template-columns:minmax(0,1fr)}#cd-source .cs-source-actions button{flex:1;padding:10px}#cd-source .cs-source-heading h2{font-size:21px}}
+
+.capaian-design .cs-more{position:relative;flex-shrink:0}
+.capaian-design .cs-more>summary{display:grid;place-items:center;list-style:none;width:40px;height:40px;box-sizing:border-box;border:1px solid #d3b867;border-radius:50%;background:#fffdf5;color:#075343;font-size:27px;line-height:1;cursor:pointer}
+.capaian-design .cs-more>summary::-webkit-details-marker{display:none}
+.capaian-design .cs-more-menu{position:absolute;right:0;top:calc(100% + 9px);min-width:200px;padding:7px;border:1px solid #dbc686;border-radius:15px;background:#fffef8;box-shadow:0 10px 28px #003c3533;z-index:100}
+.capaian-design .cd-controls .cs-more-menu .cd-source-link{display:flex;align-items:center;gap:7px;width:100%;text-align:left;border:0;border-radius:10px;color:#075343;background:#f0f7ef;cursor:pointer;white-space:nowrap}
+.capaian-design .cs-more-menu .cd-source-link:hover{background:#dfefdf}
+.capaian-design .cd-header{overflow:visible;position:relative;z-index:5}

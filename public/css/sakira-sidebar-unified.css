@@ -1,0 +1,149 @@
+/* Sidebar seragam: Beranda dan seluruh halaman layouts.app. */
+body.sakira-unified{--sakira-menu-width:284px}
+body.sakira-unified .sidebar.unified-sidebar{position:fixed;left:0;top:0;bottom:0;width:var(--sakira-menu-width);height:100dvh;margin:0;padding:28px 19px 20px;display:flex;flex-direction:column;gap:0;isolation:isolate;overflow:hidden;border:0;border-radius:0 26px 26px 0;background:linear-gradient(155deg,#005749,#003e34);color:#f6f9f0;box-shadow:3px 0 16px #002d3410;z-index:30}
+body.sakira-unified .sidebar.unified-sidebar:after{content:'';position:absolute;left:0;right:0;bottom:100px;width:100%;height:390px;pointer-events:none;z-index:-1;background:url('../images/sakira-sasirangan-floral.png') right bottom/100% 100% no-repeat;opacity:.27;mask-image:linear-gradient(to bottom,transparent,#000 26%,#000 94%,transparent)}
+body.sakira-unified .sidebar .sidebar-inner-toggle{position:absolute;top:13px;right:13px;display:grid;place-items:center;width:29px;height:29px;border:1px solid #76b39f28;border-radius:50%;background:#15735c3d;color:#d5eee2;cursor:pointer;padding:6px}
+body.sakira-unified .sidebar .sidebar-inner-toggle svg{width:100%;height:100%;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+body.sakira-unified .sidebar .brand.unified-brand{display:block;margin:19px 4px 0;padding:0;border:0;flex-shrink:0}
+body.sakira-unified .sidebar .unified-brand a{display:flex;align-items:center;gap:9px;text-decoration:none;color:inherit}
+body.sakira-unified .sidebar .unified-brand .unified-logo{width:49px;height:60px;object-fit:contain;margin:0;flex-shrink:0}
+body.sakira-unified .sidebar .unified-brand .unified-wordmark{display:block;width:170px;height:60px;object-fit:contain;object-position:left center;margin:0;max-width:100%}
+body.sakira-unified .sidebar .unified-brand a>span{min-width:0}
+body.sakira-unified .sidebar .unified-brand small{display:block;font:10px/1.4 'Segoe UI',Arial,sans-serif;color:#e4f0e9;white-space:nowrap;margin:0 0 0 3px}
+body.sakira-unified .sidebar .unified-tagline{display:block;flex-shrink:0;text-align:center;margin:19px 3px 10px;padding:13px 4px 15px;position:relative;color:#e0e8dc;font:12px/1.5 Georgia,serif;border-bottom:1px solid #a7cdb525}
+body.sakira-unified .sidebar .unified-tagline:before{content:'';position:absolute;top:0;left:5%;right:5%;height:1px;background:linear-gradient(90deg,transparent,#ccac5b,transparent)}
+body.sakira-unified .sidebar .unified-tagline span{display:block}
+body.sakira-unified .sidebar>nav{flex:1;min-height:0;overflow-y:auto;overflow-x:hidden;padding:0 4px 0 0;scrollbar-width:thin;scrollbar-color:#6d998663 transparent}
+body.sakira-unified .sidebar .menu{display:block;list-style:none;padding:0;margin:6px 0 0;gap:0}
+body.sakira-unified .sidebar .menu li{margin:3px 0;list-style:none}
+body.sakira-unified .sidebar .menu a{display:flex;align-items:center;gap:13px;position:relative;min-height:46px;margin:0;padding:10px 15px;color:#f1f6ed;text-decoration:none;font:14px/1.4 'Segoe UI',Arial,sans-serif;border:0;border-radius:999px;background:transparent;box-shadow:none;transition:background .15s}
+body.sakira-unified .sidebar .menu a:hover{background:#eaf4e70d;color:white}
+body.sakira-unified .sidebar .menu a.active{background:#fff9ec;color:#005044;border:0;border-left:0;padding-left:15px;font-weight:600;box-shadow:0 3px 10px #002d3015}
+body.sakira-unified .sidebar .menu a.active:before{content:'';position:absolute;left:4px;top:50%;transform:translateY(-50%);width:4px;height:4px;border-radius:50%;background:#d2b45c}
+body.sakira-unified .sidebar .nav-icon{display:inline-flex;align-items:center;justify-content:center;flex:0 0 24px;width:24px;height:27px;padding:0;border:0;border-radius:0;background:none;color:inherit;font-size:24px;box-shadow:none}
+body.sakira-unified .sidebar .nav-icon svg{display:block;width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+body.sakira-unified .sidebar .menu-title{display:flex;align-items:center;gap:10px;color:#a7c7b8;font:10px/1.5 'Segoe UI',Arial,sans-serif;letter-spacing:1px;padding:16px 12px 7px;margin:0}
+body.sakira-unified .sidebar .menu-title:before{content:'';width:15px;height:1px;background:#c6a859;flex-shrink:0}
+body.sakira-unified .sidebar .sidebar-account-menu{position:relative;margin:0;padding:12px 2px 0;flex-shrink:0;border-top:1px solid #9fbea833;color:#e9f4ec}
+body.sakira-unified .sidebar .sidebar-identity{display:flex;align-items:center;gap:12px;cursor:pointer;list-style:none;padding:9px 9px 0;border:0;border-radius:0;background:transparent;box-shadow:none}
+body.sakira-unified .sidebar .sidebar-identity::-webkit-details-marker{display:none}
+body.sakira-unified .sidebar .sidebar-identity:hover,body.sakira-unified .sidebar-account-menu[open] .sidebar-identity{background:transparent;color:white}
+body.sakira-unified .sidebar .sidebar-avatar{width:40px;height:40px;flex:0 0 40px;display:grid;place-items:center;border-radius:50%;background:#c2eddf;color:#075346;font:bold 18px 'Segoe UI',Arial,sans-serif}
+body.sakira-unified .sidebar .sidebar-account-name{min-width:0;flex:1}
+body.sakira-unified .sidebar .sidebar-account-name strong{display:block;font:bold 14px/1.4 'Segoe UI',Arial,sans-serif;overflow-wrap:anywhere}
+body.sakira-unified .sidebar .sidebar-account-name small{display:block;font:11px/1.4 'Segoe UI',Arial,sans-serif;color:#b7cfc0;margin-top:2px}
+body.sakira-unified .sidebar .sidebar-account-chevron{font-size:20px;margin-left:auto;color:#dcefe2;transition:transform .15s}
+body.sakira-unified .sidebar-account-menu[open] .sidebar-account-chevron{transform:rotate(180deg)}
+body.sakira-unified .sidebar .sidebar-account-popup{position:absolute;bottom:calc(100% + 7px);left:0;right:0;z-index:40;padding:14px;border:1px solid #93b9a54d;border-radius:16px;background:#074a40;box-shadow:0 12px 30px #001f2c55}
+body.sakira-unified .sidebar-account-info{display:grid;gap:6px;padding-bottom:10px;border-bottom:1px solid #add9c52e;overflow-wrap:anywhere;font-family:'Segoe UI',Arial,sans-serif}
+body.sakira-unified .sidebar-account-info>small{font-size:10px;color:#b0cec0}
+body.sakira-unified .sidebar-account-info>strong{font-size:14px}
+body.sakira-unified .sidebar-account-info>span{font-size:11px;color:#d1e7dc}
+body.sakira-unified .sidebar-account-popup form{margin:7px 0 0}
+body.sakira-unified .sidebar-account-popup button{display:flex;align-items:center;gap:10px;width:100%;padding:10px;min-height:42px;border:0;border-radius:12px;background:transparent;color:#edf7f0;text-align:left;font:12px/1.4 'Segoe UI',Arial,sans-serif;cursor:pointer}
+body.sakira-unified .sidebar-account-popup button:hover{background:#ffffff12}
+body.sakira-unified .sidebar-account-popup button>span:first-child{font-size:20px;width:22px;flex-shrink:0}
+body.sakira-unified .sidebar-account-popup button small{display:block;font-size:10px;color:#b7d5c6;margin-top:3px}
+body.sakira-unified .sidebar-account-popup .sidebar-sign-out{color:#ffd3bb}
+body.sakira-unified .sidebar a:focus-visible,body.sakira-unified .sidebar button:focus-visible,body.sakira-unified .sidebar summary:focus-visible{outline:2px solid #e1c574;outline-offset:2px}
+body.sakira-unified .content,body.sakira-unified .approved-main{margin-left:var(--sakira-menu-width);min-width:0;max-width:none;width:auto}
+body.sakira-unified .content{padding:24px}
+body.sakira-unified .sidebar-toggle{display:grid;place-items:center;flex-shrink:0;width:35px;height:35px;border:1px solid #c9dfd2;border-radius:50%;background:#f3f7ed;color:#075747;font:18px 'Segoe UI',Arial,sans-serif;cursor:pointer}
+body.sakira-unified .sidebar-toggle[hidden],body.sakira-unified .sidebar-backdrop[hidden]{display:none}
+body.sakira-unified .sidebar-backdrop{position:fixed;inset:0;background:#00312666;border:0;z-index:29}
+body.sakira-unified.nav-ready .sidebar{transition:transform .22s ease}
+body.sakira-unified.nav-collapsed .sidebar{transform:translateX(-110%)}
+body.sakira-unified.nav-collapsed .content,body.sakira-unified.nav-collapsed .approved-main{margin-left:0}
+body.sakira-unified .approved-topbar{justify-content:flex-start}.approved-top-actions{margin-left:auto}
+body.sakira-unified .home-hero{margin:0;border-radius:0}
+body.sakira-unified .home-hero:after{display:none}
+@media(max-width:760px){body.sakira-unified .sidebar.unified-sidebar{width:min(284px,85vw);height:100dvh;left:0;top:0;bottom:0;margin:0;padding:28px 19px 18px;border-radius:0 26px 26px 0}body.sakira-unified .content,body.sakira-unified .approved-main,body.sakira-unified:not(.nav-collapsed) .content{margin-left:0}body.sakira-unified .content{padding:14px}body.sakira-unified.nav-mobile-open{overflow:hidden}body.sakira-unified .approved-topbar{gap:10px}}
+@media(max-height:680px){body.sakira-unified .sidebar.unified-sidebar{padding-top:17px}body.sakira-unified .sidebar .brand.unified-brand{margin-top:12px}body.sakira-unified .sidebar .unified-tagline{margin-top:12px;padding-bottom:11px}body.sakira-unified .sidebar .menu a{min-height:42px;padding-top:8px;padding-bottom:8px}body.sakira-unified .sidebar .menu-title{padding-top:11px}body.sakira-unified .sidebar .unified-wordmark{height:49px}body.sakira-unified .sidebar .unified-logo{height:49px}}
+@media(prefers-reduced-motion:reduce){body.sakira-unified.nav-ready .sidebar,body.sakira-unified .sidebar .menu a{transition:none}}
+
+/* Bar atas hijau keemasan, dengan satu panah tetap di tepi sidebar. */
+body.sakira-unified .sakira-gold-topbar{position:relative;isolation:isolate;display:flex;align-items:center;justify-content:space-between;gap:20px;min-height:80px;padding:16px 30px;background:linear-gradient(115deg,#075848,#003f35);color:#fff8de;border-top:1px solid #c7a459;border-bottom:1px solid #c7a459;box-shadow:0 4px 12px #003b2e16;overflow:hidden}
+body.sakira-unified .sakira-gold-topbar:after{content:'';position:absolute;right:0;top:0;bottom:0;width:190px;z-index:-1;background:url('../images/sakira-sasirangan-floral.png') right 58%/190px auto no-repeat;opacity:.16;pointer-events:none;mask-image:linear-gradient(90deg,transparent,#000)}
+body.sakira-unified .gold-page-heading{display:flex;align-items:center;gap:16px;min-width:0}
+body.sakira-unified .gold-home-icon{display:grid;place-items:center;width:43px;height:43px;flex:0 0 43px;border-radius:50%;background:#b7ddc214;color:#ead18d}
+body.sakira-unified .gold-home-icon svg,body.sakira-unified .gold-calendar svg,body.sakira-unified .gold-year-chevron{width:23px;height:23px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+body.sakira-unified .gold-page-heading strong{display:block;font:600 20px/1.2 'Segoe UI',Arial,sans-serif;letter-spacing:.1px;color:#fff6d8}
+body.sakira-unified .gold-page-heading small{display:block;margin-top:4px;font:12px/1.3 'Segoe UI',Arial,sans-serif;color:#d5e5d4}
+body.sakira-unified .gold-topbar-actions{display:flex;align-items:center;flex-shrink:0}
+body.sakira-unified .gold-year{display:flex;align-items:center;gap:10px;padding:10px 15px;min-height:43px;border:1px solid #d0b4779c;border-radius:15px;background:#003a332b;color:#efdec0;font:13px/1.3 'Segoe UI',Arial,sans-serif;text-decoration:none}
+body.sakira-unified .gold-year strong{font-size:17px;color:#ffe8a8;margin-left:3px}
+body.sakira-unified .gold-calendar{display:flex;color:#e5c575}
+body.sakira-unified .gold-year-chevron{width:17px;height:17px;color:#e5c575}
+body.sakira-unified .gold-year:hover{background:#ffffff0e;border-color:#e9ca7d}
+body.sakira-unified .gold-year:focus-visible{outline:2px solid #efcf7a;outline-offset:3px}
+body.sakira-unified .gold-date{font:12px/1.4 'Segoe UI',Arial,sans-serif;color:#f0e3bf;text-align:right}
+body.sakira-unified .sidebar-edge-toggle{position:fixed;top:25px;left:calc(var(--sakira-menu-width) - 16px);z-index:41;display:grid;place-items:center;width:32px;height:32px;padding:7px;border:1px solid #d7b76b99;border-radius:50%;background:#075346;color:#ecd393;box-shadow:0 2px 7px #002e3024;transition:left .22s ease}
+body.sakira-unified .sidebar-edge-toggle svg{width:100%;height:100%;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+body.sakira-unified.nav-collapsed .sidebar-edge-toggle{left:8px}
+body.sakira-unified.nav-collapsed .sidebar-edge-toggle svg{transform:rotate(180deg)}
+body.sakira-unified.nav-collapsed .sakira-gold-topbar{padding-left:56px}
+body.sakira-unified .sidebar-edge-toggle:focus-visible{outline:2px solid #efd18b;outline-offset:3px}
+@media(max-width:760px){body.sakira-unified .sakira-gold-topbar{min-height:74px;padding:14px 14px;gap:12px}body.sakira-unified .sidebar-edge-toggle{left:calc(min(284px,85vw) - 16px);top:22px}body.sakira-unified.nav-collapsed .sidebar-edge-toggle{left:8px}body.sakira-unified .gold-page-heading{gap:9px}body.sakira-unified .gold-home-icon{width:32px;height:32px;flex-basis:32px}body.sakira-unified .gold-home-icon svg{width:20px;height:20px}body.sakira-unified .gold-page-heading strong{font-size:17px}body.sakira-unified .gold-page-heading small{font-size:10px}body.sakira-unified .gold-year{gap:6px;padding:8px 9px;border-radius:12px;font-size:11px}body.sakira-unified .gold-year strong{font-size:14px}body.sakira-unified .gold-calendar svg{width:18px;height:18px}body.sakira-unified .gold-date{font-size:10px;max-width:125px}}
+@media(max-width:400px){body.sakira-unified .gold-home-icon{display:none}body.sakira-unified .gold-year{gap:4px}body.sakira-unified .gold-calendar{display:none}body.sakira-unified .gold-page-heading small{font-size:9px}}
+@media(prefers-reduced-motion:reduce){body.sakira-unified .sidebar-edge-toggle{transition:none}}
+
+/* Sumber motif yang sama dengan sidebar, berlaku pada seluruh bar atas. */
+body.sakira-unified .sakira-gold-topbar:before{content:'';position:absolute;left:240px;right:235px;top:50%;height:45px;transform:translateY(-50%);z-index:-1;pointer-events:none;background-image:url('../images/sakira-sasirangan-floral.png');background-repeat:repeat-x;background-size:140px 210px;background-position:center bottom;opacity:.19;mask-image:linear-gradient(90deg,transparent,#000 15%,#000 85%,transparent)}
+@media(max-width:1100px){body.sakira-unified .sakira-gold-topbar:before{left:205px;right:210px;height:37px;opacity:.15;background-size:120px 180px}}
+@media(max-width:760px){body.sakira-unified .sakira-gold-topbar:before{display:none}body.sakira-unified .sakira-gold-topbar:after{width:125px;opacity:.12}}
+
+/* Satu ruang isi dan jarak tepi untuk seluruh menu, termasuk Beranda. */
+body.sakira-unified{--sakira-page-gutter:24px}
+body.sakira-unified .content,body.sakira-unified .approved-main{box-sizing:border-box;width:auto;max-width:none;padding:20px var(--sakira-page-gutter) 32px}
+body.sakira-unified .sakira-gold-topbar{width:100%;max-width:none;margin:0;box-sizing:border-box}
+body.sakira-unified .sakira-page-body{display:flow-root;width:100%;min-width:0;margin-top:24px}
+body.sakira-unified .content .sakira-page-body>:is(.ea-workspace,.ip-workspace,.rh-workspace,.lr-workspace,.km-workspace,.pm-workspace,.tp-workspace,.pd-workspace,.cb-redesign,.cd-workspace,.sc-workspace,.monev-workspace,.planning,.planning-approved,.report-portal,.achievement-premium,.tk,.be-workspace){width:100%!important;max-width:100%!important;min-width:0;margin-left:0!important;margin-right:0!important;margin-top:0;padding-left:0!important;padding-right:0!important;box-sizing:border-box}
+body.sakira-unified .content .sakira-page-body>:is(.mh-hero,.mh-feature,.mh-about,.pm-hero,.report-screen,.page-header,.header,.box){max-width:100%;box-sizing:border-box;margin-left:0;margin-right:0}
+body.sakira-unified .home-content{width:100%;max-width:none;margin:0;padding-left:0;padding-right:0;box-sizing:border-box}
+body.sakira-unified .home-hero,body.sakira-unified .home-footer{width:100%;max-width:none;margin-left:0;margin-right:0;box-sizing:border-box}
+@media(max-width:760px){body.sakira-unified{--sakira-page-gutter:14px}body.sakira-unified .content,body.sakira-unified .approved-main{padding:14px var(--sakira-page-gutter) 24px}body.sakira-unified .sakira-page-body{margin-top:18px}}
+
+/* Pembaruan PEMANTIK: elemen dan fungsi Laravel asli tetap digunakan. */
+body.sakira-shell:has(.pm-workspace:has(#pm-year-track)) .content{background:linear-gradient(135deg,#f6f8f3f7,#eef4edf5)!important;min-height:100vh}
+.pm-workspace:has(#pm-year-track){max-width:none;color:#234f3e}.pm-top-actions{margin-bottom:14px}.pm-top-actions a{border-radius:10px;border-color:#d4dfd1;background:#fffdf7;color:#315e45}
+.pm-workspace:has(#pm-year-track) .pm-hero{position:relative;isolation:isolate;overflow:hidden;min-height:230px;border-radius:22px;border:1px solid #366f50;padding:35px;background:#124c38;box-shadow:0 8px 25px #174d3f0d}
+.pm-workspace:has(#pm-year-track) .pm-hero::before{content:"";position:absolute;inset:0;z-index:-2;background:linear-gradient(90deg,#104c39 0%,#104c39ed 43%,#104c3970 72%,#104c3920),url('../images/sakira-monev-ikk-tim-v2.png') center right/cover no-repeat}
+.pm-workspace:has(#pm-year-track) .pm-hero::after{content:"";position:absolute;inset:0 0 auto;height:5px;background:#bea565 url('../images/sakira-sasirangan-floral.png') center/260px auto;opacity:.85;z-index:-1}
+.pm-workspace:has(#pm-year-track) .pm-hero small{font-size:11px!important;letter-spacing:1.6px;color:#e5d7aa}
+body.sakira-shell .pm-workspace:has(#pm-year-track) .pm-hero h1{font-size:clamp(29px,3vw,38px)!important;font-weight:700;line-height:1.25!important;margin:18px 0 12px;letter-spacing:-.6px}
+.pm-workspace:has(#pm-year-track) .pm-hero p{max-width:480px;color:#e4eee2;text-shadow:none}
+.pm-workspace:has(#pm-year-track) .pm-about{margin:18px 0;background:#fffdf7;border:1px solid #e1e5d6;border-radius:14px;backdrop-filter:none}.pm-workspace:has(#pm-year-track) .pm-about summary{padding:18px 20px;color:#315e45}.pm-workspace:has(#pm-year-track) .pm-about>div{padding:0 22px 20px;color:#58735f}.pm-about>div p+p{margin-top:10px}.pm-workspace:has(#pm-year-track) .pm-deadline{background:#f5efd9;border-radius:9px}
+.pm-workspace:has(#pm-year-track) .pm-panel{background:#fffdf9;border:1px solid #dce4d8;border-radius:20px;padding:26px;box-shadow:0 6px 20px #174d3f06;backdrop-filter:none}.pm-workspace:has(#pm-year-track) .pm-section-head{margin-bottom:24px}.pm-workspace:has(#pm-year-track) .pm-section-head>div{border-left:3px solid #bca263;padding-left:14px}.pm-workspace:has(#pm-year-track) .pm-section-head h2{color:#234f3e}.pm-workspace:has(#pm-year-track) .pm-section-head p{color:#647861}.pm-workspace:has(#pm-year-track) .pm-add{border-radius:11px;padding:11px 18px;background:#1a6447;border:1px solid #aa955a;box-shadow:none}
+.pm-workspace:has(#pm-year-track) .pm-track{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:17px;padding:0;overflow:visible;scroll-snap-type:none}.pm-workspace:has(#pm-year-track) .pm-card{min-width:0;min-height:170px;padding:24px 48px 24px 20px;gap:17px;border-radius:17px;border:1px solid #dce5d5;background:linear-gradient(135deg,#fbfdf7,#edf4e9);box-shadow:none;transition:transform .2s,border-color .2s}.pm-workspace:has(#pm-year-track) .pm-card:nth-child(even){background:linear-gradient(135deg,#fffef9,#f5f0df);border-color:#e5ddc5}.pm-workspace:has(#pm-year-track) .pm-card:hover{transform:translateY(-2px);border-color:#91b199}.pm-workspace:has(#pm-year-track) .pm-image{width:66px;height:66px;flex-basis:66px}.pm-workspace:has(#pm-year-track) .pm-copy h3{font-size:29px!important;line-height:1.2!important;letter-spacing:-.5px;margin-bottom:9px;color:#24553d}.pm-workspace:has(#pm-year-track) .pm-copy p{font-size:13px!important;white-space:normal;line-height:1.5!important}.pm-workspace:has(#pm-year-track) .pm-copy small{font-size:11px!important;color:#6c7e69;line-height:1.5!important}.pm-workspace:has(#pm-year-track) .pm-plus{right:14px;width:29px;height:29px;background:#fffdf3;border-color:#cbbb8d;color:#756238;box-shadow:none}.pm-workspace:has(#pm-year-track) .pm-external{background:#fffdf4;border-color:#cbbb8d;color:#316b4d}.pm-workspace:has(#pm-year-track) .pm-arrow{display:none!important}.pm-workspace:has(#pm-year-track) .pm-scroll-help{display:none}.pm-workspace:has(#pm-year-track) .pm-dialog{border-radius:19px;background:#fffdf7;border-color:#d9cdac}.pm-dialog footer button{border-radius:10px}
+@media(max-width:1180px){.pm-workspace:has(#pm-year-track) .pm-track{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:700px){.pm-workspace:has(#pm-year-track) .pm-hero{min-height:230px;padding:28px 22px}.pm-workspace:has(#pm-year-track) .pm-hero::before{background-image:linear-gradient(90deg,#104c39f5,#104c39b8),url('../images/sakira-monev-ikk-tim-v2.png')}.pm-workspace:has(#pm-year-track) .pm-panel{padding:20px 16px}.pm-workspace:has(#pm-year-track) .pm-section-head{gap:15px;margin-bottom:20px}.pm-workspace:has(#pm-year-track) .pm-add{margin-left:0}.pm-workspace:has(#pm-year-track) .pm-track{grid-template-columns:1fr;gap:13px}.pm-workspace:has(#pm-year-track) .pm-card{min-height:140px;padding:20px 50px 20px 20px}.pm-workspace:has(#pm-year-track) .pm-copy h3{font-size:27px!important}.pm-workspace:has(#pm-year-track) .pm-about summary{padding:17px 16px}.pm-workspace:has(#pm-year-track) .pm-about>div{padding:0 16px 18px}}
+@media(prefers-reduced-motion:reduce){.pm-workspace:has(#pm-year-track) .pm-card{transition:none}.pm-workspace:has(#pm-year-track) .pm-card:hover{transform:none}}
+
+/* Neutralise shared pengukuran panel sizing on this document page. */
+body.sakira-shell .pm-workspace:has(#pm-year-track) .pm-panel{height:auto!important;max-height:none!important;min-height:0!important;display:block!important;overflow:visible!important}body.sakira-shell .pm-workspace:has(#pm-year-track) .pm-track{height:auto!important;max-height:none!important;min-height:0!important}body.sakira-shell:has(.pm-workspace:has(#pm-year-track)) .content{background:#f3f6ef!important}
+
+.pm-workspace:has(#pm-year-track) .pm-track{background:transparent;border-radius:0}
+
+/* Tema bersama, dimuat terakhir melalui stylesheet sidebar yang sudah dipakai. */
+body.sakira-shell .sakira-page-body>:is(.monev-workspace,.sc-workspace,.rh-workspace,.lr-workspace,.pm-workspace){width:100%;max-width:none;margin-left:0;margin-right:0}
+body.sakira-shell:has(.monev-workspace,.sc-workspace,.rh-workspace,.lr-workspace,#pm-year-track) .content{background:#f5f6ef!important;min-height:100vh}
+body.sakira-shell :is(.monev-heading,.sc-hero,.rh-hero,.lr-hero){position:relative;isolation:isolate;overflow:hidden;border:1px solid #bca365;border-radius:20px;background-color:#104c39;box-shadow:0 6px 20px #234f3e0a;color:#fff}
+body.sakira-shell :is(.monev-heading,.sc-hero,.rh-hero,.lr-hero)::after{content:"";position:absolute;inset:0 0 auto;width:100%;height:4px;background:#bda568 url('../images/sakira-sasirangan-floral.png') center/260px auto;opacity:.75;pointer-events:none}
+body.sakira-shell :is(.monev-heading,.sc-hero,.rh-hero,.lr-hero,.pm-hero) h1{font-family:Georgia,'Times New Roman',serif!important;font-size:clamp(29px,3vw,39px)!important;line-height:1.25!important;font-weight:700;letter-spacing:-.5px;color:#fff}
+body.sakira-shell :is(.monev-heading,.sc-hero,.rh-hero,.lr-hero,.pm-hero) p{color:#e5eee0;max-width:600px}
+body.sakira-shell .monev-heading{border-color:#bda568}.monev-workspace .monev-year-content{border-color:#e2d9bd;border-radius:20px;box-shadow:0 5px 20px #234f3e07;background:#fffdf7}.monev-workspace .monev-year-copy h3{font-family:Georgia,serif;color:#234f3e}.monev-workspace .monev-archives a{border-color:#dedcc9;background:#fffdf7;border-radius:14px}.monev-workspace .monev-settings{background:#fffdf7;border-color:#dedcc9}.monev-workspace .monev-year-heading h2{font-family:Georgia,serif!important;color:#174d3f}.monev-workspace .monev-archive-icon{background:#edf2e5;color:#526f48}
+body.sakira-shell .sc-workspace{padding:0!important;background:transparent!important;border:0!important;box-shadow:none!important;backdrop-filter:none!important}.sc-workspace .sc-card{border-color:#d9d7be;border-radius:18px}.sc-workspace .sc-card h2{font-family:Georgia,serif!important;color:#234f3e}.sc-workspace .sc-intro{background:#fffdf7;border-color:#dedcc9}
+body.sakira-shell .pm-workspace:has(.bp-achievement) .pm-hero::before{background:linear-gradient(90deg,#104c39eb,#104c3999 48%,transparent),url('../images/sakira-theme-planning.png') center/cover no-repeat}
+body.sakira-shell .pm-workspace:has(.kc-achievement) .pm-hero::before{background:linear-gradient(90deg,#104c39f7,#104c39ca 43%,#104c3920),url('../images/sakira-monev-ikk-satker-v2.png') center right/cover no-repeat}
+body.sakira-shell .pm-workspace .pm-copy h3{font-family:Georgia,serif!important;font-size:29px!important;font-weight:700!important}.pm-workspace .pm-card{border-color:#ddcd9e!important;box-shadow:0 3px 10px #234f3e07!important}.pm-workspace .pm-plus{background:linear-gradient(135deg,#ebd590,#b69345)!important;color:#fff!important}.pm-workspace .pm-image img{filter:drop-shadow(0 3px 3px #174d3f12)}
+.rh-workspace .rh-banner{background:url('../images/sakira-monev-output-satker-v2.png') center/cover no-repeat!important}.rh-workspace .rh-hero{min-height:205px}.rh-workspace .rh-hero::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#104c39,#104c39cc 45%,#104c3915);z-index:1;pointer-events:none}.rh-workspace .rh-hero>div{z-index:2}.rh-workspace .rh-card{border:1px solid #d9c58d;border-radius:18px;box-shadow:0 5px 18px #234f3e09;background:#fffdf7}.rh-workspace .rh-photo{background:url('../images/sakira-monev-ikk-tim-v2.png') center/cover no-repeat;aspect-ratio:2.3}.rh-workspace .rh-photo img{display:none!important}.rh-workspace .rh-photo-bappenas{background-image:url('../images/sakira-theme-planning.png')}.rh-workspace .rh-photo-kemenkeu{background-image:url('../images/sakira-monev-ikk-satker-v2.png')}.rh-workspace .rh-photo-dokumen{background-image:url('../images/sakira-monev-output-satker-v2.png')}.rh-workspace .rh-card-body h2{font-family:Georgia,serif!important;color:#234f3e}.rh-workspace .rh-open{border-radius:12px;background:#145b40;border-color:#b49b56}.rh-workspace .rh-plus{width:33px;height:33px;font-size:21px;box-shadow:none}
+.lr-workspace .lr-hero{background:linear-gradient(90deg,#104c39f7,#104c39b0),url('../images/sakira-monev-output-satker-v2.png') center/cover!important;padding:30px}.lr-workspace .lr-toolbar{background:#fffdf7;border:1px solid #dedcc9;border-radius:14px;padding:15px}.lr-workspace .lr-shelf{background:#fffdf5!important;border:1px solid #dfdfcb;border-radius:20px;box-shadow:0 4px 14px #234f3e07;padding:25px}.lr-workspace .lr-book{background:#f1f5ec!important;border-radius:15px;padding:20px;border:1px solid #e1e5d6}.lr-workspace .lr-book h2,.lr-workspace .lr-book h3{font-family:Georgia,serif!important}.lr-workspace .lr-cover-wrap{background:transparent!important}.lr-workspace .lr-form{background:#fffdf7}.lr-workspace .lr-cover{filter:drop-shadow(0 8px 8px #174d3f18)}
+body.sakira-unified .sakira-gold-topbar{border-radius:0 0 17px 17px;border-bottom-color:#c7ad65}body.sakira-unified .sakira-gold-topbar::before{opacity:.12}
+@media(max-width:700px){body.sakira-shell :is(.monev-heading,.sc-hero,.rh-hero,.lr-hero,.pm-hero) h1{font-size:29px!important}.lr-workspace .lr-shelf{padding:16px}.lr-workspace .lr-book{padding:15px}.rh-workspace .rh-photo{aspect-ratio:2}.lr-workspace .lr-hero{padding:24px 20px}}
+
+/* Subject-specific imagery, no people. */
+body.sakira-shell .pm-workspace:has(#pm-year-track):not(:has(.bp-achievement,.kc-achievement)) .pm-hero::before{background:linear-gradient(90deg,#104c39c0,#104c3950 50%,transparent),url('../images/sakira-theme-health.png') center/cover no-repeat}
+body.sakira-shell .pm-workspace:has(.kc-achievement) .pm-hero::before{background:linear-gradient(90deg,#104c39c0,#104c3950 50%,transparent),url('../images/sakira-theme-finance.png') center/cover no-repeat}
+.rh-workspace .rh-photo:not(.rh-photo-bappenas,.rh-photo-kemenkeu,.rh-photo-dokumen){background-image:url('../images/sakira-theme-health.png');background-position:70% center}
+.rh-workspace .rh-photo-kemenkeu{background-image:url('../images/sakira-theme-finance.png');background-position:70% center}
+.rh-workspace .rh-photo-bappenas{background-position:70% center}

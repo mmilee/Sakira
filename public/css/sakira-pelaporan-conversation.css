@@ -1,0 +1,23 @@
+
+.rh-workspace .rh-hero{position:relative!important;isolation:isolate;min-height:285px!important;padding:32px!important;overflow:hidden!important}
+.rh-workspace .rh-hero>div:not(.rp-bubble){position:relative;max-width:54%!important}
+.rh-workspace .rh-hero h1{font:600 clamp(28px,3vw,43px)/1.2 Georgia,serif!important;font-style:normal!important;color:#f0d28e!important}
+.rh-workspace .rh-hero>div>p{font:400 14px/1.7 'Segoe UI',sans-serif!important;color:#fff9e9!important;max-width:100%!important}
+.rh-workspace .rh-hero .rp-conversation{position:absolute!important;right:22px!important;bottom:16px!important;z-index:4!important;display:flex;flex-direction:column;align-items:flex-end;gap:11px;width:min(400px,40%)!important;max-width:none!important}
+.rp-bubble{position:relative;box-sizing:border-box;width:100%;padding:18px 21px;border:1px solid #d4b76b;border-radius:25px 25px 9px 25px;background:linear-gradient(120deg,#005044,#003f36);box-shadow:0 5px 16px #00372d25;transform:rotate(-2deg)}
+.rp-bubble:after{content:'';position:absolute;bottom:-8px;right:23px;width:14px;height:14px;background:#004137;border-right:1px solid #d4b76b;border-bottom:1px solid #d4b76b;transform:skewY(32deg);z-index:-1}
+.rh-workspace .rh-hero .rp-bubble p{font:400 14px/1.65 'Segoe UI',Arial,sans-serif!important;color:#fffaf0!important;margin:0!important;max-width:none!important;min-height:70px}
+body .rh-workspace .rh-hero button.rp-avatar{display:block!important;padding:0!important;border:0!important;border-radius:50%!important;width:72px!important;height:72px!important;min-height:0!important;background:#fff9e5!important;box-shadow:0 0 0 2px #d3b675,0 3px 10px #003c3020!important;overflow:hidden!important;cursor:pointer;flex:none}
+.rp-avatar img{display:block;width:100%;height:100%;object-fit:contain;border-radius:50%}.rp-avatar:focus-visible{outline:3px solid #fff3c9!important;outline-offset:5px}
+.rp-conversation.rp-enter .rp-bubble{animation:rp-enter .35s ease-out}@keyframes rp-enter{from{opacity:.2;transform:translateY(4px) rotate(-2deg)}to{opacity:1;transform:rotate(-2deg)}}
+@media(max-width:900px){.rh-workspace .rh-hero{min-height:320px!important}.rh-workspace .rh-hero .rp-conversation{width:39%!important}.rh-workspace .rh-hero .rp-bubble p{font-size:13px!important}}
+@media(max-width:650px){.rh-workspace .rh-hero{padding:24px 20px!important;display:flex!important;flex-direction:column!important;min-height:0!important}.rh-workspace .rh-hero>div:not(.rp-bubble){max-width:100%!important}.rh-workspace .rh-hero .rp-conversation{position:relative!important;inset:auto!important;width:100%!important;margin-top:24px!important}.rh-workspace .rh-hero button.rp-avatar{width:62px!important;height:62px!important}.rh-workspace .rh-hero .rp-bubble p{min-height:64px}}
+@media(prefers-reduced-motion:reduce){.rp-conversation.rp-enter .rp-bubble{animation:none!important}}
+
+/* Compact bubble fits the current line instead of reserving blank height. */
+body .rh-workspace .rh-hero .rp-conversation{width:min(350px,38%)!important;gap:11px!important;right:24px!important;bottom:18px!important;align-items:flex-end!important}
+body .rh-workspace .rh-hero .rp-bubble{width:fit-content!important;max-width:100%!important;min-width:0!important;min-height:0!important;height:auto!important;padding:13px 17px!important;border-radius:22px 22px 8px 22px!important;transform:rotate(-2deg);align-self:flex-end}
+body .rh-workspace .rh-hero .rp-bubble p{min-height:0!important;height:auto!important;margin:0!important;padding:0!important;font:400 14px/1.6 'Segoe UI',Arial,sans-serif!important;white-space:normal!important;overflow-wrap:anywhere}
+body .rh-workspace .rh-hero .rp-bubble:after{width:12px!important;height:12px!important;right:25px!important;bottom:-7px!important}
+body .rh-workspace .rh-hero button.rp-avatar{width:64px!important;height:64px!important;min-height:0!important;flex:none!important}
+@media(max-width:650px){body .rh-workspace .rh-hero .rp-conversation{width:100%!important;right:auto!important;bottom:auto!important}body .rh-workspace .rh-hero .rp-bubble{max-width:100%!important}body .rh-workspace .rh-hero .rp-bubble p{font-size:13px!important}body .rh-workspace .rh-hero button.rp-avatar{width:58px!important;height:58px!important}}

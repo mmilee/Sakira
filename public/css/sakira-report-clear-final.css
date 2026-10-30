@@ -1,0 +1,36 @@
+/* Transparent report collection; intentionally scoped to document view. */
+body.sakira-shell.sakira-unified:has(#sakira-report-gallery){background-image:linear-gradient(120deg,rgba(248,251,250,.20),rgba(242,248,247,.24)),url('../images/bkk-kantor-tanpa-orang.jpg')!important;background-position:center!important;background-size:cover!important;background-repeat:no-repeat!important;background-attachment:fixed!important}
+body.sakira-shell.sakira-unified:has(#sakira-report-gallery) .content,
+body.sakira-shell.sakira-unified:has(#sakira-report-gallery) .content .sakira-page-body,
+body.sakira-shell.sakira-unified:has(#sakira-report-gallery) .content .lr-workspace,
+body.sakira-shell.sakira-unified:has(#sakira-report-gallery) .content .lr-doc-gallery,
+body.sakira-shell.sakira-unified:has(#sakira-report-gallery) .content .lr-shelf,
+body.sakira-shell.sakira-unified:has(#sakira-report-gallery) .content .lr-doc-gallery .lr-book,
+body.sakira-shell.sakira-unified:has(#sakira-report-gallery) .content .lr-doc-gallery .lr-book:hover,
+body.sakira-shell.sakira-unified:has(#sakira-report-gallery) .content .lr-doc-gallery .lr-cover-wrap,
+body.sakira-shell.sakira-unified:has(#sakira-report-gallery) .content .lr-doc-gallery .lr-cover{background:transparent!important;background-image:none!important;border-color:transparent!important;box-shadow:none!important;backdrop-filter:none!important;-webkit-backdrop-filter:none!important}
+body.sakira-shell.sakira-unified:has(#sakira-report-gallery) .content .sakira-page-body:before,
+body.sakira-shell.sakira-unified:has(#sakira-report-gallery) .content .sakira-page-body:after,
+body.sakira-shell.sakira-unified:has(#sakira-report-gallery) .content .lr-workspace:before,
+body.sakira-shell.sakira-unified:has(#sakira-report-gallery) .content .lr-workspace:after,
+body.sakira-shell.sakira-unified:has(#sakira-report-gallery) .content .lr-doc-gallery:before,
+body.sakira-shell.sakira-unified:has(#sakira-report-gallery) .content .lr-doc-gallery:after,
+body.sakira-shell.sakira-unified:has(#sakira-report-gallery) .content .lr-doc-gallery .lr-cover-wrap:after{display:none!important}
+body.sakira-shell.sakira-unified:has(#sakira-report-gallery) .content .lr-workspace{max-width:none!important}
+body.sakira-shell.sakira-unified:has(#sakira-report-gallery) .content .lr-doc-gallery{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px 24px!important;padding:0 6px 24px!important;margin-top:8px!important}
+body.sakira-shell.sakira-unified:has(#sakira-report-gallery) .content .lr-doc-gallery .lr-book{padding:33px 10px 12px!important;border:0!important;border-radius:0!important;transform:none!important;min-width:0;text-align:center}
+body.sakira-shell.sakira-unified:has(#sakira-report-gallery) .content .lr-doc-gallery .lr-cover{width:min(170px,100%)!important;filter:drop-shadow(0 6px 7px rgba(6,47,36,.24))!important;margin:auto}
+body.sakira-shell.sakira-unified:has(#sakira-report-gallery) .content .lr-doc-gallery .lr-cover-wrap{padding:0 0 10px!important}
+body.sakira-shell.sakira-unified:has(#sakira-report-gallery) .content .lr-doc-gallery .lr-book h2{display:table!important;max-width:100%;box-sizing:border-box;margin:3px auto 8px!important;background:#08604f!important;color:#fffbea!important;border:1px solid #d7bc75!important;border-radius:999px!important;padding:8px 17px!important;font-size:15px!important;line-height:1.4!important;text-shadow:none!important}
+body.sakira-shell.sakira-unified:has(#sakira-report-gallery) .content .lr-doc-gallery .lr-year{font-size:14px!important;color:#ffe198!important;text-shadow:0 1px 3px #124831,0 0 6px #124831!important;margin:5px 0 8px!important}
+body.sakira-shell.sakira-unified:has(#sakira-report-gallery) .content .lr-doc-gallery .lr-status{display:inline-block;background:#fffdf2f0!important;color:#456b58!important;border:1px solid #bdd5c2!important;border-radius:999px;padding:5px 10px;font-size:10px!important}
+body.sakira-shell.sakira-unified:has(#sakira-report-gallery) .content .lr-doc-gallery .lr-available{background:#177452!important;color:white!important}
+body.sakira-shell.sakira-unified:has(#sakira-report-gallery) .content .lr-doc-gallery .lr-published{background:#fff9efee!important;color:#a8342e!important;text-shadow:none!important;border-radius:999px!important;font-size:10px!important;padding:5px 10px!important}
+body.sakira-shell.sakira-unified:has(#sakira-report-gallery) .content .lr-doc-gallery .lr-book-plus{top:0!important;left:50%!important;right:auto!important;transform:translateX(-50%);width:29px!important;height:29px!important;font-size:20px!important;border:1px solid #e6ca7b!important;background:#075a4b!important;color:#fff2bd!important;box-shadow:0 2px 6px #103e3030!important}
+body.sakira-shell.sakira-unified:has(#sakira-report-gallery) .content .lr-doc-toolbar{background:transparent!important;border:0!important;box-shadow:none!important;backdrop-filter:none!important;padding:0!important;gap:10px!important}
+body.sakira-shell.sakira-unified:has(#sakira-report-gallery) .content .lr-doc-toolbar .lr-add>summary{background:#075a4b!important;color:#fff2bd!important;border:1px solid #e6ca7b!important}
+body.sakira-shell.sakira-unified:has(#sakira-report-gallery) .content .lr-doc-gallery .lr-editor{position:relative;z-index:3}
+body.sakira-shell.sakira-unified:has(#sakira-report-gallery) .content .lr-doc-gallery .lr-editor>summary{background:#eaf4e7f2;border:1px solid #c8dabe;color:#285c48;border-radius:999px;padding:5px 11px;display:inline-block;cursor:pointer;font-size:11px;margin-top:5px}
+body.sakira-shell.sakira-unified:has(#sakira-report-gallery) .content .lr-form{background:#fffdf5!important;color:#234e3d!important;border:1px solid #d6d8bf;border-radius:17px;padding:16px!important;text-shadow:none!important}
+@media(max-width:1000px){body.sakira-shell.sakira-unified:has(#sakira-report-gallery) .content .lr-doc-gallery{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:620px){body.sakira-shell.sakira-unified:has(#sakira-report-gallery){background-attachment:scroll!important}body.sakira-shell.sakira-unified:has(#sakira-report-gallery) .content .lr-doc-gallery{grid-template-columns:1fr;gap:22px!important}body.sakira-shell.sakira-unified:has(#sakira-report-gallery) .content .lr-doc-gallery .lr-cover{width:min(180px,100%)!important}}

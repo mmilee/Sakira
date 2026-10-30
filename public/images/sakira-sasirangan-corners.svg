@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="284" height="900" viewBox="0 0 284 900" fill="none">
+<defs>
+ <pattern id="ikat" width="40" height="88" patternUnits="userSpaceOnUse"><path d="M20 3 34 24 20 45 6 24Z M20 12 28 24 20 36 12 24Z M20 50c-19 0-19 24-3 24 13 0 13-15 3-15-8 0-8 9-2 9 M20 74v14" stroke="#d5bd78" stroke-width="1.5"/><path d="m0 4 5 7-5 7m40 20-5 7 5 7M3 78l3 4m28-29 3 4" stroke="#afcba7" stroke-width="2"/></pattern>
+ <linearGradient id="ribbon"><stop stop-color="#368778"/><stop offset=".5" stop-color="#005e50"/><stop offset="1" stop-color="#00362e"/></linearGradient>
+ <linearGradient id="gold"><stop stop-color="#8a713b"/><stop offset=".5" stop-color="#f2da93"/><stop offset="1" stop-color="#b08b43"/></linearGradient>
+ <linearGradient id="fade"><stop stop-color="white"/><stop offset=".3" stop-color="white" stop-opacity=".15"/><stop offset=".7" stop-color="white" stop-opacity=".15"/><stop offset="1" stop-color="white"/></linearGradient>
+ <mask id="edge"><rect width="284" height="900" fill="url(#fade)"/></mask>
+</defs>
+<g mask="url(#edge)" opacity=".45"><path d="M0 0h170L36 95 0 135Z M284 900H110l134-95 40-40Z" fill="url(#ikat)"/><path d="M0 100h22v720H0zM262 130h22v690h-22z" fill="url(#ikat)" opacity=".4"/></g>
+<path d="M170 0C110 82 32 57 0 128V101C51 58 85 80 132 0Z" fill="url(#ribbon)"/><path d="M149 0C101 70 35 65 0 105" stroke="url(#gold)" stroke-width="1.5"/><path d="M194 0C133 83 46 73 0 140" stroke="#12957d" opacity=".5"/>
+<g transform="translate(284 900) rotate(180)"><path d="M170 0C110 82 32 57 0 128V101C51 58 85 80 132 0Z" fill="url(#ribbon)"/><path d="M149 0C101 70 35 65 0 105" stroke="url(#gold)" stroke-width="1.5"/><path d="M194 0C133 83 46 73 0 140" stroke="#12957d" opacity=".5"/></g>
+</svg>

@@ -1,0 +1,67 @@
+body.monev-design .content{max-width:none}
+.monev-workspace{width:100%;color:#174e48}
+.monev-heading{padding:12px 8px 22px;display:flex;justify-content:space-between;align-items:center;gap:16px}
+.monev-heading>div>span{font-size:10px;letter-spacing:1.3px;color:#2e7564;font-weight:700}
+.monev-heading h1{margin:10px 0;letter-spacing:-.8px}
+.monev-heading p{margin:0;color:#38665c}
+.monev-heading-icon{display:none}
+.monev-years{display:block}
+.monev-year{padding:0;background:transparent;border:0;min-width:0}
+.monev-year-content{display:grid;grid-template-columns:160px minmax(160px,.95fr) minmax(200px,1fr);align-items:center;gap:22px;border:1px solid #fff;border-radius:22px;padding:26px;background:linear-gradient(115deg,#f3fcf9ee,#dff3e9e8);backdrop-filter:blur(8px);box-shadow:0 10px 28px #174b3b10;position:relative;overflow:hidden}
+.monev-year-content:after{content:'';position:absolute;bottom:0;right:0;width:140px;height:170px;pointer-events:none;background:url('../images/sakira-sidebar-leaves.svg') bottom right/contain no-repeat;opacity:.25}
+.monev-year-heading{display:flex;align-items:flex-start;flex-direction:column;gap:12px}
+.monev-year-label{display:inline-block;background:linear-gradient(110deg,#cba442,#efdc9b);border:1px solid #f3e6b7;border-radius:25px;padding:8px 14px;font-size:11px;color:#fffdf3;font-weight:700;white-space:nowrap}
+body.sakira-shell.monev-design .content .monev-year-heading h2{font-size:72px!important;line-height:1!important;letter-spacing:-3px;margin:0;color:#12534a;font-weight:750}
+.monev-year-gold-line{display:block;width:56px;height:4px;border-radius:6px;background:#d3b568}
+.monev-status{font-size:11px;line-height:1.5;color:#8a8058}
+.monev-status.is-ready{color:#3d8664}
+.monev-art{position:relative;display:block;width:100%;max-width:310px;justify-self:center;background:transparent;transition:transform .2s;z-index:1}
+.monev-art img{display:block;width:100%;height:auto;border-radius:24px}
+.monev-art:not(.is-unavailable):hover{transform:translateY(-4px)}
+.monev-art-arrow{position:absolute;right:12px;bottom:12px;background:#f9fff9;color:#236e5b;border:1px solid #bdddc9;border-radius:10px;width:32px;height:32px;display:grid;place-items:center;font-size:20px;box-shadow:0 4px 10px #2257381a}
+.monev-year-copy{border-left:1px solid #93c9b766;padding-left:24px;min-width:0;z-index:1}
+body.sakira-shell.monev-design .content .monev-year-copy h3{font-size:23px!important;letter-spacing:-.4px;margin:0 0 10px;color:#164c45}
+.monev-year-copy p{color:#53796a;line-height:1.7;margin:10px 0;font-size:14px}
+body.sakira-shell.monev-design .content .monev-year-copy .monev-office{font-size:15px!important;font-weight:600;color:#4e7569}
+.monev-year-copy small{display:block;font-size:11px;line-height:1.6;color:#56876d;margin-top:12px}
+.monev-output-explanation{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:18px}
+.monev-output-intro,.monev-output-steps{padding:23px;border:1px solid #fff;border-radius:20px;position:relative;overflow:hidden;background:linear-gradient(135deg,#fffffff0,#e4f5eeed);backdrop-filter:blur(8px)}
+.monev-section-label{font-size:10px;letter-spacing:1.3px;color:#77947f;font-weight:700}
+.monev-output-explanation h3{margin:9px 0 14px;color:#1e5c4f}
+.monev-output-intro>p{font-size:13px!important;line-height:1.8!important;color:#537567;margin:0}
+.monev-system-flow{display:flex;align-items:center;gap:12px;margin-top:18px}
+.monev-system-flow>span:not(:nth-child(2)){flex:1;padding:11px 14px;border:1px solid #bfdccd;border-radius:22px;background:linear-gradient(120deg,#d6efe7,#e7f6ec);color:#236953;font-size:14px;font-weight:700}
+.monev-system-flow>span:nth-child(2){font-size:20px;color:#2b7159}
+.monev-system-flow small{display:block;font-size:10px;color:#6a8d7b;font-weight:400;margin-top:3px}
+.monev-output-steps ol{display:grid;gap:19px;list-style:none;margin:0;padding:0}
+.monev-output-steps li{display:flex;align-items:flex-start;gap:13px}
+.monev-output-steps li>span{width:40px;height:40px;flex-shrink:0;display:grid;place-items:center;border-radius:50%;background:linear-gradient(120deg,#ceeee3,#bce1d4);color:#246b53;font-size:15px;font-weight:700}
+.monev-output-steps strong{display:block;font-size:14px;line-height:1.55;color:#235d4d}
+.monev-output-steps p{font-size:12px!important;line-height:1.6!important;color:#6b8c7c;margin:5px 0 0}
+.monev-deadline{display:flex;align-items:center;gap:15px;padding:17px 22px;margin-top:18px;border:1px solid #eddda7;border-radius:15px;background:linear-gradient(110deg,#ba8e35,#eddaa3 70%,#c5a054);color:#174e43}
+.monev-deadline-icon{font-size:32px;color:#fff8de}
+.monev-deadline>div{display:flex;align-items:center;gap:24px;flex-wrap:wrap}
+.monev-deadline strong{font-size:15px;font-weight:600;color:#fffdf1}
+.monev-deadline div>span{font-size:18px;font-weight:700;padding-left:22px;border-left:1px solid #fff7d680}
+.monev-deadline>small{display:none}
+.monev-settings{margin-top:14px;padding:0;border:1px solid #fff;border-radius:14px;overflow:hidden;background:#f5fff8eb;backdrop-filter:blur(8px)}
+.monev-settings summary{padding:15px 20px;font-size:14px;font-weight:600;cursor:pointer;color:#2d6854}
+.monev-settings[open] summary{border-bottom:1px solid #d5e8da}
+.monev-settings form{padding:18px 20px}
+.monev-settings label{display:block;margin-bottom:8px;font-size:13px;color:#427762}
+.monev-settings input{width:100%;padding:12px;border:1px solid #c4ddcd;border-radius:10px;background:white;min-height:44px;font-size:14px}
+.monev-settings form small{display:block;margin-top:8px;line-height:1.6;font-size:11px;color:#7a9380}
+.monev-settings button{padding:11px 15px;min-height:44px;border:0;border-radius:10px;background:#27775e;color:white;margin-top:12px;cursor:pointer}
+.monev-archives{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:16px}
+.monev-archives a{display:flex;align-items:center;gap:12px;padding:16px;border:1px solid #fff;border-radius:17px;background:#effcf4ec;color:#265f4e;text-decoration:none;min-width:0;transition:background .15s}
+.monev-archives a:hover{background:#d6f0e1}
+.monev-archive-icon{display:grid;place-items:center;width:35px;height:35px;flex-shrink:0;border-radius:10px;font-size:24px;color:#478f70;background:#ccead9}
+.monev-archives strong{font-size:18px}
+.monev-archives a>span:last-child{margin-left:auto;font-size:26px}
+.monev-back{display:inline-block;margin-top:18px;padding:8px 12px;border-radius:10px;background:#ffffffb0;color:#467862;font-size:12px;text-decoration:none}
+.monev-notice,.monev-error{padding:14px 18px;border-radius:14px;margin-bottom:18px;background:#e2f3e6;color:#36754f}
+.monev-error{background:#fcebe5;color:#964832}
+@media(max-width:1100px){.monev-year-content{grid-template-columns:130px 180px minmax(0,1fr);gap:16px;padding:20px}.monev-year-copy{padding-left:18px}.monev-output-explanation{grid-template-columns:1fr}.monev-deadline>div{gap:15px}.monev-archives{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:850px){.monev-year-content{grid-template-columns:130px minmax(0,1fr)}.monev-art{max-width:240px}.monev-year-copy{grid-column:1/-1;border-left:0;border-top:1px solid #badac7;padding:18px 0 0}.monev-year-copy small{margin-top:8px}}
+@media(max-width:600px){.monev-heading{padding:10px 0 20px}.monev-year-content{padding:18px;grid-template-columns:110px minmax(0,1fr);gap:14px}.monev-year-label{font-size:9px;padding:7px 10px}body.sakira-shell.monev-design .content .monev-year-heading h2{font-size:56px!important}.monev-output-intro,.monev-output-steps{padding:19px}.monev-deadline{padding:16px;gap:12px}.monev-deadline>div{gap:5px;display:block}.monev-deadline div>span{display:block;padding:5px 0 0;border:0;font-size:16px}.monev-archives{gap:10px}.monev-archives a{padding:12px;gap:9px}.monev-settings input{font-size:16px}}
+@media(prefers-reduced-motion:reduce){.monev-art,.monev-archives a{transition:none}}

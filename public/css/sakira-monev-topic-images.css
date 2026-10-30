@@ -1,0 +1,41 @@
+.cb-redesign.cb-refined .cb-grid .cb-card .cb-photo>span{background-size:cover!important;background-position:center 54%!important;background-repeat:no-repeat}
+.cb-redesign.cb-refined .cb-grid .cb-card .cb-photo-team>span{background-image:url('../images/sakira-monev-ikk-tim-v2.png')}
+.cb-redesign.cb-refined .cb-grid .cb-card .cb-photo-output-team>span{background-image:url('../images/sakira-monev-output-tim-v2.png')}
+.cb-redesign.cb-refined .cb-grid .cb-card .cb-photo-training>span{background-image:url('../images/sakira-monev-kompetensi-asn-v2.png')}
+.cb-redesign.cb-refined .cb-grid .cb-card .cb-photo-output-unit>span{background-image:url('../images/sakira-monev-output-satker-v2.png')}
+.cb-redesign.cb-refined .cb-grid .cb-card .cb-photo-indicator-unit>span{background-image:url('../images/sakira-monev-ikk-satker-v2.png')}
+.cb-refined .cb-pagehero:before{left:36%;background-image:url('../images/sakira-monev-bkk-campus-v2.jpg');background-size:cover;background-position:42% 40%}.cb-refined .cb-pagehero:after{background:linear-gradient(90deg,#00473e 0%,#00473ef0 32%,#00473e68 62%,#00473e16 100%)}@media(max-width:700px){.cb-refined .cb-pagehero:before{left:0;opacity:.55}.cb-refined .cb-pagehero:after{background:linear-gradient(90deg,#00473ef5,#00473ec0)}}
+.cb-refined .cb-pagehero:before{mask-image:linear-gradient(90deg,transparent,#000 22%)}@media(max-width:700px){.cb-refined .cb-pagehero:before{mask-image:none}}
+/* Monev Kinerja: kartu ringkas, header sasirangan, tombol oval. */
+.cb-redesign.cb-refined .cb-hub{padding:0 0 20px;background:#fffdf6;border:1px solid #dfcf98;border-radius:23px;overflow:hidden;box-shadow:0 7px 22px #204b3312}
+.cb-redesign.cb-refined .cb-hub:before,.cb-redesign.cb-refined .cb-hub:after{display:none}
+.cb-redesign.cb-refined .cb-hub>header{padding:23px 27px;margin:0 0 19px;min-height:105px;border:1px solid #d9b656;border-radius:22px;background:#075243 url('../images/sakira-monev-header-sasirangan.png') center/cover no-repeat;color:#fff;box-sizing:border-box}
+.cb-redesign.cb-refined .cb-hub header>div>small{color:#ffe09a;font-size:11px!important;font-weight:700;letter-spacing:1.5px}
+.cb-redesign.cb-refined .cb-hub header h2{font-family:Arial,Helvetica,sans-serif!important;font-size:30px!important;font-weight:750!important;color:#fff!important;margin:7px 0!important;line-height:1.2!important}
+.cb-redesign.cb-refined .cb-hub header p{color:#edf7ed!important;font-size:14px!important;margin:0;line-height:1.5}
+.cb-redesign.cb-refined .cb-hub-count{border:1px solid #e8c977;background:#064d3be0;color:#ffe69e;font-size:12px;font-weight:600;padding:10px 17px}
+.cb-redesign.cb-refined .cb-grid{padding:0 20px;gap:18px}
+.cb-redesign.cb-refined .cb-grid .cb-card{border:1px solid #d9bc69;border-radius:18px;background:linear-gradient(125deg,#fffefa,#fcf9ef);box-shadow:0 4px 14px #2d513211}
+.cb-redesign.cb-refined .cb-grid .cb-card .cb-photo{height:170px}
+.cb-redesign.cb-refined .cb-photo-number{width:34px;height:34px;border:1px solid #efd581;background:#075b49;color:#fff5cf;font-size:14px;font-weight:700;box-shadow:0 3px 8px #2448332e}
+.cb-redesign.cb-refined .cb-grid .cb-card .cb-card-body{min-height:150px;padding:17px 20px;gap:0}
+.cb-redesign.cb-refined .cb-card .cb-category{font-size:10px!important;color:#9a752d;font-weight:700;letter-spacing:1px;margin-bottom:7px}
+.cb-redesign.cb-refined .cb-grid .cb-card h3{font-family:Arial,Helvetica,sans-serif!important;font-size:20px!important;font-weight:750!important;color:#064b3f!important;min-height:0;line-height:1.35!important;margin:0 0 8px!important}
+.cb-redesign.cb-refined .cb-grid .cb-card p{color:#4f6c60;font-size:13px!important;line-height:1.6!important;margin:0!important}
+.cb-redesign.cb-refined .cb-grid .cb-card .cb-card-action{display:inline-flex;align-self:flex-start;align-items:center;justify-content:center;gap:15px;margin-top:15px;padding:8px 16px;border:1px solid #d2b052;border-radius:999px;background:linear-gradient(135deg,#0d785d,#034737);color:white;font-family:Arial,Helvetica,sans-serif;font-size:12px;font-weight:600;box-shadow:0 3px 9px #20442d20;flex:none}
+.cb-redesign.cb-refined .cb-card .cb-arrow{background:transparent;border:0;width:22px;height:22px;color:#ffe9a4}
+.cb-redesign.cb-refined .cb-grid .cb-card:nth-child(n+4){grid-template-columns:39% minmax(0,1fr)}
+.cb-redesign.cb-refined .cb-grid .cb-card:nth-child(n+4) .cb-photo{height:100%;min-height:190px}
+.cb-redesign.cb-refined .cb-grid .cb-card:nth-child(n+4) .cb-card-body{min-height:190px;justify-content:center}
+.cb-redesign.cb-refined .cb-grid .cb-card:hover{border-color:#a9892b;box-shadow:0 8px 21px #244c3024;transform:translateY(-3px)}
+.cb-redesign.cb-refined .cb-about{border:1px solid #bdd3bf;border-radius:18px;background:linear-gradient(120deg,#eff6eb,#e5efe3);padding:0;box-shadow:0 5px 15px #2053340a;overflow:hidden;margin-top:16px}
+.cb-redesign.cb-refined .cb-about summary{display:flex;align-items:center;justify-content:space-between;gap:18px;padding:18px 22px;list-style:none;cursor:pointer}
+.cb-redesign.cb-refined .cb-about summary::-webkit-details-marker{display:none}
+.cb-redesign.cb-refined .cb-about summary strong{font-family:Arial,Helvetica,sans-serif!important;color:#0a5142;font-size:17px!important;font-weight:700}
+.cb-redesign.cb-refined .cb-about summary small{display:block;font-size:12px!important;margin-top:5px;color:#527568}
+.cb-redesign.cb-refined .cb-about summary>b{display:grid;place-items:center;width:31px;height:31px;border:1px solid #b6cbb8;border-radius:50%;background:#f8fcf3;color:#175e45;font-size:21px;flex-shrink:0}
+.cb-redesign.cb-refined .cb-about-body{padding:0 22px 20px;font-size:13px;line-height:1.7;color:#456757}
+.cb-redesign.cb-refined .cb-card:focus-visible,.cb-redesign.cb-refined .cb-about summary:focus-visible{outline:3px solid #ad8b34;outline-offset:3px}
+@media(max-width:1050px){.cb-redesign.cb-refined .cb-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.cb-redesign.cb-refined .cb-grid .cb-card,.cb-redesign.cb-refined .cb-grid .cb-card:nth-child(n+4){grid-column:span 1;display:flex;flex-direction:column}.cb-redesign.cb-refined .cb-grid .cb-card:nth-child(n+4) .cb-photo{height:170px;min-height:0}.cb-redesign.cb-refined .cb-grid .cb-card:nth-child(n+4) .cb-card-body{min-height:150px}.cb-redesign.cb-refined .cb-grid .cb-card:last-child{grid-column:1/-1;display:grid;grid-template-columns:39% minmax(0,1fr)}}
+@media(max-width:650px){.cb-redesign.cb-refined .cb-hub>header{padding:20px;align-items:flex-start;flex-wrap:wrap;gap:15px}.cb-redesign.cb-refined .cb-hub header h2{font-size:26px!important}.cb-redesign.cb-refined .cb-hub-count{padding:7px 12px}.cb-redesign.cb-refined .cb-grid{grid-template-columns:1fr;padding:0 13px;gap:15px}.cb-redesign.cb-refined .cb-grid .cb-card:last-child{display:flex;grid-column:auto}.cb-redesign.cb-refined .cb-grid .cb-card .cb-card-body{min-height:0}.cb-redesign.cb-refined .cb-grid .cb-card h3{font-size:19px!important}.cb-redesign.cb-refined .cb-about summary{padding:17px}.cb-redesign.cb-refined .cb-about-body{padding:0 17px 17px}}
+@media(prefers-reduced-motion:reduce){.cb-redesign.cb-refined .cb-grid .cb-card,.cb-redesign.cb-refined .cb-grid .cb-card .cb-photo>span{transition:none;transform:none}}

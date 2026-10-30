@@ -1,0 +1,176 @@
+#sk-settings{--sk-ink:#064b40;--sk-gold:#ba902e;box-sizing:border-box;width:min(1080px,calc(100vw - 40px));max-width:1080px;max-height:calc(100dvh - 40px);padding:0;border:1px solid #dce6e1;border-radius:22px;background:#fff;color:var(--sk-ink);box-shadow:0 18px 55px #002d2940;position:fixed;inset:0;margin:auto;overflow:hidden}
+#sk-settings::backdrop{background:#002d296e;backdrop-filter:none}
+#sk-settings *,#sk-settings *::before,#sk-settings *::after{box-sizing:border-box}
+#sk-settings [hidden]{display:none!important}
+#sk-settings #sk-form{display:flex;flex-direction:column;max-height:calc(100dvh - 42px);margin:0}
+#sk-settings header{display:flex;align-items:flex-start;justify-content:space-between;gap:16px;padding:24px 28px 16px;background:transparent;border:0}
+#sk-settings header small{display:inline-block;padding:4px 10px;background:#f5df9e;border-radius:8px;color:#755216;font-size:10px;letter-spacing:.06em}
+#sk-settings h2{display:flex;align-items:center;gap:10px;font-family:inherit;font-size:27px;line-height:1.25;margin:12px 0 6px;color:#064b40}
+#sk-settings h2 svg{width:29px;height:29px;flex:none}
+#sk-settings header p{font-size:13px;margin:0;color:#617c76}
+#sk-settings #sk-close{display:grid;place-items:center;width:40px;height:40px;flex:none;background:transparent;border:1px solid #a5c6be;border-radius:11px;color:#064b40;font-size:20px}
+#sk-settings .sk-settings-tabs{display:flex;margin:0 28px;border-bottom:1px solid #dfd1ad;flex:none}
+#sk-settings .sk-settings-tabs button{padding:12px 24px;border:1px solid #e2dac9;border-bottom:0;border-radius:10px 10px 0 0;color:#064b40;background:#f5f3eb;font-size:14px;min-width:160px}
+#sk-settings .sk-settings-tabs [aria-selected=true]{background:#006052;color:white;border-color:#006052}
+#sk-settings .sk-dialog-body{padding:14px 28px 18px;overflow:auto;min-height:0;flex:1}
+#sk-settings .sk-connection-summary{display:flex;align-items:center;gap:18px;padding:14px 18px;border:1px solid #e0eae2;border-radius:12px;background:#eef6ef;margin-bottom:14px}
+#sk-settings .sk-connection-summary>div{flex:1}
+#sk-settings .sk-connection-summary strong{display:block;font-size:17px}
+#sk-settings .sk-connection-summary small{display:block;margin-top:4px;color:#617c76;font-size:11px}
+#sk-settings #sk-connection-status{font-size:12px;color:#766125}
+#sk-settings button{cursor:pointer;font:inherit}
+#sk-settings button:disabled{opacity:.55;cursor:wait}
+#sk-settings button:focus-visible,#sk-settings input:focus-visible,#sk-settings select:focus-visible,#sk-settings summary:focus-visible{outline:3px solid #b59946;outline-offset:3px}
+#sk-settings #sk-change-connection,#sk-settings #sk-wilker-settings button{padding:9px 14px;border:1px solid #8fb3a9;border-radius:9px;background:#fff;color:#064b40;font-size:12px}
+#sk-settings .sk-settings-columns{display:grid;grid-template-columns:255px minmax(0,1fr);gap:14px;align-items:stretch}
+#sk-settings .sk-source-nav,#sk-settings .sk-source-editor,#sk-settings #sk-connection-panel{border:1px solid #e5dcc7;border-radius:12px;padding:16px;min-width:0}
+#sk-settings .sk-source-nav h3{font:600 10px/1.3 system-ui,sans-serif;text-transform:uppercase;letter-spacing:.08em;color:#6e8076;margin:18px 0 7px}
+#sk-settings .sk-source-nav h3:first-child{margin-top:0}
+#sk-settings .sk-source-nav button{display:flex;align-items:center;justify-content:space-between;gap:8px;width:100%;text-align:left;border:1px solid transparent;border-bottom-color:#f0ece1;background:transparent;color:#154f45;padding:10px;font-size:12px;border-radius:8px;line-height:1.3}
+#sk-settings .sk-source-nav button[aria-pressed=true]{border-color:#448e7b;background:#e7f3eb;font-weight:700}
+#sk-settings .sk-source-nav button:hover{background:#f0f5ee}
+#sk-settings .sk-source-editor{padding:20px}
+#sk-settings .sk-source-editor h3{font-family:inherit;font-size:21px;color:#064b40;margin:0 0 16px}
+#sk-settings .sk-source-editor p{font-size:12px;color:#617c76;line-height:1.65}
+#sk-settings .sk-mapping{display:block}
+#sk-settings .sk-mapping fieldset{border:0;padding:0;margin:0;min-width:0;background:transparent;box-shadow:none}
+#sk-settings .sk-mapping legend{font-size:17px;font-weight:700;padding:0 0 18px;width:100%;color:#064b40;line-height:1.5}
+#sk-settings .sk-mapping legend label{display:flex;align-items:center;gap:8px}
+#sk-settings input[type=checkbox]{accent-color:#00705b;width:17px;height:17px;flex:none}
+#sk-settings label.sk-tab-field,#sk-settings .sk-field{display:flex;flex-direction:column;gap:7px;font-size:12px;font-weight:600;margin-bottom:16px}
+#sk-settings input:not([type=checkbox]):not([type=hidden]),#sk-settings select{width:100%;min-width:0;padding:11px 12px;border:1px solid #b6cec5;border-radius:9px;background:#fffefa;color:#164d42;font:400 13px/1.3 system-ui,sans-serif;height:auto}
+#sk-settings .sk-map-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:12px}
+#sk-settings .sk-map-grid label{font-size:12px;display:flex;flex-direction:column;gap:7px;font-weight:600;min-width:0}
+#sk-settings .sk-map-grid small{font-size:10px;line-height:1.5;font-weight:400;color:#617c76}
+#sk-settings .sk-advanced{border:0;margin-top:8px;padding:0;background:transparent}
+#sk-settings .sk-advanced>summary{font-size:11px;color:#47766a;padding:5px 0}
+#sk-settings .sk-seven-help{background:#edf5ed;padding:12px;border-radius:9px;font-size:11px;margin:0 0 14px}
+#sk-settings .sk-source-preview,#sk-settings .sk-formula{padding:16px;background:#e6f3e9;border-radius:11px;margin-top:20px}
+#sk-settings .sk-source-preview small{font-size:11px}
+#sk-settings .sk-source-preview strong{display:block;font-size:29px;margin-top:5px;font-family:inherit}
+#sk-settings .sk-source-preview p{margin-bottom:0}
+#sk-settings .sk-info-number{font:700 26px Georgia,serif;display:block;margin:20px 0}
+#sk-settings .sk-auto-badge{display:inline-block;background:#e3f1e6;padding:5px 12px;border-radius:20px;font-size:12px}
+#sk-settings .sk-wilker-chips{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0}
+#sk-settings .sk-wilker-chips span{padding:8px 12px;border:1px solid #d6e7d8;border-radius:20px;background:#edf5ed;font-size:12px}
+#sk-settings #sk-result{white-space:pre-line;font-size:12px;line-height:1.6;margin-top:14px;overflow-wrap:anywhere;color:#40675b}
+#sk-settings #sk-result[data-error]{color:#9a3025;background:#fff0eb;border-radius:10px;padding:12px}
+#sk-settings footer{display:flex;justify-content:space-between;align-items:center;gap:12px;background:#fff;border-top:1px solid #e1d5b5;padding:16px 28px;flex:none}
+#sk-settings footer>div{display:flex;gap:10px}
+#sk-settings footer button{padding:11px 19px;border:1px solid #a8c6bb;border-radius:10px;background:transparent;color:#064b40;font-size:13px}
+#sk-settings footer #sk-save{background:#006052;border-color:#006052;color:white;font-weight:600}
+@media(max-width:760px){#sk-settings{width:calc(100vw - 20px);max-height:calc(100dvh - 20px);border-radius:16px}#sk-settings #sk-form{max-height:calc(100dvh - 22px)}#sk-settings header{padding:18px}#sk-settings h2{font-size:21px}#sk-settings .sk-settings-tabs{margin:0 18px}#sk-settings .sk-settings-tabs button{min-width:0;flex:1;padding:11px}#sk-settings .sk-dialog-body{padding:12px 18px}#sk-settings .sk-settings-columns{grid-template-columns:1fr}#sk-settings .sk-source-nav{display:flex;gap:6px;overflow:auto;padding:10px}#sk-settings .sk-source-nav h3{display:none}#sk-settings .sk-source-nav button{width:auto;flex:none;white-space:nowrap}#sk-settings .sk-connection-summary{flex-wrap:wrap;gap:10px}#sk-settings .sk-connection-summary>div{flex-basis:60%}#sk-settings footer{padding:12px 18px}#sk-settings footer button{padding:10px 12px;font-size:12px}}
+@media(max-width:430px){#sk-settings .sk-map-grid{grid-template-columns:1fr}#sk-settings header p{font-size:11px}#sk-settings .sk-source-editor{padding:14px}#sk-settings footer{gap:5px;padding:12px}#sk-settings footer>div{gap:5px}}
+
+/* Compact settings; no expensive backdrop blur or moving form controls. */
+#sk-settings{font-family:system-ui,-apple-system,'Segoe UI',sans-serif}
+#sk-settings header{padding:18px 24px 14px}
+#sk-settings h2{font-size:23px;margin:6px 0}
+#sk-settings .sk-source-nav{background:#f7f8f6}
+#sk-settings .sk-source-nav .sk-nav-icon,#sk-settings .sk-source-nav svg{width:18px;height:18px;flex:none}
+#sk-settings .sk-source-nav button>span:first-of-type{flex:1}
+#sk-settings .sk-source-nav button[aria-pressed=true]{background:#e1f1ea;border-color:transparent;color:#006052}
+#sk-settings .sk-settings-tabs button{background:transparent;border:0;border-radius:0;min-width:130px}
+#sk-settings .sk-settings-tabs [aria-selected=true]{color:#006052;background:transparent;box-shadow:inset 0 -3px #006052}
+#sk-settings .sk-mapping legend{font-family:inherit;font-size:17px}
+#sk-settings .sk-period-toolbar{display:flex;gap:20px;align-items:center;flex-wrap:wrap;padding:12px 24px;border-block:1px solid #e6ece8;flex:none}
+#sk-settings .sk-period-toolbar label{display:flex;align-items:center;gap:10px;font-size:13px;font-weight:600}
+#sk-settings .sk-period-toolbar select{width:auto;min-width:100px;padding:8px 12px}
+#sk-settings .sk-period-toolbar span{font-size:12px;color:#64766f}
+#sk-settings .sk-period-toolbar small{flex-basis:100%;font-size:11px;color:#64766f}
+#sk-settings footer{padding:12px 24px}
+#sk-settings .sk-ready-box{display:flex;align-items:center;gap:12px;margin-top:16px;padding:14px;background:#f0f6f2;border-radius:10px;font-size:12px}
+#sk-settings .sk-ready-box svg{width:24px;height:24px;flex:none}
+#sk-settings .sk-ready-box strong,#sk-settings .sk-ready-box small{display:block}
+#sk-settings .sk-map-grid [data-sk-custom-unit][hidden]{display:none!important}
+#sk-settings .sk-advanced>summary{font-size:12px;margin-bottom:10px;color:#64766f}
+#sk-settings button,#sk-settings input,#sk-settings select{transform:none!important;translate:none!important;animation:none!important;transition:background-color .12s,border-color .12s}
+body.sk-settings-open{overflow:hidden}
+body.sk-settings-open *{animation-play-state:paused!important}
+#sk-settings .sk-dialog-body{overscroll-behavior:contain;scroll-behavior:auto}
+@media(max-width:760px){#sk-settings .sk-period-toolbar{padding:10px 18px;gap:10px}#sk-settings .sk-period-toolbar label{gap:6px}#sk-settings .sk-settings-columns{grid-template-columns:1fr}#sk-settings .sk-source-nav button{min-width:max-content}}
+#sk-settings{height:min(840px,calc(100dvh - 40px))}
+#sk-settings #sk-form{height:100%}
+@media(max-width:760px){#sk-settings{height:calc(100dvh - 20px)}}
+@media(max-width:380px){#sk-settings footer{flex-wrap:wrap}#sk-settings footer>div{margin-left:auto}#sk-settings .sk-period-toolbar{gap:8px}#sk-settings .sk-period-toolbar select{min-width:80px}}
+
+/* Compact settings correction: restore a true form grid, scoped to this dialog. */
+body.sakira-shell.sakira-oval #sk-settings{width:min(1020px,calc(100vw - 48px))!important;max-width:1020px!important;height:min(740px,calc(100dvh - 56px))!important;max-height:calc(100dvh - 56px)!important;inset:0!important;margin:auto!important;border-radius:24px!important;font:400 13px/1.5 "Segoe UI",Arial,sans-serif!important}
+body.sakira-shell.sakira-oval #sk-settings #sk-form{height:100%!important;max-height:100%!important;display:flex!important;flex-direction:column!important;min-height:0!important}
+body.sakira-shell.sakira-oval #sk-settings header{padding:19px 24px!important;gap:12px!important}
+body.sakira-shell.sakira-oval #sk-settings header h2{font:600 22px/1.25 Georgia,serif!important;margin:5px 0!important}
+body.sakira-shell.sakira-oval #sk-settings header p{font:400 12px/1.5 "Segoe UI",Arial,sans-serif!important;margin:6px 0 0!important}
+body.sakira-shell.sakira-oval #sk-settings .sk-period-toolbar{padding:12px 24px!important;gap:12px!important}
+body.sakira-shell.sakira-oval #sk-settings .sk-period-toolbar label{font:500 13px/1.4 "Segoe UI",Arial,sans-serif!important}
+body.sakira-shell.sakira-oval #sk-settings .sk-period-toolbar select{min-height:36px!important;height:36px!important;padding:6px 11px!important;min-width:96px!important}
+body.sakira-shell.sakira-oval #sk-settings .sk-settings-tabs{margin:0 24px!important}
+body.sakira-shell.sakira-oval #sk-settings .sk-settings-tabs button{font-size:13px!important;padding:11px 18px!important;min-width:110px!important}
+body.sakira-shell.sakira-oval #sk-settings .sk-dialog-body{padding:15px 24px 20px!important;overflow:auto!important;min-height:0!important;flex:1!important}
+body.sakira-shell.sakira-oval #sk-settings .sk-connection-summary{padding:12px 15px!important;border-radius:17px!important;margin-bottom:14px!important;gap:10px!important}
+body.sakira-shell.sakira-oval #sk-settings .sk-connection-summary strong{font-size:14px!important}
+body.sakira-shell.sakira-oval #sk-settings .sk-connection-summary small{font-size:11px!important}
+body.sakira-shell.sakira-oval #sk-settings .sk-settings-columns{display:grid!important;grid-template-columns:195px minmax(0,1fr)!important;gap:14px!important;align-items:start!important}
+body.sakira-shell.sakira-oval #sk-settings .sk-source-nav{padding:12px 10px!important;border-radius:17px!important}
+body.sakira-shell.sakira-oval #sk-settings .sk-source-nav h3{font:500 9px/1.5 "Segoe UI",Arial,sans-serif!important;letter-spacing:1px!important;margin:8px 0!important}
+body.sakira-shell.sakira-oval #sk-settings .sk-source-nav button{font:500 12px/1.4 "Segoe UI",Arial,sans-serif!important;min-height:41px!important;padding:9px 10px!important;border-radius:13px!important}
+body.sakira-shell.sakira-oval #sk-settings .sk-source-editor{padding:17px!important;border-radius:17px!important;min-height:0!important;min-width:0!important}
+body.sakira-shell.sakira-oval #sk-settings fieldset[data-sk-mapping]:not([hidden]){display:block!important;min-width:0!important;margin:0!important;padding:0!important}
+body.sakira-shell.sakira-oval #sk-settings fieldset[data-sk-mapping][hidden]{display:none!important}
+body.sakira-shell.sakira-oval #sk-settings .sk-mapping legend{font:600 14px/1.45 "Segoe UI",Arial,sans-serif!important;margin:0!important;padding:0 0 15px!important;width:100%!important}
+body.sakira-shell.sakira-oval #sk-settings fieldset[data-sk-mapping] label.sk-tab-field{display:flex!important;flex-direction:column!important;width:100%!important;max-width:none!important;margin:0 0 13px!important;gap:6px!important}
+body.sakira-shell.sakira-oval #sk-settings fieldset[data-sk-mapping] .sk-advanced{display:block!important;width:100%!important;margin:0!important;padding:0!important}
+body.sakira-shell.sakira-oval #sk-settings fieldset[data-sk-mapping] .sk-advanced>summary{display:none!important}
+body.sakira-shell.sakira-oval #sk-settings fieldset[data-sk-mapping] .sk-map-grid{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:13px!important;margin:0!important;width:100%!important}
+body.sakira-shell.sakira-oval #sk-settings fieldset[data-sk-mapping] .sk-map-grid>input[type=hidden]{display:none!important}
+body.sakira-shell.sakira-oval #sk-settings fieldset[data-sk-mapping] label:not(legend label){font:500 12px/1.4 "Segoe UI",Arial,sans-serif!important;gap:6px!important;min-width:0!important}
+body.sakira-shell.sakira-oval #sk-settings input:not([type=checkbox]):not([type=hidden]), body.sakira-shell.sakira-oval #sk-settings select{font:400 13px/1.4 "Segoe UI",Arial,sans-serif!important;min-height:38px!important;height:38px!important;width:100%!important;max-width:100%!important;padding:8px 11px!important;border-radius:12px!important;box-sizing:border-box!important}
+body.sakira-shell.sakira-oval #sk-settings input[type=checkbox]{width:15px!important;height:15px!important;flex:0 0 15px!important}
+body.sakira-shell.sakira-oval #sk-settings .sk-map-grid small{font:400 10px/1.5 "Segoe UI",Arial,sans-serif!important}
+body.sakira-shell.sakira-oval #sk-settings .sk-ready-box{margin-top:16px!important;padding:12px!important;border-radius:13px!important}
+body.sakira-shell.sakira-oval #sk-settings .sk-ready-box strong{font-size:13px!important}
+body.sakira-shell.sakira-oval #sk-settings footer{padding:13px 24px!important;gap:10px!important;flex-shrink:0!important;justify-content:space-between!important}
+body.sakira-shell.sakira-oval #sk-settings footer button{font:500 13px/1.4 "Segoe UI",Arial,sans-serif!important;min-height:38px!important;padding:9px 16px!important;border-radius:999px!important}
+body.sakira-shell.sakira-oval #sk-settings footer #sk-test{padding:9px 16px!important}
+body.sakira-shell.sakira-oval #sk-settings footer #sk-save{min-width:152px!important}
+@media(max-width:760px){body.sakira-shell.sakira-oval #sk-settings{width:calc(100vw - 24px)!important;max-width:calc(100vw - 24px)!important;height:calc(100dvh - 28px)!important;max-height:calc(100dvh - 28px)!important;border-radius:19px!important}body.sakira-shell.sakira-oval #sk-settings .sk-settings-columns{grid-template-columns:1fr!important}body.sakira-shell.sakira-oval #sk-settings .sk-source-nav{display:flex!important;overflow:auto!important;gap:6px!important}body.sakira-shell.sakira-oval #sk-settings .sk-source-nav h3{display:none!important}body.sakira-shell.sakira-oval #sk-settings .sk-source-nav button{width:auto!important;flex:0 0 auto!important;white-space:nowrap!important}body.sakira-shell.sakira-oval #sk-settings header,body.sakira-shell.sakira-oval #sk-settings .sk-dialog-body,body.sakira-shell.sakira-oval #sk-settings footer{padding-left:17px!important;padding-right:17px!important}body.sakira-shell.sakira-oval #sk-settings header h2{font-size:20px!important}}
+@media(max-width:480px){body.sakira-shell.sakira-oval #sk-settings fieldset[data-sk-mapping] .sk-map-grid{grid-template-columns:1fr!important}body.sakira-shell.sakira-oval #sk-settings .sk-period-toolbar{padding:10px 17px!important;flex-wrap:wrap!important}body.sakira-shell.sakira-oval #sk-settings footer{flex-wrap:wrap!important}body.sakira-shell.sakira-oval #sk-settings footer #sk-save{min-width:130px!important}}
+
+/* Approved emerald/gold settings redesign — 20261026. */
+body.sakira-shell.sakira-oval #sk-settings{width:min(1000px,calc(100vw - 48px))!important;max-width:1000px!important;height:min(680px,calc(100dvh - 48px))!important;max-height:calc(100dvh - 48px)!important;border:1px solid #c7a64c!important;background:#fffdf7!important;box-shadow:0 24px 70px #002e2855!important}
+body.sakira-shell.sakira-oval #sk-settings header{padding:17px 24px!important;background:linear-gradient(115deg,#004d42,#087568)!important;border-bottom:1px solid #c7a64c!important}
+body.sakira-shell.sakira-oval #sk-settings header h2{font:600 23px/1.25 Georgia,serif!important;color:#fff3cb!important;letter-spacing:0!important}
+body.sakira-shell.sakira-oval #sk-settings header p{color:#e0eee7!important;font-size:12px!important}
+body.sakira-shell.sakira-oval #sk-settings #sk-close{width:32px!important;height:32px!important;border-radius:50%!important;color:#fff4cf!important;border:1px solid #a6c5b8!important;background:transparent!important}
+body.sakira-shell.sakira-oval #sk-settings .sk-period-toolbar{padding:10px 24px!important;background:#fffdf7!important;border-color:#e5dcc4!important}
+body.sakira-shell.sakira-oval #sk-settings .sk-period-toolbar select{width:auto!important;min-width:108px!important;max-width:160px!important}
+body.sakira-shell.sakira-oval #sk-settings .sk-connection-summary{padding:10px 14px!important;background:linear-gradient(110deg,#edf6f0,#f6faf5)!important;border:1px solid #d9e8df!important;border-radius:13px!important;margin-bottom:12px!important}
+body.sakira-shell.sakira-oval #sk-settings #sk-connection-status{padding:5px 9px!important;background:#f8edcf!important;border:1px solid #e8d8a9!important;border-radius:10px!important;color:#735e22!important;font-size:11px!important}
+body.sakira-shell.sakira-oval #sk-settings .sk-settings-columns{grid-template-columns:210px minmax(0,1fr)!important;gap:0!important;align-items:stretch!important;border:1px solid #e5dcc7!important;border-radius:15px!important;overflow:hidden!important}
+body.sakira-shell.sakira-oval #sk-settings .sk-source-nav{background:#fbfaf5!important;border:0!important;border-right:1px solid #e5dcc7!important;border-radius:0!important;padding:12px!important}
+body.sakira-shell.sakira-oval #sk-settings .sk-source-nav button{font-size:12px!important;min-height:38px!important;border-radius:11px!important;padding:8px 10px!important}
+body.sakira-shell.sakira-oval #sk-settings .sk-source-nav button[aria-pressed=true]{background:linear-gradient(110deg,#004f43,#087366)!important;color:#ffe198!important;border-color:transparent!important;box-shadow:0 3px 8px #004b421a!important}
+body.sakira-shell.sakira-oval #sk-settings .sk-source-editor{padding:17px 20px!important;border:0!important;border-radius:0!important;background:#fffdf9!important}
+body.sakira-shell.sakira-oval #sk-settings fieldset[data-sk-mapping]:not([hidden]){display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:14px 16px!important;align-items:start!important}
+body.sakira-shell.sakira-oval #sk-settings .sk-mapping legend{grid-column:1/-1!important;float:left!important;padding:0!important;width:100%!important;font-size:13px!important}
+body.sakira-shell.sakira-oval #sk-settings fieldset[data-sk-mapping] label.sk-tab-field{width:auto!important;margin:0!important;gap:6px!important}
+body.sakira-shell.sakira-oval #sk-settings fieldset[data-sk-mapping] .sk-advanced{display:contents!important}
+body.sakira-shell.sakira-oval #sk-settings fieldset[data-sk-mapping] .sk-map-grid{display:contents!important}
+body.sakira-shell.sakira-oval #sk-settings fieldset[data-sk-mapping] .sk-map-grid>label{display:flex!important;flex-direction:column!important;gap:6px!important;margin:0!important}
+body.sakira-shell.sakira-oval #sk-settings fieldset[data-sk-mapping] .sk-map-grid>label:has(select[name=number_format]){grid-column:1/-1!important}
+body.sakira-shell.sakira-oval #sk-settings fieldset[data-sk-mapping] .sk-seven-help{grid-column:1/-1!important;margin:0!important}
+body.sakira-shell.sakira-oval #sk-settings .sk-dialog-body{padding:12px 24px 16px!important}
+body.sakira-shell.sakira-oval #sk-settings footer{background:#fffdf7!important;padding:11px 24px!important;border-top:1px solid #e3d6b7!important}
+body.sakira-shell.sakira-oval #sk-settings footer #sk-save{background:linear-gradient(110deg,#005548,#087768)!important;color:#fff8df!important;border:1px solid #006153!important;box-shadow:0 3px 8px #004b421a!important}
+@media(max-width:760px){body.sakira-shell.sakira-oval #sk-settings{width:calc(100vw - 24px)!important;height:calc(100dvh - 28px)!important;max-height:calc(100dvh - 28px)!important}body.sakira-shell.sakira-oval #sk-settings .sk-settings-columns{grid-template-columns:1fr!important}body.sakira-shell.sakira-oval #sk-settings .sk-source-nav{border-right:0!important;border-bottom:1px solid #e5dcc7!important}body.sakira-shell.sakira-oval #sk-settings header h2{font-size:20px!important}}
+@media(max-width:480px){body.sakira-shell.sakira-oval #sk-settings fieldset[data-sk-mapping]:not([hidden]){grid-template-columns:1fr!important}body.sakira-shell.sakira-oval #sk-settings .sk-source-editor{padding:14px!important}body.sakira-shell.sakira-oval #sk-settings header h2{font-size:19px!important}}
+
+#sk-settings .sk-seven-cells{grid-column:1/-1;padding:14px;border-radius:14px;background:#f0f8f3;color:#174c3b}#sk-settings .sk-seven-cells small{display:block;margin:5px 0 10px;color:#58766a}#sk-settings .sk-cells-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(90px,1fr));gap:8px}#sk-settings #sk-add-year{margin-top:6px;color:#076448;background:#e5f3e9;border:1px solid #b9d6c1;border-radius:8px;padding:7px 10px;cursor:pointer}
+
+/* Stable input layout: native details content must be visible, no display:contents. */
+body.sakira-shell.sakira-oval #sk-settings fieldset[data-sk-mapping]:not([hidden]){display:block!important}
+body.sakira-shell.sakira-oval #sk-settings fieldset[data-sk-mapping] .sk-advanced{display:block!important;margin:12px 0!important}
+body.sakira-shell.sakira-oval #sk-settings fieldset[data-sk-mapping] .sk-advanced>.sk-map-grid{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:14px!important}
+body.sakira-shell.sakira-oval #sk-settings fieldset[data-sk-mapping] .sk-seven-cells{display:block!important;grid-column:1/-1!important}
+body.sakira-shell.sakira-oval #sk-settings fieldset[data-sk-mapping] .sk-cells-grid{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:10px!important}
+body.sakira-shell.sakira-oval #sk-settings fieldset[data-sk-mapping] label.sk-tab-field{display:flex!important;width:100%!important;margin:12px 0!important}
+@media(max-width:600px){body.sakira-shell.sakira-oval #sk-settings fieldset[data-sk-mapping] .sk-advanced>.sk-map-grid{grid-template-columns:1fr!important}}

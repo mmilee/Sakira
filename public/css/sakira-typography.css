@@ -1,0 +1,38 @@
+/* Shared readable text sizes, without scaling cards or charts. */
+body.sakira-shell,body.login-page{font-size:15px;line-height:1.6}
+body.sakira-shell .content h1{font-size:clamp(30px,2.8vw,40px)!important;line-height:1.25!important}
+body.sakira-shell .content h2{font-size:22px!important;line-height:1.4!important}
+body.sakira-shell .content h3{font-size:16px!important;line-height:1.5!important}
+body.sakira-shell .content p,body.sakira-shell .content label{font-size:14px!important;line-height:1.7!important}
+body.sakira-shell .content small,body.sakira-shell .content .pm-caption,body.sakira-shell .content .pm-note,body.sakira-shell .content .hint,body.sakira-shell .content .plan-note,body.sakira-shell .content .db-chart-details{font-size:12px!important;line-height:1.65!important}
+body.sakira-shell .content input,body.sakira-shell .content select,body.sakira-shell .content textarea{font-size:16px!important}
+body.sakira-shell .content button,body.sakira-shell .content .pm-button{font-size:14px!important}
+body.sakira-shell .content table{font-size:14px!important}
+body.sakira-shell .content th,body.sakira-shell .content td{line-height:1.6!important}
+body.sakira-shell .sidebar .menu a{font-size:16px!important;line-height:1.5!important}
+body.sakira-shell .sidebar .menu-title{font-size:11px!important}
+body.sakira-shell .sidebar .instansi{font-size:13px!important}
+body.sakira-shell .sidebar .brand p{font-size:12px!important}
+body.sakira-shell .sidebar-identity strong{font-size:15px!important}
+body.sakira-shell .sidebar-identity small{font-size:12px!important}
+body.sakira-shell .sidebar-account-popup button{font-size:14px!important}
+body.sakira-shell .sidebar-account-popup button>span:not(:first-child){font-size:14px!important}
+body.sakira-shell .sidebar-account-popup button small,body.sakira-shell .sidebar-account-info>span{font-size:12px!important}
+body.sakira-shell .topbar-label,body.sakira-shell .topbar-date{font-size:12px!important}
+body.sakira-shell .planning .year-top h2{font-size:34px!important}
+body.sakira-shell .planning .sheet-text strong,body.sakira-shell .planning .disabled-sheet strong{font-size:15px!important}
+body.sakira-shell .planning summary,body.sakira-shell .planning .detail-link{font-size:13px!important}
+body.sakira-shell .planning .year-label,body.sakira-shell .planning .year-tag{font-size:12px!important}
+body.sakira-shell .planning .external{width:30px;height:30px}
+body.sakira-shell .db-online-panel li,body.sakira-shell .db-side-item dd{font-size:14px!important}
+body.sakira-shell .db-side-item dt,body.sakira-shell .db-side-achievement{font-size:12px!important}
+body.sakira-shell .db-side-summary>h2,body.sakira-shell .db-online-panel>h2{font-size:17px!important}
+body.sakira-shell .db-period,body.sakira-shell .pm-badge{font-size:12px!important}
+body.login-page .login-form h2{font-size:30px!important}
+body.login-page .login-form p,body.login-page .login-form label,body.login-page .login-form button,body.login-page .auth-register-link{font-size:14px!important}
+body.login-page .login-form input{font-size:16px!important}
+body.login-page .login-caption,body.login-page .auth-hint,body.login-page .login-options{font-size:12px!important}
+body.login-page .sakira-password-toggle{font-size:12px!important}
+body.login-page .auth-features strong{font-size:15px!important}
+body.login-page .auth-features small{font-size:13px!important}
+@media(max-width:760px){body.sakira-shell .content h1{font-size:29px!important}body.sakira-shell .content h2{font-size:20px!important}body.sakira-shell .sidebar .menu a{font-size:14px!important}body.sakira-shell .topbar-label,body.sakira-shell .topbar-date{font-size:10px!important}body.sakira-shell .planning .year-top h2{font-size:30px!important}.planning .year-tag{white-space:normal}body.login-page .login-form h2{font-size:27px!important}}

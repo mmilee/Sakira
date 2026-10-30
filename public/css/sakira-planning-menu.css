@@ -1,0 +1,18 @@
+/* Match the existing dark teal SaKiRa sidebar. */
+#sakira-sidebar .sidebar-planning-group{margin:6px 0 14px;list-style:none}
+#sakira-sidebar .sidebar-planning{position:relative;border:0;border-radius:13px;background:transparent;color:#e9f8f5;overflow:hidden}
+#sakira-sidebar .sidebar-planning>summary{display:flex;align-items:center;gap:10px;min-height:46px;padding:11px 12px;color:#e9f8f5;font-size:13px;font-weight:600;line-height:1.5;list-style:none;cursor:pointer;position:relative;background:#ffffff07;border:1px solid #b7e5d626;border-radius:12px}
+#sakira-sidebar .sidebar-planning>summary::-webkit-details-marker{display:none}
+#sakira-sidebar .sidebar-planning>summary:hover{background:#b9e7d91c}
+#sakira-sidebar .sidebar-planning>summary.active{color:#073d40;background:#a2d9cbe6;border-color:#c2eee1}
+#sakira-sidebar .sidebar-planning>summary.active:before{content:'';position:absolute;left:0;top:8px;bottom:8px;width:3px;background:#e2c66c;border-radius:0 3px 3px 0}
+#sakira-sidebar .planning-chevron{display:inline-flex;align-items:center;justify-content:center;flex-shrink:0;width:25px;height:25px;font-size:17px;line-height:1;color:#a8dfd3;background:#ffffff09;border:1px solid #b7e5d626;border-radius:7px;transform:rotate(-90deg);transition:transform .18s}
+#sakira-sidebar .sidebar-planning>summary.active .planning-chevron{color:#075b57;border-color:#07786b22;background:#ffffff55}
+#sakira-sidebar .sidebar-planning[open]>summary .planning-chevron{transform:rotate(180deg)}
+#sakira-sidebar .sidebar-planning-links{display:block;margin:8px 12px 2px 24px;padding:0 0 0 12px;border-left:1px solid #a0daca38;list-style:none}
+#sakira-sidebar .sidebar-planning-links>li{margin:3px 0;padding:0;list-style:none}
+#sakira-sidebar .sidebar-planning-links>li>a{display:block;min-height:40px;margin:0;padding:9px 10px;border:1px solid transparent;border-radius:8px;color:#d8eeea;background:transparent;text-decoration:none;font-size:12px;font-weight:400;line-height:1.55;overflow-wrap:anywhere;box-shadow:none;transition:background .18s,color .18s}
+#sakira-sidebar .sidebar-planning-links>li>a:hover{color:#fff;background:#b9e7d91a}
+#sakira-sidebar .sidebar-planning-links>li>a.active{color:#fff;background:#b9e7d926;border-color:#b9e7d93a;box-shadow:inset 3px 0 #e2c66c}
+#sakira-sidebar .sidebar-planning :is(summary,a):focus-visible{outline:2px solid #e2c66c;outline-offset:-3px}
+@media(prefers-reduced-motion:reduce){#sakira-sidebar .planning-chevron,#sakira-sidebar .sidebar-planning-links>li>a{transition:none}}

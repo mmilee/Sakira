@@ -1,0 +1,33 @@
+/* Capaian Berkala — scoped emerald / champagne edition */
+body.capaian-refined-design{background:#faf8f1!important}
+.cb-redesign.cb-refined.cb-elegant{font-family:'Segoe UI',Arial,sans-serif;color:#08483d}
+.cb-elegant .cb-pagehero{min-height:230px!important;padding:32px 38px!important;background:#00473e!important;border-radius:22px!important;isolation:isolate}
+.cb-redesign.cb-elegant .cb-pagehero:before{inset:0!important;background:url('../images/sakira-capaian-five-topics.webp') center/cover no-repeat!important;mask-image:none!important;opacity:1!important}
+.cb-redesign.cb-elegant .cb-pagehero:after{background:linear-gradient(90deg,#003f36c9 0%,#003f3670 44%,transparent 70%)!important;pointer-events:none}
+.cb-redesign.cb-elegant .cb-pagehero h1{font-family:Georgia,'Times New Roman',serif!important;font-size:clamp(27px,3.25vw,48px)!important;font-weight:600!important;font-style:normal!important;line-height:1.15!important;color:#f0d38f!important;letter-spacing:-.6px!important;max-width:65%;background:none!important;text-shadow:0 2px 5px #00352c44}
+.cb-elegant .cb-pagehero small{font:500 10px/1.5 'Segoe UI',sans-serif!important;letter-spacing:2px!important;color:#f1d69d!important}
+.cb-elegant .cb-pagehero p{font:400 15px/1.7 'Segoe UI',sans-serif!important;color:#fffaf0!important;max-width:51%}
+.cb-redesign.cb-refined.cb-elegant .cb-hub{background:transparent!important;border:0!important;box-shadow:none!important;padding:0!important;overflow:visible!important}
+.cb-redesign.cb-refined.cb-elegant .cb-hub>header{background:transparent!important;border:0!important;border-radius:0!important;padding:8px 12px 20px!important;margin:0!important;min-height:0!important}
+.cb-redesign.cb-refined.cb-elegant .cb-hub header>div>small{display:block!important;font:500 10px/1.5 'Segoe UI',sans-serif!important;letter-spacing:2px!important;color:#99702d!important}
+.cb-redesign.cb-refined.cb-elegant .cb-hub header h2{font:500 36px/1.15 Georgia,serif!important;font-style:normal!important;color:#996c2d!important;margin:5px 0!important}
+.cb-redesign.cb-refined.cb-elegant .cb-hub header p{font:400 13px/1.5 'Segoe UI',sans-serif!important;color:#587069!important}
+.cb-redesign.cb-elegant .cb-hub-count{background:#eaf2ec!important;color:#174d40!important;border:0!important;font:500 11px/1.5 'Segoe UI',sans-serif!important;padding:10px 16px!important}
+.cb-redesign.cb-refined.cb-elegant .cb-grid{padding:0!important;gap:18px!important}
+.cb-redesign.cb-refined.cb-elegant .cb-grid .cb-card{border:1px solid #dfcd9d!important;background:#fffdf7!important;border-radius:18px!important;box-shadow:0 5px 16px #153e3009!important;overflow:visible!important}
+.cb-redesign.cb-refined.cb-elegant .cb-photo{overflow:visible!important;border-radius:18px 18px 0 0!important;height:150px!important}
+.cb-elegant .cb-photo>span{overflow:hidden;border-radius:inherit}
+.cb-redesign.cb-refined.cb-elegant .cb-photo-number{top:auto!important;bottom:-23px!important;left:20px!important;width:48px!important;height:48px!important;border:2px solid #d6b65b!important;background:#005043!important;box-shadow:0 3px 8px #183c3022!important;backdrop-filter:none!important;z-index:2}
+.cb-elegant .cb-photo-number svg{width:25px;height:25px;fill:none;stroke:#fff9e5;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+.cb-redesign.cb-refined.cb-elegant .cb-grid .cb-card .cb-card-body{padding:32px 22px 20px!important;min-height:160px!important;border-radius:0 0 18px 18px;background:url('../images/sakira-sasirangan-gold.webp') right bottom/75px auto no-repeat}
+.cb-redesign.cb-refined.cb-elegant .cb-grid .cb-card h3{font:600 20px/1.3 Georgia,serif!important;font-style:normal!important;color:#073f36!important;margin:0 0 7px!important;min-height:0!important;letter-spacing:-.2px!important}
+.cb-redesign.cb-refined.cb-elegant .cb-card .cb-category{font:500 9px/1.5 'Segoe UI',sans-serif!important;letter-spacing:1.4px!important;color:#966b2c!important}
+.cb-redesign.cb-refined.cb-elegant .cb-grid .cb-card p{font:400 12px/1.6 'Segoe UI',sans-serif!important;color:#526d64!important}
+.cb-redesign.cb-refined.cb-elegant .cb-grid .cb-card .cb-card-action{font:500 12px/1.4 'Segoe UI',sans-serif!important;background:linear-gradient(120deg,#00705a,#00483d)!important;border:1px solid #cdb36e!important;padding:8px 17px!important;gap:12px!important;margin-top:15px!important;box-shadow:0 3px 8px #153e3014!important}
+.cb-redesign.cb-refined.cb-elegant .cb-grid .cb-card:nth-child(n+4){grid-template-columns:39% minmax(0,1fr)!important}
+.cb-redesign.cb-refined.cb-elegant .cb-grid .cb-card:nth-child(n+4) .cb-photo{height:100%!important;min-height:190px!important;border-radius:18px 0 0 18px!important}
+.cb-redesign.cb-refined.cb-elegant .cb-grid .cb-card:nth-child(n+4) .cb-photo-number{top:18px!important;bottom:auto!important;left:16px!important}
+.cb-redesign.cb-refined.cb-elegant .cb-grid .cb-card:nth-child(n+4) .cb-card-body{padding:22px!important;border-radius:0 18px 18px 0!important;min-height:190px!important}
+@media(max-width:1050px){.cb-redesign.cb-refined.cb-elegant .cb-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important}.cb-redesign.cb-refined.cb-elegant .cb-grid .cb-card{grid-column:auto!important;display:flex!important;flex-direction:column!important}.cb-redesign.cb-refined.cb-elegant .cb-grid .cb-card:nth-child(n+4) .cb-photo{height:150px!important;min-height:0!important;border-radius:18px 18px 0 0!important}.cb-redesign.cb-refined.cb-elegant .cb-grid .cb-card:nth-child(n+4) .cb-photo-number{top:auto!important;bottom:-23px!important;left:20px!important}.cb-redesign.cb-refined.cb-elegant .cb-grid .cb-card:nth-child(n+4) .cb-card-body{padding:32px 22px 20px!important;min-height:160px!important;border-radius:0 0 18px 18px!important}}
+@media(max-width:650px){.cb-elegant .cb-pagehero{padding:26px 22px!important;min-height:220px!important}.cb-redesign.cb-elegant .cb-pagehero:after{background:#003f36a8!important}.cb-redesign.cb-elegant .cb-pagehero h1{max-width:100%;font-size:32px!important}.cb-elegant .cb-pagehero p{max-width:100%;font-size:13px!important}.cb-redesign.cb-refined.cb-elegant .cb-grid{grid-template-columns:1fr!important}.cb-redesign.cb-refined.cb-elegant .cb-hub>header{flex-wrap:wrap!important;gap:12px!important;padding:4px 0 18px!important}.cb-redesign.cb-refined.cb-elegant .cb-hub header h2{font-size:30px!important}}
+@media(prefers-reduced-motion:reduce){.cb-elegant .cb-card,.cb-elegant .cb-photo>span{transition:none!important;transform:none!important}}

@@ -1,0 +1,16 @@
+/* Subtle emerald–gold feedback; movement runs once through the browser animation API. */
+@media (hover:hover) and (pointer:fine) and (prefers-reduced-motion:no-preference) {
+ body :where(.card,.stat-card,.card-stat,.sk-card,.document-card,.ea-sakip-card,.ip-book,.oy-card,.km-card,.rh-card,.lr-overview-card,.lr-book,.report-year-card,.cb-card,.sc-card,.sap-card,.ph-book,[data-sakira-bounce]):not([data-sakira-motion="off"]):hover {
+  outline:1px solid rgba(177,146,68,.4);
+  outline-offset:2px;
+ }
+ body :where(button,a[href],[role="button"],summary):not(:disabled):not([aria-disabled="true"]):hover {
+  text-decoration-color:#b99a51;
+ }
+}
+
+@media (hover:hover) and (pointer:fine) and (prefers-reduced-motion:no-preference) {
+ body :where(.sk-traffic-grid > div,.sk-tile-body,.sk-document-total,.sk-wilker-box,[data-sakira-bounce-inner]):hover {
+  box-shadow:0 4px 12px rgba(2,75,58,.07);
+ }
+}

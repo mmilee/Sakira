@@ -1,0 +1,7 @@
+<link rel="stylesheet" href="{{ asset('css/sakira-output-year-cards.css') }}?v=20261014-1553">
+@can('manage-kinerja')
+<div class="ka-add-row"><button type="button" class="ka-add" data-oy-open="ka-add-year" aria-controls="ka-add-year" aria-haspopup="dialog">＋ Tambah Tahun</button><span>Khusus admin</span></div>
+<dialog class="oy-dialog" id="ka-add-year" aria-labelledby="ka-title" @if($errors->any() && old('year_action') === 'create') data-oy-reopen @endif><header><h2 id="ka-title">Tambah Tahun Kompetensi ASN</h2><button type="button" data-oy-close aria-label="Tutup popup">×</button></header>
+<form method="POST" action="{{ route('monev.documents.store', ['category' => $category]) }}">@csrf<input type="hidden" name="year_action" value="create"><label for="ka-year">Tahun</label><input id="ka-year" class="ka-year-input" name="year" type="number" min="2025" max="2100" required value="{{ old('year_action') === 'create' ? old('year') : max($years) + 1 }}"><label for="ka-url">Link Google Sheets <small>(opsional)</small></label><input id="ka-url" name="url" type="url" maxlength="2048" value="{{ old('year_action') === 'create' ? old('url') : '' }}" placeholder="https://docs.google.com/spreadsheets/d/..."><small>Tahun bisa dibuat terlebih dahulu, lalu link dokumennya diisi kemudian.</small><div class="oy-actions"><button type="submit">Simpan Tahun</button><button type="button" data-oy-close>Batal</button></div></form></dialog>
+@endcan
+<script src="{{ asset('js/sakira-output-year-cards.js') }}?v=20261014-1553" defer></script>

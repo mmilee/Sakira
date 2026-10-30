@@ -1,0 +1,39 @@
+/* Scoped planning page presentation. */
+body.sakira-shell.planning-design{background:linear-gradient(120deg,#f3f5efed,#f6f4ede8),url('../images/bkk-background.jpg') center/cover fixed;color:#103f39}
+body.sakira-shell.planning-design .content{margin-left:258px!important;padding:18px 24px 32px!important;max-width:none!important}
+body.sakira-shell.planning-design .sidebar{left:14px!important;top:14px!important;bottom:14px!important;width:228px!important;padding:24px 16px!important;border-radius:22px!important;background:linear-gradient(155deg,#07544a,#003d39)!important}
+body.sakira-shell.planning-design .sidebar .menu a{font-size:14px!important;padding:12px!important}
+body.sakira-shell.planning-design .topbar{margin-bottom:16px!important;min-height:42px}
+body.sakira-shell.planning-design .planning-approved{max-width:1400px;padding:18px;border-radius:24px;background:#fafbf5f5;border-color:#fff;box-shadow:0 12px 35px #173d2b0b}
+body.sakira-shell.planning-design .planning-approved .pa-hero{min-height:190px;padding:26px 30px;border-radius:18px;margin-bottom:14px;filter:none}
+body.sakira-shell.planning-design .content .planning-approved .pa-hero h1{font-size:clamp(28px,2.7vw,38px)!important;font-weight:750!important}
+body.sakira-shell.planning-design .content .planning-approved .pa-hero p{font-size:14px!important}
+body.sakira-shell.planning-design .pa-manage{border-radius:18px;padding:10px 15px;margin-bottom:14px}
+body.sakira-shell.planning-design .planning-approved .ph-documents{padding:12px 20px;gap:18px;margin-bottom:18px;border-radius:20px;background:#fbfaf3;border-color:#e1dcc8}
+body.sakira-shell.planning-design .ph-books{width:100px;height:76px;flex-basis:100px}
+body.sakira-shell.planning-design .ph-books img,body.sakira-shell.planning-design .pa-year-art img{width:100%;height:100%;object-fit:contain}
+body.sakira-shell.planning-design .content .planning-approved .ph-doc-copy h2{font-size:23px!important;font-weight:700!important;color:#103f39}
+body.sakira-shell.planning-design .content .planning-approved .ph-doc-copy p{font-size:13px!important;color:#647574}
+body.sakira-shell.planning-design .content .planning-approved .ph-section-heading h2{font-size:23px!important;font-weight:700!important}
+body.sakira-shell.planning-design .planning-approved .plan-grid{gap:16px;grid-template-columns:repeat(2,minmax(0,1fr))}
+body.sakira-shell.planning-design .planning-approved .year-card{padding:17px 18px;border-radius:21px;background:linear-gradient(135deg,#fffefa,#f7f8ef);border-color:#dfdfce;box-shadow:0 6px 16px #173d2b0b;color:#103f39;--pa-accent:#103f39;--pa-border:#cddfd5}
+body.sakira-shell.planning-design .planning-approved .year-card:after{opacity:.18}
+body.sakira-shell.planning-design .planning-approved .year-top{padding-right:145px!important;min-height:65px;gap:8px;margin-bottom:12px;flex-wrap:nowrap}
+body.sakira-shell.planning-design .content .planning-approved .year-top h2{font-size:32px!important;font-weight:700!important;margin-top:3px}
+body.sakira-shell.planning-design .planning-approved .year-tag{white-space:normal;font-size:10px;line-height:1.4;background:#faf4df;border-color:#eadcb2;padding:5px 9px}
+body.sakira-shell.planning-design .pa-year-art{width:110px;height:72px;right:45px;top:10px}
+body.sakira-shell.planning-design .pa-edit{right:12px;top:12px;width:33px;height:33px;box-shadow:0 3px 8px #163c4510}
+body.sakira-shell.planning-design .planning-approved .sheet-link,body.sakira-shell.planning-design .planning-approved .disabled-sheet{min-height:58px;padding:10px 12px;margin-bottom:8px;border-radius:13px;background:#fff;border-style:solid!important;opacity:1}
+body.sakira-shell.planning-design .planning-approved .sheet-text strong,body.sakira-shell.planning-design .planning-approved .disabled-sheet strong{font-size:14px!important;line-height:1.4}
+body.sakira-shell.planning-design .content .planning-approved .sheet-text small,body.sakira-shell.planning-design .content .planning-approved .disabled-sheet small{font-size:11px!important;color:#71807d;line-height:1.4!important}
+body.sakira-shell.planning-design .planning-approved .detail-link{font-size:12px;margin-top:3px}
+body.sakira-shell.planning-design .planning-approved .external{border-radius:50%;width:27px;height:27px;flex-basis:27px}
+body.sakira-shell.planning-design .pa-dialog{position:fixed!important;inset:0!important;margin:auto!important;width:min(550px,calc(100vw - 30px))!important;height:fit-content;max-height:calc(100dvh - 40px);padding:24px!important;border-radius:24px!important;background:#fafbf3;border-color:#c5ae75}
+body.sakira-shell.planning-design .pa-dialog[open]{display:block!important}
+body.sakira-shell.planning-design .pa-dialog:not([open]){display:none!important}
+body.sakira-shell.planning-design .pa-dialog::backdrop{background:#062e2b99;backdrop-filter:blur(4px)}
+body.sakira-shell.planning-design .pa-form input{box-sizing:border-box;min-width:0;font-size:14px!important}
+body.sakira-shell.planning-design.nav-collapsed .content{margin-left:0!important}
+@media(max-width:1100px){body.sakira-shell.planning-design .planning-approved .year-top{flex-wrap:wrap;min-height:76px}body.sakira-shell.planning-design .year-tag{font-size:9px}}
+@media(max-width:960px){body.sakira-shell.planning-design .planning-approved .plan-grid{grid-template-columns:1fr}}
+@media(max-width:760px){body.sakira-shell.planning-design .content{margin-left:0!important;padding:12px!important}body.sakira-shell.planning-design.nav-ready .sidebar{left:0!important;top:0!important;bottom:0!important;width:min(285px,85vw)!important;border-radius:0 22px 22px 0!important}body.sakira-shell.planning-design .planning-approved{padding:12px}body.sakira-shell.planning-design .ph-books{width:70px;flex-basis:70px;height:60px}body.sakira-shell.planning-design .content .planning-approved .ph-doc-copy h2{font-size:18px!important}body.sakira-shell.planning-design .content .planning-approved .ph-doc-copy p{font-size:11px!important}body.sakira-shell.planning-design .planning-approved .pa-hero{min-height:195px;padding:22px}body.sakira-shell.planning-design .content .planning-approved .pa-hero h1{font-size:28px!important}}

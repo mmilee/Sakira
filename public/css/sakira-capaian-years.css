@@ -1,0 +1,84 @@
+/* Year -> semester navigation. Scoped to capaian components. */
+.cy-explanation,.cy-year-section{padding:25px 28px;margin:0 0 22px;border:1px solid #e1d4b1;border-radius:20px;background:#fffdf7;color:#164f40;font-family:'Segoe UI',sans-serif;box-shadow:0 4px 16px #234e3506}
+.cy-eyebrow{font-size:10px;font-weight:600;letter-spacing:1.7px;color:#96712e}
+.cy-explanation h2,.cy-year-section h2{font:500 27px/1.3 Georgia,serif!important;font-style:normal!important;color:#8e692b!important;margin:8px 0 12px!important}
+.cy-explanation>p,.cy-year-section header p{font:400 14px/1.8 'Segoe UI',sans-serif!important;color:#536d61;margin:0}
+.cy-components{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:23px}
+.cy-components article{border-top:1px solid #e0d3ae;padding:17px 0 0}
+.cy-components article>span{font:500 12px Georgia,serif;color:#a4823d}
+.cy-components h3{font:600 16px/1.4 'Segoe UI',sans-serif!important;color:#12543e!important;margin:7px 0!important}
+.cy-components p{font:400 13px/1.7 'Segoe UI',sans-serif!important;color:#607368;margin:0}
+.cy-years{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px;margin-top:22px}
+.cy-years a{display:flex;flex-direction:column;gap:10px;padding:20px;border:1px solid #d6bd7c;border-radius:18px;background:linear-gradient(130deg,#005344,#106a50);color:#fff8e7;text-decoration:none;transition:transform .18s,box-shadow .18s}
+.cy-years small{font:500 9px/1.5 'Segoe UI',sans-serif;letter-spacing:1.3px;color:#e4cc92}
+.cy-years strong{font:500 34px/1.1 Georgia,serif;color:#f2d99e}
+.cy-years a>span{display:flex;align-items:center;justify-content:space-between;font:400 12px/1.5 'Segoe UI',sans-serif;border-top:1px solid #d8be763f;padding-top:12px}
+.cy-years b{color:#f1d28c}.cy-years a:hover{transform:translateY(-3px);box-shadow:0 6px 18px #00544320}.cy-years a:focus-visible{outline:3px solid #ae8739;outline-offset:3px}
+.sc-workspace .sc-hero h1{font-family:Georgia,serif!important;font-style:normal!important;color:#f0d28e!important}
+.sc-workspace .sc-card{border-radius:20px!important;border:1px solid #d6bd7b!important;background:#fffdf6!important;box-shadow:0 4px 16px #134e3c0b!important}
+.sc-workspace .sc-card h2{font:500 29px/1.3 Georgia,serif!important;font-style:normal!important;color:#956e2d!important}
+.sc-workspace .sc-card p{font:400 14px/1.7 'Segoe UI',sans-serif!important;color:#536e60!important}
+@media(max-width:1000px){.cy-years{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:650px){.cy-explanation,.cy-year-section{padding:21px 18px}.cy-components{grid-template-columns:1fr;gap:13px}.cy-years{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.cy-years a{padding:17px}.cy-explanation h2,.cy-year-section h2{font-size:24px!important}}
+@media(prefers-reduced-motion:reduce){.cy-years a{transition:none;transform:none!important}}
+
+.cy-year-picker{align-self:start;overflow:hidden;border:1px solid #d2b875;border-radius:18px;background:linear-gradient(130deg,#005344,#106a50);color:#fff8e7}
+.cy-year-picker summary{display:flex;flex-direction:column;gap:10px;padding:20px;cursor:pointer;list-style:none}
+.cy-year-picker summary::-webkit-details-marker{display:none}
+.cy-year-picker summary small{font:500 9px/1.5 'Segoe UI',sans-serif;letter-spacing:1.3px;color:#e4cc92}
+.cy-year-picker summary strong{font:500 34px/1.1 Georgia,serif;color:#f2d99e}
+.cy-year-picker summary>span{display:flex;justify-content:space-between;border-top:1px solid #d8be763f;padding-top:12px;font:400 12px/1.5 'Segoe UI',sans-serif}
+.cy-year-picker[open] summary b{transform:rotate(180deg)}
+.cy-semester-links{display:grid;gap:8px;padding:0 12px 12px}
+.cy-ikk-years .cy-semester-links a{padding:12px;background:#fffdf3;border:0;border-radius:12px;color:#075442;gap:4px}
+.cy-ikk-years .cy-semester-links a strong{font:600 14px/1.4 'Segoe UI',sans-serif;color:#075442}
+.cy-ikk-years .cy-semester-links a small{font:400 11px/1.5 'Segoe UI',sans-serif;color:#607467;letter-spacing:0}
+.cy-year-picker summary:focus-visible{outline:2px solid #f0d38b;outline-offset:-5px}
+
+/* Panel judul Monev senada emerald, emas, dan bunga SaKiRa. */
+html body.capaian-refined-design .cb-redesign.cb-refined.cb-elegant .cb-hub>header{position:relative!important;isolation:isolate;display:flex!important;align-items:center!important;justify-content:space-between!important;gap:18px!important;min-height:100px!important;box-sizing:border-box!important;margin:0 0 24px!important;padding:19px 125px 20px 29px!important;border:1px solid #d6b75c!important;border-radius:32px!important;background:linear-gradient(110deg,#00634f,#004437)!important;box-shadow:0 6px 16px #003c3117!important;overflow:hidden!important}
+html body.capaian-refined-design .cb-redesign.cb-refined.cb-elegant .cb-hub>header::after{content:""!important;position:absolute!important;right:15px!important;bottom:12px!important;width:103px!important;height:35px!important;background:url('../images/sakira-ornamen-gold.png') center/contain no-repeat!important;pointer-events:none!important;z-index:-1!important}
+html body.capaian-refined-design .cb-redesign.cb-refined.cb-elegant .cb-hub>header>div{min-width:0!important}
+html body.capaian-refined-design .cb-redesign.cb-refined.cb-elegant .cb-hub>header small{color:#f2d489!important;font:600 10px/1.5 'Segoe UI',Arial,sans-serif!important;letter-spacing:1.8px!important}
+html body.capaian-refined-design .cb-redesign.cb-refined.cb-elegant .cb-hub>header h2{font:700 clamp(25px,2.6vw,34px)/1.2 Georgia,'Times New Roman',serif!important;letter-spacing:.1px!important;color:#fff9e8!important;-webkit-text-fill-color:#fff9e8!important;background:none!important;text-shadow:0 1px 1px #003c3140!important;margin:5px 0 6px!important}
+html body.capaian-refined-design .cb-redesign.cb-refined.cb-elegant .cb-hub>header p{font:400 12px/1.6 'Segoe UI',Arial,sans-serif!important;color:#e3efe8!important;margin:0!important}
+html body.capaian-refined-design .cb-redesign.cb-refined.cb-elegant .cb-hub>header .cb-hub-count{flex-shrink:0!important;background:linear-gradient(120deg,#fff0b4,#e5c261)!important;color:#174b3b!important;border:1px solid #f6dda0!important;border-radius:999px!important;padding:8px 15px!important;font:600 11px/1.4 'Segoe UI',Arial,sans-serif!important;white-space:nowrap!important}
+@media(max-width:650px){html body.capaian-refined-design .cb-redesign.cb-refined.cb-elegant .cb-hub>header{flex-wrap:wrap!important;padding:18px 22px 21px!important;border-radius:25px!important;gap:12px!important}html body.capaian-refined-design .cb-redesign.cb-refined.cb-elegant .cb-hub>header::after{width:74px!important;height:25px!important;right:14px!important;bottom:14px!important}}
+
+/* Revisi sesuai pita SaKiRa: ivory, emerald, garis emas. */
+html body.capaian-refined-design .cb-redesign.cb-refined.cb-elegant .cb-hub>header{min-height:82px!important;padding:14px 120px 14px 76px!important;border-radius:36px!important;background:#fffdf6!important;border:1px solid #dfbd65!important;box-shadow:0 3px 10px #80601b0d!important;gap:24px!important}
+html body.capaian-refined-design .cb-redesign.cb-refined.cb-elegant .cb-hub>header::before{content:""!important;position:absolute!important;left:22px!important;top:50%!important;transform:translateY(-50%)!important;width:39px!important;height:39px!important;border:1px solid #c9a34e!important;border-radius:50%!important;background:#005541 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23f0d38b' stroke-width='1.7'%3E%3Cpath d='M4 20h17M6 16v-4m5 4V8m5 8V4M5 9l5-5 5 2 5-4'/%3E%3C/svg%3E") center/22px no-repeat!important}
+html body.capaian-refined-design .cb-redesign.cb-refined.cb-elegant .cb-hub>header::after{width:97px!important;height:49px!important;right:15px!important;bottom:13px!important;opacity:.28!important;z-index:0!important}
+html body.capaian-refined-design .cb-redesign.cb-refined.cb-elegant .cb-hub>header>div{position:relative!important;display:grid!important;grid-template-columns:auto minmax(0,1fr)!important;column-gap:26px!important;align-items:center!important;flex:1!important;z-index:1!important}
+html body.capaian-refined-design .cb-redesign.cb-refined.cb-elegant .cb-hub>header small{grid-column:1!important;grid-row:2!important;font:500 9px/1.5 'Segoe UI',Arial,sans-serif!important;letter-spacing:1.6px!important;color:#9b6e2c!important;white-space:normal!important}
+html body.capaian-refined-design .cb-redesign.cb-refined.cb-elegant .cb-hub>header h2{grid-column:1!important;grid-row:1!important;font:700 clamp(24px,2.3vw,32px)/1.15 Georgia,'Times New Roman',serif!important;color:#004d3e!important;-webkit-text-fill-color:#004d3e!important;margin:0 0 4px!important;text-shadow:none!important;white-space:normal!important}
+html body.capaian-refined-design .cb-redesign.cb-refined.cb-elegant .cb-hub>header p{grid-column:2!important;grid-row:1 / span 2!important;align-self:stretch!important;display:flex!important;align-items:center!important;border-left:1px solid #d8b566!important;padding-left:26px!important;color:#165948!important;font:500 13px/1.5 'Segoe UI',Arial,sans-serif!important}
+html body.capaian-refined-design .cb-redesign.cb-refined.cb-elegant .cb-hub>header .cb-hub-count{position:relative!important;z-index:1!important;border:1px solid #d5bc75!important;background:#005640!important;color:#fff0bb!important;font-size:10px!important;padding:8px 14px!important}
+@media(max-width:850px){html body.capaian-refined-design .cb-redesign.cb-refined.cb-elegant .cb-hub>header{padding-right:26px!important}html body.capaian-refined-design .cb-redesign.cb-refined.cb-elegant .cb-hub>header::after{display:none!important}html body.capaian-refined-design .cb-redesign.cb-refined.cb-elegant .cb-hub>header>div{column-gap:16px!important}html body.capaian-refined-design .cb-redesign.cb-refined.cb-elegant .cb-hub>header p{padding-left:16px!important}}
+@media(max-width:650px){html body.capaian-refined-design .cb-redesign.cb-refined.cb-elegant .cb-hub>header{padding:16px 20px 16px 72px!important;gap:12px!important;border-radius:30px!important}html body.capaian-refined-design .cb-redesign.cb-refined.cb-elegant .cb-hub>header>div{display:flex!important;flex-direction:column!important;align-items:flex-start!important;flex-basis:100%!important}html body.capaian-refined-design .cb-redesign.cb-refined.cb-elegant .cb-hub>header h2{order:0!important}html body.capaian-refined-design .cb-redesign.cb-refined.cb-elegant .cb-hub>header small{order:1!important}html body.capaian-refined-design .cb-redesign.cb-refined.cb-elegant .cb-hub>header p{order:2!important;border:0!important;padding:7px 0 0!important;font-size:12px!important}html body.capaian-refined-design .cb-redesign.cb-refined.cb-elegant .cb-hub>header::before{top:21px!important;transform:none!important;left:19px!important}}
+
+/* Hapus deskripsi dan ruang kosong bekasnya. */
+html body.capaian-refined-design .cb-redesign.cb-refined.cb-elegant .cb-hub>header p{display:none!important}
+html body.capaian-refined-design .cb-redesign.cb-refined.cb-elegant .cb-hub>header>div{grid-template-columns:minmax(0,1fr)!important;column-gap:0!important}
+
+/* Perbesar tulisan bagian sasaran dan rincian pelabuhan/bandara. */
+html body.capaian-design .cd-workspace .cp-entry .cp-section-title h2{font-size:clamp(24px,2.1vw,28px)!important;line-height:1.35!important}
+html body.capaian-design .cd-workspace .cp-entry .cp-eyebrow{font-size:11px!important;line-height:1.5!important}
+html body.capaian-design .cd-workspace .cp-entry .cp-goal>summary{font-size:14px!important;line-height:1.5!important}
+html body.capaian-design .cd-workspace .cp-entry .cp-goal>p{font-size:16px!important;line-height:1.65!important}
+html body.capaian-design .cd-workspace .cp-ports>summary{font-size:17px!important;line-height:1.5!important}
+html body.capaian-design .cd-workspace #live-table-entry th,html body.capaian-design .cd-workspace #live-table-ports th{font-size:14px!important;line-height:1.5!important}
+html body.capaian-design .cd-workspace #live-table-entry td,html body.capaian-design .cd-workspace #live-table-ports td{font-size:16px!important;line-height:1.6!important}
+html body.capaian-design .cd-workspace #live-table-entry td :is(span,strong,b),html body.capaian-design .cd-workspace #live-table-ports td :is(span,strong,b){font-size:16px!important;line-height:1.5!important}
+@media(max-width:650px){html body.capaian-design .cd-workspace #live-table-entry td,html body.capaian-design .cd-workspace #live-table-ports td,html body.capaian-design .cd-workspace #live-table-entry td :is(span,strong,b),html body.capaian-design .cd-workspace #live-table-ports td :is(span,strong,b){font-size:15px!important}}
+
+/* Perbesar tulisan bagian sasaran dan rincian pelabuhan/bandara. */
+html body.capaian-design .cd-workspace .cp-management .cp-section-title h2{font-size:clamp(24px,2.1vw,28px)!important;line-height:1.35!important}
+html body.capaian-design .cd-workspace .cp-management .cp-eyebrow{font-size:11px!important;line-height:1.5!important}
+html body.capaian-design .cd-workspace .cp-management .cp-goal>summary{font-size:14px!important;line-height:1.5!important}
+html body.capaian-design .cd-workspace .cp-management .cp-goal>p{font-size:16px!important;line-height:1.65!important}
+html body.capaian-design .cd-workspace .cp-ports>summary{font-size:17px!important;line-height:1.5!important}
+html body.capaian-design .cd-workspace #live-table-management th,html body.capaian-design .cd-workspace #live-table-ports th{font-size:14px!important;line-height:1.5!important}
+html body.capaian-design .cd-workspace #live-table-management td,html body.capaian-design .cd-workspace #live-table-ports td{font-size:16px!important;line-height:1.6!important}
+html body.capaian-design .cd-workspace #live-table-management td :is(span,strong,b),html body.capaian-design .cd-workspace #live-table-ports td :is(span,strong,b){font-size:16px!important;line-height:1.5!important}
+@media(max-width:650px){html body.capaian-design .cd-workspace #live-table-management td,html body.capaian-design .cd-workspace #live-table-ports td,html body.capaian-design .cd-workspace #live-table-management td :is(span,strong,b),html body.capaian-design .cd-workspace #live-table-ports td :is(span,strong,b){font-size:15px!important}}

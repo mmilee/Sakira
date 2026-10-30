@@ -1,0 +1,14 @@
+.sak-report-top{display:flex;justify-content:flex-end;margin:16px 0;}
+.sak-report-top button{border:1px solid #e7ce83;border-radius:24px;background:#0c6157;color:#fff;padding:11px 20px;font:inherit;cursor:pointer;}
+dialog.sak-report-dialog{box-sizing:border-box;width:min(560px,calc(100vw - 28px));max-height:calc(100dvh - 40px);padding:0;border:1px solid #b6cec1;border-radius:22px;background:#fbfcf8;color:#174b43;box-shadow:0 24px 90px #001f2866;overflow:auto;}
+.sak-report-dialog::backdrop{background:#082e3a99;backdrop-filter:blur(4px);}
+.sak-report-heading{display:flex;align-items:center;justify-content:space-between;padding:18px 22px;border-bottom:1px solid #dce5de;}
+.sak-report-heading h2{margin:0;font-size:21px;}
+.sak-report-heading button{background:transparent;color:#174b43;border:0;font-size:28px;cursor:pointer;}
+.sak-report-dialog .achievement-form{display:grid;gap:15px;padding:22px;background:transparent;margin:0;color:#174b43;}
+.sak-report-dialog label{display:grid;gap:7px;font-size:14px;}
+.sak-report-dialog input{box-sizing:border-box;width:100%;min-width:0;padding:11px;border:1px solid #c7d8ce;border-radius:11px;background:#fff;color:#153f39;font:inherit;}
+.sak-report-dialog small{color:#536d65;}
+.sak-report-dialog form button{border:1px solid #c7d8ce;border-radius:20px;padding:10px 18px;font:inherit;cursor:pointer;background:#fff;color:#174b43;}
+.sak-report-dialog form button[type=submit]{background:#0c6157;color:#fff;}
+.sak-report-dialog button:focus-visible,.sak-report-top button:focus-visible{outline:3px solid #d5b65b;outline-offset:3px;}

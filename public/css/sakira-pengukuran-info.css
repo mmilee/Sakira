@@ -1,0 +1,43 @@
+/* Pengukuran Kinerja: banner, introduction, then the existing live data. */
+body.pengukuran-design .content{min-width:0}
+.pm-workspace{width:100%;max-width:1400px;margin:auto;color:#12494d}
+.pm-workspace *{box-sizing:border-box}
+.pm-workspace .pm-hero{position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:260px;margin-bottom:22px;padding:42px 28px;text-align:center;border:1px solid #ffffff50;border-radius:26px;background:linear-gradient(120deg,#062f43ba,#063c4080);box-shadow:0 12px 30px #002d361a;overflow:hidden}
+.pm-workspace .pm-hero small{display:inline-block;margin-bottom:18px;padding:7px 14px;border:1px solid #ffffff45;border-radius:999px;background:#ffffff12;color:#e1f6ee;letter-spacing:1.6px;font-size:10px;line-height:1.5}
+.pm-workspace .pm-hero h1{margin:0;color:#fff;font-size:clamp(30px,4vw,48px);font-weight:700;line-height:1.2;letter-spacing:-.7px;text-shadow:0 2px 12px #00273150}
+.pm-workspace .pm-hero p{margin:16px 0 0;color:#e1f3ed;font-size:14px;line-height:1.6}
+.pm-introduction{padding:28px 34px;margin-bottom:24px;border:1px solid #ffffffdd;border-radius:22px;background:#ffffffef;box-shadow:0 8px 24px #073b3c0d;backdrop-filter:blur(8px)}
+.pm-introduction>p{max-width:1000px;margin:13px 0 0;color:#36585c;font-size:16px;line-height:1.95;text-align:left}
+.pm-introduction strong{color:#0b464b;font-size:19px;font-weight:700}
+.pm-period{display:block;color:#167a75;font-size:10px;font-weight:600;letter-spacing:1.4px;line-height:1.6}
+.pm-period{display:block;color:#167a75;font-size:10px;font-weight:600;letter-spacing:1.4px;line-height:1.6}
+@media(max-width:650px){.pm-workspace .pm-hero{min-height:220px;padding:30px 18px;border-radius:20px}.pm-introduction{padding:23px 20px}.pm-introduction>p{font-size:14px;line-height:1.85}.pm-introduction strong{font-size:17px}}
+
+/* Refined layout: unified surface and comfortable reading width. */
+.pm-workspace{max-width:1180px;padding:18px;border:1px solid #ffffffbc;border-radius:30px;background:#eff8f2bd;box-shadow:0 16px 45px #063a3520;backdrop-filter:blur(9px)}
+.pm-workspace .pm-hero{min-height:220px;margin:0;padding:32px 24px;border-radius:22px;border:1px solid #d9eee64d;background:linear-gradient(115deg,#063e43eb,#14695bd9);box-shadow:none}
+.pm-workspace .pm-hero small{margin-bottom:16px;padding:7px 13px;font-size:9px;letter-spacing:1.7px;background:#ffffff0d;border-color:#d9eee649}
+.pm-workspace .pm-hero h1{font-size:clamp(28px,3.6vw,42px);letter-spacing:-.8px;line-height:1.25}
+.pm-workspace .pm-hero p{max-width:580px;margin-top:14px;font-size:13px;color:#d3eee4}
+.pm-workspace .pm-introduction{position:relative;max-width:900px;margin:22px auto 0;padding:28px 34px 30px;border:1px solid #d6e8de;border-radius:20px;background:#fffffff2;box-shadow:0 6px 18px #0a534409;backdrop-filter:none}
+.pm-introduction:before{content:'';position:absolute;left:0;top:28px;bottom:28px;width:4px;border-radius:0 4px 4px 0;background:#c5a752}
+.pm-workspace .pm-introduction .pm-period{font-size:9px;color:#558278;letter-spacing:1.6px}
+.pm-workspace .pm-introduction h2{margin:10px 0 16px;color:#134e4c;font-size:clamp(20px,2.5vw,26px);line-height:1.4;font-weight:600;letter-spacing:-.3px}
+.pm-workspace .pm-introduction>p{max-width:760px;margin:0;color:#4a6867;font-size:15px;line-height:1.9}
+.pm-workspace .pm-introduction>p+p{margin-top:14px}
+.pm-workspace .pm-introduction strong{color:#1a5752;font-size:15px;font-weight:600}
+@media(max-width:650px){.pm-workspace{padding:10px;border-radius:23px}.pm-workspace .pm-hero{min-height:200px;padding:28px 18px;border-radius:17px}.pm-workspace .pm-introduction{margin-top:12px;padding:24px 20px;border-radius:17px}.pm-workspace .pm-introduction>p{font-size:14px;line-height:1.85}.pm-workspace .pm-introduction strong{font-size:14px}}
+
+/* Decorative details stay at the edges of the reading area. */
+.pm-workspace{background:radial-gradient(ellipse at 0% 0%,#e8dcab63,transparent 44%),radial-gradient(ellipse at 100% 100%,#9ddcca75,transparent 40%),#eff8f2d1}
+.pm-workspace .pm-hero{isolation:isolate;background:radial-gradient(ellipse at 15% 0%,#42a69045,transparent 60%),linear-gradient(115deg,#063e43ed,#14695be3);border-bottom:3px solid #c9ae65}
+.pm-workspace .pm-hero:before{content:'';position:absolute;z-index:-1;width:330px;height:330px;right:-130px;top:-170px;border:1px solid #dcebd74d;border-radius:50%;box-shadow:0 0 0 30px #cbe8d80b,0 0 0 60px #cbe8d80a,0 0 0 90px #cbe8d808;pointer-events:none}
+.pm-workspace .pm-hero:after{content:'';position:absolute;z-index:-1;left:-70px;bottom:-130px;width:430px;height:230px;border:1px solid #d9c17955;border-radius:50%;transform:rotate(18deg);box-shadow:0 -20px 0 #c9e4d510,0 -40px 0 #c9e4d509;pointer-events:none}
+.pm-workspace .pm-hero small{border-color:#dbc58570;color:#f0e5bd;background:#093c3f70}
+.pm-workspace .pm-introduction{overflow:hidden;background:linear-gradient(115deg,#fffefbf7,#f4fcf8f7)}
+.pm-workspace .pm-introduction:after{content:'';position:absolute;right:-15px;bottom:-25px;width:155px;height:200px;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 160 200' fill='none' stroke='%2380b8a6' stroke-width='1.2'%3E%3Cpath d='M150 195C105 145 82 83 72 10M124 160C87 157 54 135 44 105C80 102 111 124 124 160ZM99 113C121 88 134 52 124 26C97 46 90 80 99 113ZM79 55C47 58 24 42 15 15C49 8 69 26 79 55Z'/%3E%3C/svg%3E");background-repeat:no-repeat;background-size:contain;opacity:.23;pointer-events:none}
+.pm-workspace .pm-introduction h2{display:flex;align-items:center;gap:12px}
+.pm-heading-icon{display:inline-grid;place-items:center;flex-shrink:0;width:43px;height:43px;border:1px solid #c5e4d9;border-radius:13px;background:linear-gradient(145deg,#e2f4eb,#d7eae1);color:#177a6c;box-shadow:0 4px 10px #0d6e5810}
+.pm-heading-icon svg{width:23px;height:23px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.pm-workspace .pm-introduction>p,.pm-workspace .pm-introduction h2,.pm-workspace .pm-introduction .pm-period{position:relative;z-index:1}
+@media(max-width:650px){.pm-heading-icon{width:36px;height:36px;border-radius:11px}.pm-workspace .pm-introduction h2{gap:10px;font-size:20px}.pm-workspace .pm-introduction:after{width:110px;opacity:.17}}

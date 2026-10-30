@@ -1,0 +1,70 @@
+.sidebar-toggle{display:grid;place-items:center;width:44px;height:44px;flex-shrink:0;border:1px solid #c1ded2;border-radius:12px;background:#f0faf6;color:#175c52;font-size:23px;cursor:pointer}.sidebar-toggle[hidden],.sidebar-backdrop[hidden]{display:none}
+body.sakira-shell.nav-ready .sidebar{transition:transform .22s ease;z-index:30}
+body.sakira-shell.nav-collapsed .sidebar{transform:translateX(-110%)}
+body.sakira-shell.nav-collapsed .content{margin-left:0;max-width:none}
+.sidebar-backdrop{position:fixed;inset:0;border:0;background:rgba(6,32,38,.4);z-index:29}
+@media(max-width:760px){body.sakira-shell.nav-ready .sidebar{position:fixed;left:0;top:0;bottom:0;width:min(300px,85vw);height:100dvh;margin:0;padding:24px 18px;overflow-y:auto;border-radius:0 24px 24px 0}body.sakira-shell.nav-ready .sidebar .menu{display:block}body.sakira-shell.nav-ready .sidebar .menu li{margin:6px 0}body.sakira-shell.nav-ready .content{margin-left:0;padding:14px}body.sakira-shell.nav-mobile-open{overflow:hidden}.nav-ready .topbar{gap:10px}.nav-ready .topbar-label{font-size:10px;letter-spacing:0}.nav-ready .user-menu summary{gap:6px}.nav-ready .user-menu small{display:none}}
+@media(prefers-reduced-motion:reduce){body.sakira-shell.nav-ready .sidebar{transition:none}}
+body.sakira-shell .sidebar{display:flex;flex-direction:column;isolation:isolate;background:radial-gradient(ellipse at 0 0,#13766790,transparent 65%),linear-gradient(165deg,#074d4e,#04313b);scrollbar-width:thin;scrollbar-color:#548d7d transparent}body.sakira-shell .sidebar:after{content:"";position:absolute;bottom:0;right:0;width:180px;height:220px;pointer-events:none;z-index:-1;background-image:url('../images/sakira-sidebar-leaves.svg');background-position:bottom right;background-repeat:no-repeat;background-size:contain;opacity:.75}body.sakira-shell .sidebar .menu-title{display:flex;align-items:center;gap:7px;font-size:9px;letter-spacing:.7px}body.sakira-shell .sidebar .menu-title:before{content:"";width:14px;height:1px;background:#d5b45a;flex-shrink:0}body.sakira-shell .sidebar .menu a.active{border-left:4px solid #ecd274;padding-left:9px;background:linear-gradient(105deg,#bce7d4,#88c6b8)}body.sakira-shell .sidebar .nav-icon{background:linear-gradient(145deg,#2b94866b,#126c6554);border:1px solid #69bca529;color:#d5eee2}.sidebar-account{margin-top:auto;padding-top:24px}.sidebar-identity{display:flex;align-items:center;gap:10px;padding:13px;border:1px solid #abd9c454;border-radius:16px;background:#093d3fcc}.sidebar-avatar{width:36px;height:36px;flex-shrink:0;display:grid;place-items:center;border-radius:50%;background:#b9e8d6;color:#1a7765;font-weight:600}.sidebar-identity>div{min-width:0}.sidebar-identity strong{font-size:13px;display:block;overflow-wrap:anywhere}.sidebar-identity small{font-size:11px;color:#b6cfc5;display:block;margin-top:4px}.sidebar-account form{margin-top:10px}.sidebar-account button{width:100%;min-height:44px;background:linear-gradient(110deg,#ffb595,#ffb09d);border:1px solid #ffc6ac;border-radius:12px;color:#76312d;font:inherit;font-size:14px;font-weight:600;cursor:pointer}.sidebar-account button:hover{background:#ffc9b1}.sidebar-account button span{font-size:22px;vertical-align:middle;margin-right:8px}@media(max-width:760px){body.sakira-shell.nav-ready .sidebar{display:flex}.sidebar-account{padding-top:20px}}
+body.sakira-shell .sidebar .menu a{font-size:14px;gap:11px;line-height:1.5}body.sakira-shell .sidebar .menu-title{font-size:10px}body.sakira-shell .sidebar .nav-icon{width:30px;height:30px;flex-shrink:0}body.sakira-shell .sidebar .brand h2{font-size:28px}body.sakira-shell .sidebar .instansi{font-size:12px;line-height:1.8}.sidebar-account button{font-size:15px}@media(max-width:760px){body.sakira-shell .sidebar .menu a{font-size:13px}}
+
+/* Single account menu at the foot of the sidebar. */
+.topbar-date{margin-left:auto;font-size:12px;color:#4a756c;white-space:nowrap}
+.sidebar-account-menu{position:relative;margin-top:auto;padding-top:20px;color:#e6f5ed}
+.sidebar-account-menu summary{cursor:pointer;list-style:none;user-select:none}
+.sidebar-account-menu summary::-webkit-details-marker{display:none}
+.sidebar-account-name{min-width:0;flex:1}
+.sidebar-account-chevron{font-size:17px;color:#b8dacb;transition:transform .15s}
+.sidebar-account-menu[open] .sidebar-account-chevron{transform:rotate(180deg)}
+.sidebar-account-menu summary:hover,.sidebar-account-menu[open] summary{background:#226b6080;border-color:#add9c58c}
+.sidebar-account-menu summary:focus-visible,.sidebar-account-popup button:focus-visible{outline:2px solid #ecd274;outline-offset:3px}
+.sidebar-account-popup{position:absolute;bottom:calc(100% - 10px);left:0;right:0;padding:12px;border-radius:18px;border:1px solid #9cc9b86b;background:linear-gradient(145deg,#17584ff5,#103f40fa);backdrop-filter:blur(16px);box-shadow:0 12px 32px #001f2c42;z-index:40}
+.sidebar-account-info{display:grid;gap:7px;padding:3px 4px 13px;border-bottom:1px solid #add9c52e;overflow-wrap:anywhere}
+.sidebar-account-info>small{font-size:10px;color:#b0cec0}
+.sidebar-account-info>strong{font-size:14px;font-weight:600}
+.sidebar-account-info>span{font-size:11px;color:#c3ded3;line-height:1.5}
+.sidebar-account-info .sidebar-current-account{font-size:10px;color:#9dddc2}
+.sidebar-account-popup form{margin-top:7px}
+.sidebar-account-popup button{display:flex;align-items:center;gap:10px;min-height:44px;padding:10px;border:0;border-radius:10px;background:transparent;color:#e4f2eb;text-align:left;font-size:12px;font-weight:500}
+.sidebar-account-popup button:hover{background:#80c2a926}
+.sidebar-account-popup button>span{font-size:13px;margin:0;vertical-align:baseline}
+.sidebar-account-popup button>span:first-child{font-size:21px;width:22px;flex-shrink:0;text-align:center}
+.sidebar-account-popup button small{display:block;font-size:10px;color:#b1d1c2;font-weight:400;margin-top:4px;line-height:1.4}
+.sidebar-account-popup .sidebar-sign-out{color:#ffcfb9}
+@media(max-width:760px){.topbar-date{font-size:10px}.sidebar-account-popup{border-radius:15px}.sidebar-account-menu{padding-top:18px}}
+@media(max-width:420px){.topbar-label{max-width:110px}.topbar-date{font-size:9px}}
+@media(prefers-reduced-motion:reduce){.sidebar-account-chevron{transition:none}}
+
+/* Keep the account visible while only the navigation list scrolls. */
+body.sakira-shell .sidebar{overflow:hidden;gap:0}
+body.sakira-shell .sidebar>.brand,body.sakira-shell .sidebar>.instansi,body.sakira-shell .sidebar>.sidebar-account{flex-shrink:0}
+body.sakira-shell .sidebar>nav{flex:1;min-height:0;overflow-y:auto;overflow-x:hidden;scrollbar-width:thin;scrollbar-color:#5a9784 transparent;padding-right:3px}
+body.sakira-shell .sidebar .menu{margin:12px 0;padding:0}
+body.sakira-shell .sidebar .menu li{margin:4px 0}
+body.sakira-shell .sidebar .menu a{padding:10px 11px}
+body.sakira-shell .sidebar .menu a.active{padding-left:7px}
+body.sakira-shell .sidebar .menu-title{padding:13px 10px 5px;line-height:1.5;letter-spacing:.4px}
+body.sakira-shell .sidebar .instansi{padding:16px 0}
+body.sakira-shell .sidebar .sidebar-account{margin-top:0;padding-top:12px}
+body.sakira-shell .sidebar-identity{padding:10px 11px;border-radius:13px}
+body.sakira-shell .sidebar-account-popup{bottom:calc(100% - 5px)}
+@media(min-width:761px){body.sakira-shell .sidebar{width:272px;padding:24px 18px}body.sakira-shell:not(.nav-collapsed) .content{margin-left:320px}}
+@media(max-width:760px){body.sakira-shell.nav-ready .sidebar{overflow:hidden;padding:20px 16px}body.sakira-shell .sidebar .menu a{min-height:44px}body.sakira-shell .sidebar .menu-title{padding-top:10px}body.sakira-shell .sidebar .instansi{padding:12px 0}}
+@media(max-height:700px){body.sakira-shell .sidebar .brand img{width:45px;height:45px}body.sakira-shell .sidebar .instansi{padding:10px 0}body.sakira-shell .sidebar .brand p{margin-top:3px}body.sakira-shell .sidebar .sidebar-account{padding-top:8px}}
+
+/* Collapsible monitoring submenu. */
+.sidebar-monev summary{display:flex;align-items:center;gap:10px;padding:10px 11px;border-radius:13px;list-style:none;cursor:pointer}
+.sidebar-monev summary::-webkit-details-marker{display:none}
+body.sakira-shell .sidebar .sidebar-monev summary>a{flex:1;padding:0;background:transparent;border:0;font-size:15px!important;line-height:1.5}
+.sidebar-monev summary:hover{background:#ffffff10}
+.sidebar-monev summary.active{background:#badfce;color:#174d45;border-left:4px solid #ecd274;padding-left:7px}
+.sidebar-monev summary.active .nav-icon{color:#287965;background:#dbefe5}
+.monev-chevron{font-size:17px;transition:transform .15s;flex-shrink:0}
+.sidebar-monev[open] .monev-chevron{transform:rotate(180deg)}
+body.sakira-shell .sidebar .sidebar-monev-links{list-style:none;padding:4px 0 4px 22px;margin:0 0 0 20px;border-left:1px solid #8cc9b449}
+body.sakira-shell .sidebar .sidebar-monev-links li{margin:3px 0}
+body.sakira-shell .sidebar .sidebar-monev-links a{padding:9px 10px;font-size:13px!important;line-height:1.5;border-radius:10px;overflow-wrap:anywhere}
+body.sakira-shell .sidebar .sidebar-monev-links a.active{border-left:3px solid #ecd274;padding-left:7px;background:#b8decf;color:#1d594b}
+body.sakira-shell .sidebar .sidebar-monev-links a:hover{background:#cce9da;color:#225d50}
+@media(max-width:760px){body.sakira-shell .sidebar .sidebar-monev summary>a{font-size:14px!important}.sidebar-monev summary{min-height:44px}body.sakira-shell .sidebar .sidebar-monev-links a{min-height:44px;display:flex;align-items:center}}
+@media(prefers-reduced-motion:reduce){.monev-chevron{transition:none}}

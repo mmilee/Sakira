@@ -1,0 +1,18 @@
+/* Shared decorative footer: stays in document flow, never covers controls. */
+.sk-panorama{position:relative;isolation:isolate;width:100%;height:220px;overflow:hidden;margin:28px 0 0;pointer-events:none;user-select:none;background:#f6f7f2;mask-image:linear-gradient(transparent,#000 24%)}
+.sk-landscape{position:absolute;inset:0;width:100%;height:100%}
+.sk-vessel-track{position:absolute;left:0;bottom:17px;width:100%;height:74px;animation:sk-sail 36s linear infinite;animation-delay:-6s}
+.sk-vessel{width:240px;height:83px;position:absolute;left:-260px;bottom:0}
+.sk-aircraft-track{position:absolute;left:0;top:27px;width:100%;height:52px;animation:sk-flight 28s linear infinite;animation-delay:-5s}
+.sk-aircraft-track svg{position:absolute;width:115px;height:48px;left:-150px}
+.sk-sea-ripple{position:absolute;bottom:0;left:-5%;width:110%;height:15px;background:repeating-linear-gradient(175deg,transparent 0 34px,#b0d6b91c 35px 36px,transparent 37px 80px);animation:sk-water 5s ease-in-out infinite alternate}
+.sk-panorama :is(.sk-vessel-track,.sk-aircraft-track,.sk-sea-ripple){animation-play-state:paused}
+.sk-panorama.sk-panorama-running :is(.sk-vessel-track,.sk-aircraft-track,.sk-sea-ripple){animation-play-state:running}
+@keyframes sk-sail{from{transform:translateX(0)}to{transform:translateX(calc(100% + 280px))}}
+@keyframes sk-flight{0%{transform:translate(0,12px)}65%,100%{transform:translate(calc(100% + 180px),-22px)}}
+@keyframes sk-water{from{transform:translateX(-1%)}to{transform:translateX(1%)}}
+@media(max-width:650px){.sk-panorama{height:160px;margin-top:20px}.sk-vessel{width:170px;height:60px;left:-185px}.sk-aircraft-track svg{width:85px}.sk-vessel-track{bottom:9px}}
+@media(prefers-reduced-motion:reduce){.sk-panorama *{animation:none!important}.sk-vessel-track{transform:translateX(50%)}.sk-aircraft-track{transform:translateX(80%)}}
+@media print{.sk-panorama{display:none!important}}
+/* Auth uses a centered grid; decorative footer takes its own full-width row. */
+body.login-page>.sk-panorama{grid-column:1/-1;align-self:end;width:100%;flex:0 0 auto}

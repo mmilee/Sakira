@@ -1,0 +1,1 @@
+document.querySelectorAll('a[href="#rincian-kinerja"]').forEach(link => link.addEventListener('click', () => { const detail = document.getElementById('rincian-kinerja'); if (detail) detail.open = true; }));

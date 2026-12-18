@@ -1,0 +1,35 @@
+/* Pratinjau tujuh wilayah kerja – SaKiRa emerald/gold */
+.ik-preview-region{margin-top:18px;padding:15px;border:1px solid #dce9df;border-radius:14px;background:linear-gradient(135deg,#f0f7f1,#e7f2e9)}
+.ik-preview-heading{display:flex;align-items:center;justify-content:space-between;color:#174d38;font-weight:750;font-size:14px}.ik-preview-heading span{border:1px solid #c6a45d;border-radius:20px;padding:4px 9px;background:#fff9e9;color:#785f2e;font-size:10px}
+.ik-preview-region>p{margin:5px 0 12px;color:#75847a;font-size:11px}.ik-preview-table-wrap{overflow:auto;border:1px solid #d4e1d7;border-radius:9px;background:#fff}
+.ik-preview-table{width:100%;border-collapse:collapse;font-size:12px;color:#294b3b}.ik-preview-table th{background:#08634d;color:#fff;text-align:left;padding:9px 11px}.ik-preview-table th:first-child,.ik-preview-table td:first-child{width:44px;text-align:center}.ik-preview-table th:last-child,.ik-preview-table td:last-child{text-align:right;width:110px}.ik-preview-table td{padding:8px 11px;border-top:1px solid #e5ece6}.ik-preview-table tbody tr:nth-child(odd){background:#f5f8f5}
+.ik-map-head-simple,.ik-map-row-simple{grid-template-columns:minmax(190px,1.5fr) minmax(120px,.8fr) minmax(120px,.8fr)}
+@media(max-width:680px){.ik-map-row-simple{grid-template-columns:repeat(2,minmax(0,1fr))}.ik-map-row-simple .ik-category-name{grid-column:1/-1}}
+
+/* Seven independently editable work-area row mappings for each indicator category. */
+.ik-wilker-category{border:1px solid #e2e9df;border-radius:12px;background:#fffefa;margin:0 0 10px;overflow:hidden}
+.ik-wilker-category>summary{display:flex;align-items:center;gap:10px;list-style:none;cursor:pointer;padding:13px 15px;background:#f3f7f1;color:#194d39}
+.ik-wilker-category>summary::-webkit-details-marker{display:none}
+.ik-wilker-category>summary:after{content:"＋";margin-left:auto;color:#9a7a39;font-weight:700}
+.ik-wilker-category[open]>summary:after{content:"−"}
+.ik-category-count{margin-left:auto;border:1px solid #d8c48d;border-radius:20px;padding:3px 9px;color:#80662d;font-size:10px}
+.ik-wilker-table-wrap{padding:0 12px 10px}
+.ik-wilker-head,.ik-wilker-row{display:grid;grid-template-columns:minmax(220px,1.7fr) minmax(110px,.7fr) minmax(90px,.5fr);gap:12px;align-items:center}
+.ik-wilker-head{padding:10px 8px;color:#6c7d71;font-size:11px;font-weight:750;border-bottom:1px solid #e5ebe3}
+.ik-wilker-row{padding:8px;border-bottom:1px solid #edf0eb}
+.ik-wilker-row:last-child{border-bottom:0}
+.ik-wilker-row strong{font-size:12px;color:#355443;font-weight:600}
+.ik-wilker-row input{box-sizing:border-box;width:100%;min-width:0;border:1px solid #d6dfd6;border-radius:9px;padding:9px 10px;background:#fff;color:#214d3a;font:inherit;font-size:12px}
+.ik-wilker-row input:focus{outline:none;border-color:#b8954d;box-shadow:0 0 0 3px #c5a05220}
+@media(max-width:680px){.ik-wilker-head{display:none}.ik-wilker-row{grid-template-columns:minmax(0,1fr) 90px 65px;gap:7px}.ik-wilker-row strong{font-size:10px}}
+
+/* Tahun dan semester context selector above configuration tabs */
+.ik-period-settings{display:flex;align-items:center;gap:22px;flex-wrap:wrap;padding:13px 14px;margin:0 0 15px;border:1px solid #e8e4d5;border-radius:13px;background:#fbfaf5}
+.ik-period-year,.ik-period-semester{display:flex;align-items:center;gap:10px}
+.ik-period-year>span,.ik-period-semester>span{font-size:12px;font-weight:750;color:#315c47}
+.ik-period-year input{width:112px;box-sizing:border-box;border:1px solid #d8d0b7;border-radius:9px;background:#fff;padding:9px 11px;color:#214d3a;font:inherit;font-size:13px}
+.ik-period-semester>div{display:flex;gap:6px}
+.ik-period-semester button{border:1px solid #d7c99e;border-radius:999px;background:#fff;color:#6c5a32;padding:8px 14px;font-size:12px;font-weight:650;cursor:pointer}
+.ik-period-semester button.is-active{border-color:#145b43;background:#145b43;color:#fff}
+.ik-period-range{color:#856a36;font-size:12px;font-weight:700}
+@media(max-width:600px){.ik-period-settings{gap:12px}.ik-period-year,.ik-period-semester{width:100%;justify-content:space-between}.ik-period-range{margin-left:auto}}

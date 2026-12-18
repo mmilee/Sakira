@@ -1,0 +1,16 @@
+/* Tooltip for the existing pelabuhan/bandara graph only. */
+.ik-graph-scroll.ikp-host{position:relative}
+html body .ik-graph-scroll.ikp-host [data-ik-chart] text.location{display:none!important}
+.ik-graph-scroll>.ikp-hit-layer{position:absolute;display:grid;grid-template-columns:repeat(var(--ikp-columns),minmax(0,1fr));z-index:2;pointer-events:auto}
+.ik-graph-scroll>.ikp-hit-layer[hidden]{display:none!important}
+html body .ik-graph-scroll>.ikp-hit-layer>button.ikp-hit{display:block;appearance:none;width:100%;height:100%;min-height:0;min-width:0;padding:0;margin:0;border:0;border-radius:0;background:transparent;box-shadow:none;cursor:pointer;transform:none}
+html body .ik-graph-scroll>.ikp-hit-layer>button.ikp-hit:hover{background:#08765a06}
+html body .ik-graph-scroll>.ikp-hit-layer>button.ikp-hit:focus-visible{outline:2px solid #dbb351;outline-offset:-3px;background:#08765a08}
+html body #sakira-port-tooltip{position:fixed;z-index:5000;box-sizing:border-box;width:max-content;max-width:min(320px,calc(100vw - 24px));padding:13px 15px;border:1px solid #d3b266;border-radius:14px;background:#fffdf6;color:#07513f;box-shadow:0 6px 24px #00433526;font:400 13px/1.5 'Segoe UI',Arial,sans-serif;white-space:normal;overflow-wrap:anywhere;pointer-events:none;text-align:left}
+html body #sakira-port-tooltip[hidden]{display:none!important}
+html body #sakira-port-tooltip .ikp-indicator{display:block;margin:0 0 4px;color:#07513f;font:600 16px/1.35 Georgia,'Times New Roman',serif}
+html body #sakira-port-tooltip .ikp-region{color:#315e4c;font:400 13px/1.5 'Segoe UI',Arial,sans-serif}
+html body #sakira-port-tooltip .ikp-bottom{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-top:10px;padding-top:8px;border-top:1px solid #e6dabd}
+html body #sakira-port-tooltip .ikp-period{color:#6b7865;font:400 11px/1.4 'Segoe UI',Arial,sans-serif}
+html body #sakira-port-tooltip .ikp-value{display:block;padding:3px 11px;border-radius:999px;background:#e7f0df;color:#064e3e;font:700 15px/1.5 'Segoe UI',Arial,sans-serif;font-variant-numeric:tabular-nums;white-space:nowrap}
+@media print{#sakira-port-tooltip,.ikp-hit-layer{display:none!important}}

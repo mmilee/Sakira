@@ -65,3 +65,301 @@ html body.planning-documents-premium .pd-cover-area{margin-top:14px!important;ov
 html body.planning-documents-premium .pd-cover-area .pd-period-top{position:absolute!important;top:-12px!important;left:calc(50% + 25px)!important;right:auto!important;z-index:3!important;min-width:56px!important;max-width:130px!important;box-sizing:border-box!important;text-align:center!important;padding:5px 12px!important;border:1px solid #fff2bd!important;border-radius:999px!important;font:700 11px/1.4 "Segoe UI",Arial,sans-serif!important;box-shadow:0 3px 8px #003b3433!important;pointer-events:none!important}
 html body.planning-documents-premium .pd-cover-area .pd-plus{left:calc(50% - 99px)!important;top:-7px!important}
 html body.planning-documents-premium .pd-caption h2{margin-bottom:0!important}
+
+
+/* SaKiRa Dokumen Perencanaan: tahun sejajar judul, nomor urut, dan posisi ikon */
+.planning-documents-premium .pd-title-row{
+    display:flex; align-items:center; justify-content:center; flex-wrap:wrap;
+    gap:8px 10px; margin:0 0 8px;
+}
+.planning-documents-premium .pd-caption .pd-title-row h2{
+    margin:0; flex:0 1 auto;
+}
+.planning-documents-premium .pd-title-row .pd-period{
+    flex:0 0 auto; white-space:nowrap; margin:0;
+}
+.planning-documents-premium .pd-number{
+    position:absolute; z-index:3; top:8px; left:10px;
+    display:flex; align-items:center; justify-content:center;
+    width:30px; height:30px; border-radius:50%;
+    color:#214637; background:linear-gradient(135deg,#fff0b5,#d9ab43);
+    border:1px solid #fff4c9; font-size:12px; font-weight:800;
+    box-shadow:0 3px 10px #25422d30;
+}
+.planning-documents-premium .pd-plus{
+    z-index:4; left:auto; right:10px; top:8px;
+}
+.planning-documents-premium .pd-delete-form{
+    position:absolute; z-index:5; right:10px; top:51px; margin:0;
+}
+.planning-documents-premium .pd-delete{
+    display:flex; align-items:center; justify-content:center;
+    width:35px; height:35px; border-radius:50%;
+    border:1px solid #f2c7bd; background:#fff4f0; color:#a43f32;
+    cursor:pointer; box-shadow:0 3px 10px #25422d20;
+}
+.planning-documents-premium .pd-dialog[open]{
+    position:fixed; inset:0; margin:auto !important;
+    max-height:min(90vh,800px); overflow:auto;
+}
+.planning-documents-premium .pd-dialog::backdrop{
+    background:rgba(4,45,39,.62); backdrop-filter:blur(5px);
+}
+@media(max-width:900px){
+    .planning-documents-premium .pd-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:560px){
+    .planning-documents-premium .pd-grid{grid-template-columns:1fr}
+    .planning-documents-premium .pd-dialog{padding:20px}
+}
+
+
+/* Perapian aksi kartu dokumen: tanpa nomor badge, ikon sejajar dan tidak bertumpuk. */
+.planning-documents-premium .pd-cover-area {
+    position: relative;
+}
+.planning-documents-premium .pd-number {
+    display: none !important;
+}
+.planning-documents-premium .pd-cover-area > .pd-plus {
+    position: absolute !important;
+    top: 9px !important;
+    right: 52px !important;
+    left: auto !important;
+    z-index: 8 !important;
+    width: 34px !important;
+    height: 34px !important;
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    border: 1px solid #f4d77c !important;
+    border-radius: 50% !important;
+    background: #005746 !important;
+    color: #fff0b2 !important;
+    box-shadow: 0 3px 9px rgba(12, 43, 34, .28) !important;
+}
+.planning-documents-premium .pd-cover-area > .pd-delete-form {
+    position: absolute !important;
+    top: 9px !important;
+    right: 10px !important;
+    left: auto !important;
+    z-index: 8 !important;
+    display: block !important;
+    width: 34px !important;
+    height: 34px !important;
+    margin: 0 !important;
+}
+.planning-documents-premium .pd-cover-area > .pd-delete-form .pd-delete {
+    width: 34px !important;
+    height: 34px !important;
+    padding: 0 !important;
+    border: 1px solid #efc2b8 !important;
+    border-radius: 50% !important;
+    background: #fff8f5 !important;
+    color: #b44737 !important;
+    box-shadow: 0 3px 9px rgba(12, 43, 34, .22) !important;
+    transition: transform .16s ease, box-shadow .16s ease !important;
+}
+.planning-documents-premium .pd-cover-area > .pd-delete-form .pd-delete:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 12px rgba(12, 43, 34, .28) !important;
+}
+.planning-documents-premium .pd-cover-area > .pd-plus:hover {
+    transform: translateY(-2px);
+}
+@media (max-width: 600px) {
+    .planning-documents-premium .pd-cover-area > .pd-plus {
+        right: 48px !important;
+    }
+    .planning-documents-premium .pd-cover-area > .pd-plus,
+    .planning-documents-premium .pd-cover-area > .pd-delete-form,
+    .planning-documents-premium .pd-cover-area > .pd-delete-form .pd-delete {
+        width: 31px !important;
+        height: 31px !important;
+    }
+}
+
+
+/* Aksi edit dan hapus digabung agar selalu berdampingan di sudut sampul. */
+.planning-documents-premium .pd-cover-area > .pd-card-actions {
+    position: absolute !important;
+    top: 9px !important;
+    left: calc(50% + 90px) !important;
+    right: auto !important;
+    transform: translateX(-100%) !important;
+    z-index: 12 !important;
+    display: flex !important;
+    flex-direction: row !important;
+    align-items: center !important;
+    justify-content: flex-end !important;
+    gap: 7px !important;
+    width: max-content !important;
+    height: 35px !important;
+    margin: 0 !important;
+    padding: 0 !important;
+}
+.planning-documents-premium .pd-card-actions > .pd-plus,
+.planning-documents-premium .pd-card-actions > .pd-delete-form,
+.planning-documents-premium .pd-card-actions > .pd-delete-form > .pd-delete {
+    position: static !important;
+    inset: auto !important;
+    display: inline-flex !important;
+    flex: 0 0 34px !important;
+    align-items: center !important;
+    justify-content: center !important;
+    box-sizing: border-box !important;
+    width: 34px !important;
+    min-width: 34px !important;
+    height: 34px !important;
+    min-height: 34px !important;
+    margin: 0 !important;
+    padding: 0 !important;
+}
+.planning-documents-premium .pd-card-actions > .pd-plus {
+    border: 1px solid #f4d77c !important;
+    border-radius: 50% !important;
+    background: #005746 !important;
+    color: #fff0b2 !important;
+    box-shadow: 0 3px 9px rgba(12, 43, 34, .28) !important;
+}
+.planning-documents-premium .pd-card-actions > .pd-delete-form {
+    border: 0 !important;
+    background: transparent !important;
+}
+.planning-documents-premium .pd-card-actions > .pd-delete-form > .pd-delete {
+    border: 1px solid #efc2b8 !important;
+    border-radius: 50% !important;
+    background: #fff8f5 !important;
+    color: #b44737 !important;
+    box-shadow: 0 3px 9px rgba(12, 43, 34, .22) !important;
+    cursor: pointer !important;
+}
+.planning-documents-premium .pd-card-actions > .pd-plus:hover,
+.planning-documents-premium .pd-card-actions > .pd-delete-form > .pd-delete:hover {
+    transform: translateY(-2px) !important;
+}
+@media (max-width: 600px) {
+    .planning-documents-premium .pd-cover-area > .pd-card-actions {
+        top: 7px !important;
+        gap: 5px !important;
+    }
+    .planning-documents-premium .pd-card-actions > .pd-plus,
+    .planning-documents-premium .pd-card-actions > .pd-delete-form,
+    .planning-documents-premium .pd-card-actions > .pd-delete-form > .pd-delete {
+        flex-basis: 31px !important;
+        width: 31px !important;
+        min-width: 31px !important;
+        height: 31px !important;
+        min-height: 31px !important;
+    }
+}
+
+
+/* FIX FINAL: posisi grup aksi dikunci pada sisi kanan atas sampul. */
+html body.planning-documents-premium .pd-cover-area {
+    position: relative !important;
+    overflow: visible !important;
+}
+html body.planning-documents-premium .pd-cover-area > .pd-card-actions {
+    position: absolute !important;
+    top: 8px !important;
+    left: calc(50% + 90px) !important;
+    right: auto !important;
+    bottom: auto !important;
+    transform: translateX(-100%) !important;
+    display: flex !important;
+    flex-flow: row nowrap !important;
+    align-items: center !important;
+    justify-content: flex-end !important;
+    gap: 7px !important;
+    width: max-content !important;
+    z-index: 30 !important;
+}
+html body.planning-documents-premium .pd-cover-area > .pd-card-actions > .pd-plus,
+html body.planning-documents-premium .pd-cover-area > .pd-card-actions > .pd-delete-form,
+html body.planning-documents-premium .pd-cover-area > .pd-card-actions > .pd-delete-form > .pd-delete {
+    position: static !important;
+    inset: auto !important;
+    float: none !important;
+    margin: 0 !important;
+}
+html body.planning-documents-premium .pd-cover-area > .pd-card-actions > .pd-delete-form {
+    display: inline-flex !important;
+    width: 34px !important;
+    height: 34px !important;
+    padding: 0 !important;
+    border: 0 !important;
+    background: transparent !important;
+}
+@media (max-width: 600px) {
+    html body.planning-documents-premium .pd-cover-area > .pd-card-actions {
+        top: 7px !important;
+        gap: 5px !important;
+    }
+}
+
+
+/* MERGED FINAL: year badge beside document title + aligned card action icons. */
+.planning-documents-premium .pd-title-row {
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    flex-wrap: wrap !important;
+    gap: 6px 10px !important;
+}
+.planning-documents-premium .pd-caption .pd-title-row h2 {
+    margin: 0 !important;
+}
+.planning-documents-premium .pd-title-row .pd-period {
+    position: static !important;
+    display: inline-flex !important;
+    flex: 0 0 auto !important;
+    align-items: center !important;
+    white-space: nowrap !important;
+    margin: 0 !important;
+}
+html body.planning-documents-premium .pd-cover-area {
+    position: relative !important;
+}
+html body.planning-documents-premium .pd-cover-area > .pd-card-actions {
+    position: absolute !important;
+    top: 8px !important;
+    left: auto !important;
+    right: calc(50% - 75px) !important;
+    bottom: auto !important;
+    transform: none !important;
+    display: flex !important;
+    flex-flow: row nowrap !important;
+    align-items: center !important;
+    justify-content: flex-end !important;
+    gap: 7px !important;
+    width: 75px !important;
+    height: 36px !important;
+    z-index: 30 !important;
+}
+html body.planning-documents-premium .pd-cover-area > .pd-card-actions > .pd-plus,
+html body.planning-documents-premium .pd-cover-area > .pd-card-actions > .pd-delete-form,
+html body.planning-documents-premium .pd-cover-area > .pd-card-actions > .pd-delete-form > .pd-delete {
+    position: static !important;
+    inset: auto !important;
+    float: none !important;
+    flex: 0 0 34px !important;
+    width: 34px !important;
+    min-width: 34px !important;
+    height: 34px !important;
+    min-height: 34px !important;
+    margin: 0 !important;
+}
+html body.planning-documents-premium .pd-card-actions > .pd-delete-form {
+    display: inline-flex !important;
+    padding: 0 !important;
+    border: 0 !important;
+    background: transparent !important;
+}
+@media (max-width: 600px) {
+    html body.planning-documents-premium .pd-cover-area > .pd-card-actions {
+        top: 7px !important;
+        right: calc(50% - 75px) !important;
+        gap: 5px !important;
+    }
+}

@@ -9,7 +9,7 @@
         @if($editing)<input type="hidden" name="module_id" value="{{ $key }}">@endif
         <label for="ip-title-{{ $key }}">Judul buku</label><input id="ip-title-{{ $key }}" name="title" maxlength="120" required value="{{ $recoverOld ? old('title', $module->title ?? '') : ($module->title ?? '') }}" placeholder="Contoh: Panduan SaKiRa">
         <label for="ip-url-{{ $key }}">Link PDF Google Drive</label><input id="ip-url-{{ $key }}" type="url" name="url" maxlength="2048" required value="{{ $recoverOld ? old('url', $module->url ?? '') : ($module->url ?? '') }}" placeholder="https://drive.google.com/file/d/.../view">
-        <input type="hidden" name="description" value="{{ $module->description ?? '' }}">
+        <label for="ip-description-{{ $key }}">Deskripsi (opsional)</label><textarea id="ip-description-{{ $key }}" name="description" maxlength="500" rows="3">{{ $recoverOld ? old('description', $module->description ?? '') : ($module->description ?? '') }}</textarea>
         <small>Sampul tampil dari Google Drive. Klik sampul untuk membuka PDF sesuai izin dokumennya.</small>
         <div class="ip-dialog-actions"><button @cannot('manage-kinerja') hidden style="display:none!important" aria-hidden="true" @endcannot type="submit">Simpan buku</button><button type="button" class="ip-close-button" data-ip-close>Tutup</button></div>
     </form>

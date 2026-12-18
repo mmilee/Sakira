@@ -1,10 +1,13 @@
 (() => {
  'use strict';
- const dialog = document.getElementById('yk-settings');
- const open = document.getElementById('yk-settings-open');
- if (!dialog || !open) return;
- const show = () => { if (!dialog.open) dialog.showModal(); };
- open.addEventListener('click', show);
- dialog.querySelectorAll('[data-yk-close]').forEach(button => button.addEventListener('click', () => dialog.close()));
- if (dialog.dataset.autoOpen === '1') show();
+ const bindDialog = (dialogId, openId, closeSelector) => {
+  const dialog = document.getElementById(dialogId);
+  const open = document.getElementById(openId);
+  if (!dialog) return;
+  if (open) open.addEventListener('click', () => { if (!dialog.open) dialog.showModal(); });
+  dialog.querySelectorAll(closeSelector).forEach(button => button.addEventListener('click', () => dialog.close()));
+  if (dialog.dataset.autoOpen === '1' && !dialog.open) dialog.showModal();
+ };
+ bindDialog('yk-settings', 'yk-settings-open', '[data-yk-close]');
+ bindDialog('yk-year-dialog', 'yk-year-open', '[data-yk-year-close]');
 })();

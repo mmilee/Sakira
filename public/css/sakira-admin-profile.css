@@ -1,0 +1,5 @@
+/* Nama akun admin pada sidebar dan kartu profil. */
+#sakira-sidebar .sidebar-account-name{min-width:0}
+#sakira-sidebar .sidebar-account-name>strong{display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+#sakira-sidebar .sidebar-account-info>strong,#sakira-sidebar .sidebar-account-info>span{overflow-wrap:anywhere}
+#sakira-sidebar .sakira-profile-password{display:none!important}

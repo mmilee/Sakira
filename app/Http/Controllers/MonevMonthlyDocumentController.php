@@ -60,7 +60,7 @@ class MonevMonthlyDocumentController extends Controller
             'title'=>'required|string|max:160','description'=>'nullable|string|max:1000','document_date'=>'nullable|date_format:Y-m-d',
             'pdf'=>($r->filled('document_id')?'nullable':'required').'|file|mimes:pdf|max:20480',
             'cover'=>'nullable|image|mimes:jpg,jpeg,png,webp|max:5120',
-            'generated_cover'=>'nullable|image|mimes:jpg,jpeg,png,webp|max:5120',
+            'generated_cover'=>[$r->hasFile('pdf')?'required':'nullable','image','mimes:jpg,jpeg,png,webp','max:5120'],
         ]);
         if (!empty($data['document_date']) && substr($data['document_date'],0,7)!==sprintf('%04d-%02d',$data['year'],$data['month'])) {
             throw ValidationException::withMessages(['document_date'=>'Tanggal dokumen harus sesuai tahun dan bulan yang dipilih.']);
@@ -78,7 +78,7 @@ class MonevMonthlyDocumentController extends Controller
                 $values['original_name']=mb_substr(basename($f->getClientOriginalName()),0,200);
                 $values['cover_path']=null;
             }
-            $cover=$r->file('cover')??$r->file('generated_cover');
+            $cover=$r->file('generated_cover')??$r->file('cover');
             if($cover){$values['cover_path']=$cover->store('sakira/monev-monthly/'.$module,'local');if(!$values['cover_path'])throw new \RuntimeException('Sampul gagal disimpan.');$paths[]=$values['cover_path'];}
             DB::transaction(function()use($values,$existing){if($existing)DB::table('monev_monthly_documents')->where('id',$existing->id)->update($values);else DB::table('monev_monthly_documents')->insert($values+['created_at'=>now()]);});
         } catch(\Throwable $e){foreach($paths as $path)$disk->delete($path);throw $e;}
@@ -86,13 +86,92 @@ class MonevMonthlyDocumentController extends Controller
         if($existing){foreach(['pdf_path','cover_path'] as $key)if(array_key_exists($key,$values)&&$existing->$key&&$existing->$key!==$values[$key])$disk->delete($existing->$key);}
         return redirect()->route($meta['route'],['year'=>$data['year'],'month'=>$data['month']])->with('monthly_status','Dokumen berhasil disimpan.');
     }
-    public function file(string $module,int $document,string $kind='pdf')
+    public function destroy(Request $r,string $module,int $document)
     {
-        $this->module($module);abort_unless(in_array($kind,['pdf','cover'],true),404);
-        abort_unless(Schema::hasTable('monev_monthly_documents'),404);
-        $row=DB::table('monev_monthly_documents')->where('module',$module)->where('id',$document)->first();abort_unless($row,404);
-        $path=$kind==='pdf'?$row->pdf_path:$row->cover_path;
-        abort_unless($path&&str_starts_with($path,'sakira/monev-monthly/'.$module.'/')&&!str_contains($path,'..')&&Storage::disk('local')->exists($path),404);
-        return response()->file(Storage::disk('local')->path($path),['X-Content-Type-Options'=>'nosniff','Cache-Control'=>'private, max-age=300']);
+        $this->module($module);$this->admin($r);$this->ready();
+        $row=DB::table('monev_monthly_documents')->where('module',$module)->where('id',$document)->first();
+        abort_unless($row,404);
+        DB::transaction(function()use($module,$document){DB::table('monev_monthly_documents')->where('module',$module)->where('id',$document)->delete();});
+        $disk=Storage::disk('local');
+        foreach(['pdf_path','cover_path'] as $key){
+            $path=$row->$key??null;
+            if($path && str_starts_with($path,'sakira/monev-monthly/'.$module.'/') && !str_contains($path,'..')) $disk->delete($path);
+        }
+        return redirect()->route(self::MODULES[$module]['route'],['year'=>$row->year,'month'=>$row->month])->with('monthly_status','Dokumen berhasil dihapus.');
+    }
+    public function file(string $module, int $document, string $kind = 'pdf')
+    {
+        $this->module($module);
+        abort_unless(in_array($kind, ['pdf', 'cover'], true), 404);
+        abort_unless(Schema::hasTable('monev_monthly_documents'), 404);
+
+        $row = DB::table('monev_monthly_documents')
+            ->where('module', $module)
+            ->where('id', $document)
+            ->first();
+
+        abort_unless($row, 404);
+
+        $relativePath = $kind === 'cover' ? ($row->cover_path ?? null) : ($row->pdf_path ?? null);
+        $expectedPrefix = 'sakira/monev-monthly/' . $module . '/';
+        $disk = Storage::disk('local');
+
+        abort_unless(
+            is_string($relativePath)
+                && $relativePath !== ''
+                && str_starts_with($relativePath, $expectedPrefix)
+                && !str_contains($relativePath, '..')
+                && $disk->exists($relativePath),
+            404,
+            'File ' . $kind . ' tidak ditemukan pada penyimpanan SaKiRa.'
+        );
+
+        $absolutePath = $disk->path($relativePath);
+        abort_unless(is_file($absolutePath) && is_readable($absolutePath), 404,
+            'File tidak dapat dibaca dari penyimpanan SaKiRa.');
+
+        if ($kind === 'cover') {
+            // Validasi berdasarkan isi file, bukan ekstensi/nama file.
+            $imageInfo = @getimagesize($absolutePath);
+            abort_unless(is_array($imageInfo), 415, 'File sampul bukan gambar yang valid.');
+
+            $mime = $imageInfo['mime'] ?? '';
+            abort_unless(in_array($mime, ['image/jpeg', 'image/png', 'image/webp'], true), 415,
+                'Format sampul tidak didukung.');
+            $filename = 'sampul-' . $document . ($mime === 'image/png' ? '.png' : ($mime === 'image/webp' ? '.webp' : '.jpg'));
+        } else {
+            $handle = @fopen($absolutePath, 'rb');
+            abort_unless(is_resource($handle), 404, 'PDF tidak dapat dibaca.');
+            $signature = fread($handle, 5);
+            fclose($handle);
+            abort_unless($signature === '%PDF-', 415, 'Berkas PDF tidak memiliki format yang valid.');
+            $mime = 'application/pdf';
+            $filename = 'dokumen-' . $document . '.pdf';
+        }
+
+        // Kirim byte file secara langsung sebagai body respons.
+        // Ini menghindari perbedaan penanganan BinaryFileResponse/X-Sendfile
+        // pada konfigurasi Apache/XAMPP dan NAS.
+        $contents = @file_get_contents($absolutePath);
+        abort_unless(is_string($contents) && $contents !== '', 404,
+            'Isi file ' . $kind . ' kosong atau tidak dapat dibaca.');
+
+        // Pastikan respons benar-benar berisi byte file, bukan HTML/stream.
+        $headers = [
+            'Content-Type' => $mime,
+            'Content-Length' => (string) strlen($contents),
+            'Content-Disposition' => 'inline; filename="' . $filename . '"',
+            'X-Content-Type-Options' => 'nosniff',
+            'Cache-Control' => 'private, no-store, no-cache, must-revalidate, max-age=0',
+            'Pragma' => 'no-cache',
+        ];
+
+        // Buang output liar (spasi/BOM dari file PHP lain) yang sudah masuk buffer,
+        // supaya byte pertama respons benar-benar byte pertama gambar/PDF.
+        if (ob_get_level() > 0) {
+            @ob_clean();
+        }
+
+        return response($contents, 200, $headers);
     }
 }

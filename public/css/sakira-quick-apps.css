@@ -1,0 +1,140 @@
+body.sakira-oval .oval-apps-refined{border:1px solid #dfc98e!important;border-radius:23px!important;background:linear-gradient(120deg,#fffdf7,#fbf8ee)!important;padding:20px!important}
+.sp-apps-heading{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-bottom:14px}.sp-apps-heading h2{margin:0!important;color:#075244!important;font:700 27px/1.25 Georgia,serif!important}.sp-app-add{display:inline-flex;align-items:center;gap:9px;border:1px solid #d9b95d;border-radius:999px;padding:9px 19px;background:linear-gradient(120deg,#087457,#004638);color:#fffdf2;font:700 15px 'Segoe UI',sans-serif;cursor:pointer;box-shadow:0 3px 8px #003e321c}.sp-app-add span{font-size:23px;line-height:1;color:#f4d47d}
+.sp-app-grid{display:grid!important;grid-template-columns:repeat(5,minmax(0,1fr))!important;gap:12px!important;margin-top:0!important}.sp-app-card{position:relative;min-width:0}.sp-app-card .sp-app-open{height:100%;min-height:116px;display:flex;align-items:center;gap:12px;padding:18px 14px!important;padding-right:48px!important;border:1px solid #c5a44f!important;border-radius:17px!important;background:linear-gradient(115deg,#07594d,#003e37)!important;color:#fffbed!important;text-decoration:none;position:relative;overflow:hidden;isolation:isolate;box-shadow:0 3px 9px #003f3517!important}.sp-app-card .sp-app-open:after{content:'';position:absolute;right:0;bottom:0;width:78px;height:56px;background:url('../images/sakira-summary-ornament.webp') right bottom/cover;opacity:.42;z-index:-1;pointer-events:none}.sp-app-card .sp-app-open>div{flex:1;min-width:0}.sp-app-card .oval-app-icon{width:52px;height:60px;flex:0 0 52px;display:grid;place-items:center;border:1px solid #d7b95e;border-radius:12px;color:#f1d17a}.sp-app-card .oval-app-icon svg{width:31px;height:31px}.sp-app-card h3{margin:0 0 6px!important;color:#fffbed!important;font:700 14px/1.35 'Segoe UI',sans-serif!important}.sp-app-card p{margin:0!important;color:#e8f0e8!important;font:400 12px/1.45 'Segoe UI',sans-serif!important}.sp-app-card .oval-app-external{position:absolute;right:10px;top:8px;color:#f0ce70;font-size:17px}.sp-app-actions{position:absolute;right:8px;top:8px;display:flex;gap:5px;z-index:4}.sp-app-actions button{width:29px;height:29px;border:1px solid #d9bd70;border-radius:9px;background:#064b3e;color:#f5d77f;font-size:17px;line-height:1;cursor:pointer}
+.sp-app-modal[hidden]{display:none!important}.sp-app-modal{position:fixed;inset:0;z-index:10000;display:grid;place-items:center;padding:18px}.sp-app-modal-backdrop{position:absolute;inset:0;background:#10251f99;backdrop-filter:blur(3px)}.sp-app-modal-dialog{position:relative;width:min(720px,100%);max-height:min(90vh,850px);overflow:auto;border:2px solid #d8bd76;border-radius:22px;background:linear-gradient(145deg,#fffdf7,#f7f2e5);box-shadow:0 22px 70px #001e1740;padding:0 24px 22px}.sp-app-modal-dialog>header{display:flex;align-items:center;gap:13px;padding:18px 0;border-bottom:1px solid #e4d7b7}.sp-app-modal-mark{width:42px;height:42px;border-radius:50%;display:grid;place-items:center;background:#075447;color:#f4d27b;font-size:23px}.sp-app-modal-dialog>header h2{flex:1;margin:0;color:#075244;font:700 25px Georgia,serif}.sp-app-modal-dialog>header button{border:0;background:transparent;color:#075244;font-size:30px;cursor:pointer}.sp-app-modal-dialog form{display:grid;grid-template-columns:1fr 1fr;gap:15px;padding-top:20px}.sp-app-modal-dialog label{display:grid;gap:7px;color:#075244;font:700 14px 'Segoe UI',sans-serif}.sp-app-modal-dialog label b{color:#b83d2d}.sp-app-modal-dialog label:nth-child(4){grid-column:1/-1}.sp-app-modal-dialog input,.sp-app-modal-dialog select{width:100%;min-height:45px;border:1px solid #d9c9a7;border-radius:11px;padding:10px 13px;background:#fffefa;color:#233b34;font:400 14px 'Segoe UI',sans-serif;box-sizing:border-box}.sp-app-modal-dialog input:focus,.sp-app-modal-dialog select:focus{outline:2px solid #c9a64d;outline-offset:1px}.sp-app-modal-dialog footer{grid-column:1/-1;display:flex;justify-content:flex-end;gap:10px;padding-top:7px}.sp-app-modal-dialog footer button{min-width:112px;padding:11px 18px;border-radius:12px;font:700 14px 'Segoe UI',sans-serif;cursor:pointer}.sp-app-cancel{border:1px solid #b89c59;background:#fffdf7;color:#075244}.sp-app-save{border:1px solid #d5b65e;background:linear-gradient(120deg,#087457,#004638);color:#fffbed}.sp-app-modal-open{overflow:hidden}
+@media(max-width:1100px){.sp-app-grid{grid-template-columns:repeat(3,minmax(0,1fr))!important}}@media(max-width:700px){.sp-app-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important}.sp-apps-heading h2{font-size:21px!important}.sp-app-modal-dialog{padding:0 16px 18px}.sp-app-modal-dialog form{grid-template-columns:1fr}.sp-app-modal-dialog label:nth-child(4){grid-column:auto}.sp-app-modal-dialog>header h2{font-size:20px}}
+
+/* Modal edit/tambah kartu aplikasi — layout sesuai rancangan SaKiRa */
+.sp-app-modal-dialog{width:min(850px,100%);padding:0 24px 22px;overflow:auto;}
+.sp-app-modal-header{display:flex;align-items:center;gap:14px;padding:18px 0 16px!important;border-bottom:1px solid #e4d7b7;}
+.sp-app-modal-header .sp-app-modal-mark{width:48px;height:48px;flex:0 0 48px;font-size:25px;}
+.sp-app-modal-header h2{font-size:27px!important;}
+.sp-app-modal-header .sp-app-modal-x{margin-left:auto;font-size:29px;line-height:1;}
+.sp-app-modal-dialog form{display:block;padding-top:20px;}
+.sp-app-edit-main{display:grid;grid-template-columns:220px minmax(0,1fr);gap:24px;align-items:start;}
+.sp-app-icon-panel{display:flex;flex-direction:column;gap:12px;}
+.sp-app-icon-panel>label,.sp-app-fields>label{display:grid;gap:9px;color:#075244;font:700 15px 'Segoe UI',sans-serif;}
+.sp-app-icon-preview{height:185px;border:1px solid #e5d8bb;border-radius:18px;background:linear-gradient(145deg,#fffdf7,#f7f1e3);display:grid;place-items:center;color:#e6c66f;}
+.sp-app-icon-preview .sk-svg{width:94px;height:94px;padding:18px;border-radius:24px;background:linear-gradient(135deg,#087457,#004638);border:1px solid #d9bd70;color:#f5d77f;}
+.sp-app-change-icon{min-height:42px;border:1px solid #b99d59;border-radius:12px;background:#fffdf7;color:#075244;font:700 14px 'Segoe UI',sans-serif;cursor:pointer;}
+.sp-app-fields{display:grid;gap:17px;}
+.sp-app-fields>label{gap:8px;}
+.sp-app-fields>label b{color:#c0392b;display:inline;}
+.sp-app-modal-dialog .sp-app-fields input{min-height:49px;border-radius:12px;font-size:15px;}
+.sp-app-icon-chooser{margin-top:24px;}
+.sp-app-icon-chooser-title{margin-bottom:11px;color:#075244;font:700 15px 'Segoe UI',sans-serif;}
+.sp-app-icon-options{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:10px;padding:13px;border:1px solid #e4d7b7;border-radius:15px;background:#fffdf7;}
+.sp-app-icon-option{height:66px;display:grid;place-items:center;border:1px solid #d8c9a7;border-radius:13px;background:#fffdf7;color:#6c642e;cursor:pointer;transition:.15s ease;}
+.sp-app-icon-option .sk-svg{width:35px;height:35px;}
+.sp-app-icon-option:hover,.sp-app-icon-option.is-selected{background:#075447;color:#f5d77f;border-color:#c9a64d;box-shadow:0 3px 9px #003e321c;}
+.sp-app-icon-native-select{position:absolute!important;width:1px!important;height:1px!important;opacity:0!important;pointer-events:none!important;}
+.sp-app-modal-dialog form>footer{padding-top:20px;}
+.sp-app-modal-dialog footer button{min-height:46px;}
+.sp-app-save span{font-size:17px;margin-right:5px;color:#f4d27b;}
+.sp-app-modal-flourish{height:10px;margin:14px -24px -22px;background:linear-gradient(110deg,#075447 0 13%,transparent 13% 100%);border-radius:0 0 20px 20px;opacity:.12;pointer-events:none;}
+@media(max-width:650px){.sp-app-modal-dialog{padding:0 16px 18px}.sp-app-edit-main{grid-template-columns:1fr}.sp-app-icon-panel{display:grid;grid-template-columns:1fr 1fr;align-items:center}.sp-app-icon-panel>label{grid-column:1/-1}.sp-app-icon-preview{height:130px}.sp-app-icon-options{grid-template-columns:repeat(4,minmax(0,1fr))}.sp-app-modal-flourish{margin-left:-16px;margin-right:-16px}}
+
+/* Compact modal sizing: retain full icon picker while fitting normal desktop viewports */
+.sp-app-modal{padding:12px!important;}
+.sp-app-modal-dialog{
+  width:min(760px,calc(100vw - 28px))!important;
+  max-height:84vh!important;
+  padding:0 18px 14px!important;
+  border-radius:18px!important;
+  overflow-y:auto!important;
+  overscroll-behavior:contain;
+}
+.sp-app-modal-header{gap:10px!important;padding:12px 0 10px!important;}
+.sp-app-modal-header .sp-app-modal-mark{width:40px!important;height:40px!important;flex-basis:40px!important;font-size:21px!important;}
+.sp-app-modal-header h2{font-size:22px!important;line-height:1.2!important;}
+.sp-app-modal-header .sp-app-modal-x{font-size:25px!important;}
+.sp-app-modal-dialog form{padding-top:13px!important;}
+.sp-app-edit-main{grid-template-columns:170px minmax(0,1fr)!important;gap:18px!important;}
+.sp-app-icon-panel{gap:8px!important;}
+.sp-app-icon-panel>label,.sp-app-fields>label{font-size:13px!important;gap:6px!important;}
+.sp-app-icon-preview{height:122px!important;border-radius:14px!important;}
+.sp-app-icon-preview .sk-svg{width:72px!important;height:72px!important;padding:14px!important;border-radius:19px!important;}
+.sp-app-change-icon{min-height:36px!important;font-size:12px!important;border-radius:10px!important;}
+.sp-app-fields{gap:10px!important;}
+.sp-app-modal-dialog .sp-app-fields input{min-height:39px!important;padding:8px 11px!important;font-size:13px!important;border-radius:10px!important;}
+.sp-app-icon-chooser{margin-top:15px!important;}
+.sp-app-icon-chooser-title{font-size:13px!important;margin-bottom:7px!important;}
+.sp-app-icon-options{grid-template-columns:repeat(7,minmax(0,1fr))!important;gap:7px!important;padding:9px!important;border-radius:12px!important;}
+.sp-app-icon-option{height:49px!important;border-radius:10px!important;}
+.sp-app-icon-option .sk-svg{width:27px!important;height:27px!important;}
+.sp-app-modal-dialog form>footer{padding-top:12px!important;}
+.sp-app-modal-dialog footer button{min-height:38px!important;min-width:96px!important;padding:8px 14px!important;font-size:13px!important;border-radius:10px!important;}
+.sp-app-modal-flourish{height:7px!important;margin:10px -18px -14px!important;}
+@media(max-width:650px){
+ .sp-app-modal{padding:8px!important;}
+ .sp-app-modal-dialog{width:calc(100vw - 16px)!important;max-height:90vh!important;padding:0 13px 12px!important;}
+ .sp-app-edit-main{grid-template-columns:1fr!important;gap:12px!important;}
+ .sp-app-icon-panel{display:grid!important;grid-template-columns:1fr 1fr!important;align-items:center!important;}
+ .sp-app-icon-panel>label{grid-column:1/-1!important;}
+ .sp-app-icon-preview{height:90px!important;}
+ .sp-app-icon-preview .sk-svg{width:58px!important;height:58px!important;padding:10px!important;}
+ .sp-app-icon-options{grid-template-columns:repeat(5,minmax(0,1fr))!important;}
+ .sp-app-icon-option{height:44px!important;}
+ .sp-app-modal-header h2{font-size:19px!important;}
+}
+
+/* Extra compact modal: reduce footprint further on desktop */
+.sp-app-modal{padding:10px!important;}
+.sp-app-modal-dialog{
+  width:min(570px,calc(100vw - 24px))!important;
+  max-height:72vh!important;
+  padding:0 14px 10px!important;
+  border-width:1.5px!important;
+  border-radius:15px!important;
+}
+.sp-app-modal-header{gap:8px!important;padding:9px 0 8px!important;}
+.sp-app-modal-header .sp-app-modal-mark{width:32px!important;height:32px!important;flex-basis:32px!important;font-size:17px!important;}
+.sp-app-modal-header h2{font-size:18px!important;}
+.sp-app-modal-header .sp-app-modal-x{font-size:22px!important;}
+.sp-app-modal-dialog form{padding-top:9px!important;}
+.sp-app-edit-main{grid-template-columns:118px minmax(0,1fr)!important;gap:12px!important;}
+.sp-app-icon-panel{gap:6px!important;}
+.sp-app-icon-panel>label,.sp-app-fields>label{font-size:11px!important;gap:4px!important;}
+.sp-app-icon-preview{height:82px!important;border-radius:11px!important;}
+.sp-app-icon-preview .sk-svg{width:52px!important;height:52px!important;padding:9px!important;border-radius:14px!important;}
+.sp-app-change-icon{min-height:29px!important;font-size:10px!important;border-radius:8px!important;}
+.sp-app-fields{gap:7px!important;}
+.sp-app-fields>label{gap:4px!important;}
+.sp-app-modal-dialog .sp-app-fields input{min-height:32px!important;padding:6px 9px!important;font-size:11px!important;border-radius:8px!important;}
+.sp-app-icon-chooser{margin-top:9px!important;}
+.sp-app-icon-chooser-title{font-size:11px!important;margin-bottom:5px!important;}
+.sp-app-icon-options{grid-template-columns:repeat(7,minmax(0,1fr))!important;gap:5px!important;padding:6px!important;border-radius:10px!important;}
+.sp-app-icon-option{height:37px!important;border-radius:8px!important;}
+.sp-app-icon-option .sk-svg{width:22px!important;height:22px!important;}
+.sp-app-modal-dialog form>footer{padding-top:8px!important;}
+.sp-app-modal-dialog footer button{min-height:31px!important;min-width:78px!important;padding:5px 10px!important;font-size:11px!important;border-radius:8px!important;}
+.sp-app-modal-flourish{height:5px!important;margin:7px -14px -10px!important;}
+@media(max-width:650px){
+ .sp-app-modal-dialog{width:calc(100vw - 16px)!important;max-height:88vh!important;padding:0 11px 9px!important;}
+ .sp-app-edit-main{grid-template-columns:1fr!important;gap:8px!important;}
+ .sp-app-icon-panel{display:grid!important;grid-template-columns:1fr 1fr!important;align-items:center!important;}
+ .sp-app-icon-panel>label{grid-column:1/-1!important;}
+ .sp-app-icon-preview{height:64px!important;}
+ .sp-app-icon-preview .sk-svg{width:44px!important;height:44px!important;padding:7px!important;}
+ .sp-app-icon-options{grid-template-columns:repeat(5,minmax(0,1fr))!important;}
+ .sp-app-icon-option{height:36px!important;}
+ .sp-app-modal-header h2{font-size:17px!important;}
+}
+
+/* Hilangkan indikator bintang merah dan jarak tambahannya pada label modal aplikasi. */
+.sp-app-modal-dialog .sp-app-fields > label::before,
+.sp-app-modal-dialog .sp-app-fields > label::after,
+.sp-app-modal-dialog .sp-app-fields > label b,
+.sp-app-modal-dialog .sp-app-fields > label .required,
+.sp-app-modal-dialog .sp-app-fields > label .text-danger {
+  content: none !important;
+  display: none !important;
+}
+.sp-app-modal-dialog .sp-app-fields > label {
+  gap: 3px !important;
+  margin: 0 !important;
+  padding: 0 !important;
+}
+.sp-app-modal-dialog .sp-app-fields > label input {
+  margin-top: 0 !important;
+}

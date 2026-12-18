@@ -21,10 +21,12 @@ final class SakiraIkkSupport {
   try{return array_values(array_map(fn($i)=>(string)$i['title'],app(SakiraSheetsClient::class)->tabs($id)));}
   catch(\Throwable $e){if(str_contains($e->getMessage(),'400')||str_contains($e->getMessage(),'Excel')||str_contains($e->getMessage(),'not supported'))return app(SakiraIkkXlsx::class)->tabs($id);throw $e;}
  }
- public function sheet(string $id,string $tab,int $lastRow=300):array {
+ public function sheet(string $id,string $tab,int $lastRow=300,string $lastColumn='M'):array {
   $lastRow=max(300,min(1000,$lastRow));
+  $lastColumn=strtoupper(trim($lastColumn));
+  if(!preg_match('/\\A[A-Z]{1,3}\\z/D',$lastColumn))$lastColumn='M';
   $client=app(SakiraSheetsClient::class);
-  $read=static fn($name)=>$client->read(["'".str_replace("'","''",$name)."'!A1:M".$lastRow],'FORMATTED_VALUE',$id)[0]??[];
+  $read=static fn($name)=>$client->read(["'".str_replace("'","''",$name)."'!A1:".$lastColumn.$lastRow],'FORMATTED_VALUE',$id)[0]??[];
   try{return $read(trim($tab));}
   catch(\Throwable $original){
    $m=$original->getMessage();
@@ -48,6 +50,11 @@ final class SakiraIkkSupport {
   if(str_contains($m,'timed out')||str_contains($m,'cURL'))return 'Koneksi server ke Google belum berhasil. Periksa koneksi lalu coba kembali.';
   return 'Sumber belum terbaca. Gunakan Uji Koneksi pada Atur Sumber Tabel untuk memeriksa file dan tab.';
  }
+ private function columnNumber(string $letters):int {
+  $number=0;
+  foreach(str_split(strtoupper($letters)) as $letter)$number=$number*26+ord($letter)-64;
+  return $number;
+ }
  public function value(array $sheet,string $cell):mixed {
   if(!preg_match('/\A([A-Z]{1,2})([1-9][0-9]{0,3})\z/D',$cell,$m))return null;
   $col=0;foreach(str_split($m[1]) as $c)$col=$col*26+ord($c)-64;
@@ -58,6 +65,20 @@ final class SakiraIkkSupport {
    $unit=trim((string)($row[4]??'Nilai'));$items[]=['name'=>trim($name),'cell'=>'M'.($index+1),'unit'=>in_array($unit,['%','Nilai','Indeks','Kali','Laporan'])?$unit:'Nilai'];
   }return $items;
  }
+
+ private function rowNumericFallback(array $row):mixed {
+  // Prefer the rightmost numeric cell in the same indicator row (columns C onward).
+  // This is only used when the explicitly configured cell is empty.
+  for($i=count($row)-1;$i>=2;$i--){
+   $candidate=$row[$i]??null;
+   if(is_int($candidate)||is_float($candidate))return $candidate;
+   if(is_string($candidate)){
+    $text=trim(str_replace(["\u{00A0}","%"],['',''],$candidate));
+    if($text!=='' && preg_match('/^[+-]?[0-9.,]+$/',$text))return $candidate;
+   }
+  }
+  return null;
+ }
  public function display(mixed $value,string $unit):string {
   if($value===null||$value==='')return '—';
   if(is_string($value)&&str_starts_with(trim($value),'#'))return '—';
@@ -67,9 +88,24 @@ final class SakiraIkkSupport {
  public function read(int $year,int $semester):array {
   $s=$this->settings($year,$semester);$out=['year'=>$year,'semester'=>$semester,'rows'=>[],'url'=>$s['id']?'https://docs.google.com/spreadsheets/d/'.$s['id'].'/edit':'','message'=>null];
   if(!$s['id'])return array_merge($out,['message'=>'Sumber tabel periode ini belum diatur.']);
-  try{$lastRow=300;foreach($s['indicators'] as $i){if(preg_match('/([0-9]+)$/',$i['cell'],$m))$lastRow=max($lastRow,(int)$m[1]);}$sheet=Cache::remember('ikk-support-v3-'.hash('sha256',json_encode([$year,$semester,$s])),60,fn()=>$this->sheet($s['id'],$s['sheet'],$lastRow));
+  try{
+   $lastRow=300;$lastColumn='M';
+   foreach($s['indicators'] as $i){
+    $cell=strtoupper(trim((string)($i['cell']??'')));
+    if(preg_match('/\\A([A-Z]{1,3})([1-9][0-9]{0,5})\\z/D',$cell,$m)){
+     $lastRow=max($lastRow,(int)$m[2]);
+     if($this->columnNumber($m[1])>$this->columnNumber($lastColumn))$lastColumn=$m[1];
+    }
+   }
+   $cacheKey='ikk-support-v5-'.hash('sha256',json_encode([$year,$semester,$s,$lastColumn]));
+   $sheet=Cache::remember($cacheKey,10,fn()=>$this->sheet($s['id'],$s['sheet'],$lastRow,$lastColumn));
    foreach($s['indicators'] as $item){$value=$this->value($sheet,$item['cell']);$name=$item['name'];
-    if(empty($item['manual'])&&preg_match('/([0-9]+)$/',$item['cell'],$m)){$sourceName=$sheet[(int)$m[1]-1][1]??null;if(is_string($sourceName)&&trim($sourceName)!=='')$name=trim($sourceName);}
+    if(preg_match('/([0-9]+)$/',$item['cell'],$m)){
+     $sourceRow=$sheet[(int)$m[1]-1]??[];
+     if(empty($item['manual'])){$sourceName=$sourceRow[1]??null;if(is_string($sourceName)&&trim($sourceName)!=='')$name=trim($sourceName);}
+     // Fallback for source sheets whose value column moved from the configured M column.
+     if($value===null||$value===''){$value=$this->rowNumericFallback($sourceRow);}
+    }
     $out['rows'][]=['name'=>$name,'value'=>$this->display($value,$item['unit'])];}
    $out['message']='Dibaca dari '.$s['sheet'];
   }catch(\Throwable $e){$out['message']=$this->errorMessage($e);}

@@ -15,11 +15,20 @@
 @if($errors->any())
     <div class="message error" role="alert"><strong>Belum tersimpan:</strong><ul>@foreach($errors->all() as $error)<li>{{ $error }}</li>@endforeach</ul></div>
 @endif
-<button @cannot('manage-kinerja') hidden style="display:none!important" aria-hidden="true" @endcannot type="button" class="pa-manage" data-planning-new><span aria-hidden="true">+</span> Kelola tahun &amp; dokumen</button>
 <a class="ph-documents" href="{{ route('dokumen.index') }}">
 <div class="ph-books" aria-hidden="true"><img src="{{ asset('images/sakira-planning-topic-pretty.png') }}" alt=""></div>
 <div class="ph-doc-copy"><span class="ph-eyebrow">DOKUMEN &amp; ARSIP</span><h2>Dokumen Perencanaan Kinerja</h2><p>Rencana aksi kegiatan, rencana kinerja, dan perjanjian kinerja.</p></div><span class="ph-doc-arrow" aria-hidden="true">↗</span></a>
 <div class="ph-section-heading"><h2>Target Kinerja per Tahun</h2><p>Pilih tahun untuk mengakses sasaran, target satker, dan rencana kinerja individu.</p></div>
+<div class="pa-manage-row">
+<button @cannot('manage-kinerja') hidden style="display:none!important" aria-hidden="true" @endcannot type="button" class="pa-manage" data-planning-new><span aria-hidden="true">+</span> Kelola tahun &amp; dokumen</button>
+</div>
+<style>
+/* Tombol kelola berada di bawah judul Target Kinerja, rata kanan dan tidak melebar. */
+body.sakira-shell.planning-design .planning-approved .pa-manage-row{display:flex;justify-content:flex-end;align-items:center;margin:-5px 3px 14px;}
+body.sakira-shell.planning-design .planning-approved .pa-manage-row .pa-manage{display:inline-flex;width:auto;max-width:100%;margin:0;padding:8px 14px;gap:9px;border-radius:999px;white-space:nowrap;}
+body.sakira-shell.planning-design .planning-approved .pa-manage-row .pa-manage>span{flex-basis:27px;width:27px;height:27px;font-size:21px;border-radius:9px;}
+@media(max-width:600px){body.sakira-shell.planning-design .planning-approved .pa-manage-row{margin:0 2px 12px;}}
+</style>
 <div class="plan-grid">
 @forelse($planningYears->sortBy('year', SORT_NUMERIC) as $planningYear)
 <section class="year-card pa-year-{{ ((int) $planningYear->year - 2025) % 4 }}">

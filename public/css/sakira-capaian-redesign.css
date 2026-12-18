@@ -2,3 +2,15 @@
 /* Lebar panel mengikuti area konten dan header aplikasi. */
 .monev-design .yk-page{width:100%;max-width:none;margin:12px 0 0}
 .monev-design .yk-back{width:100%;max-width:none;margin:18px 0 12px}
+/* Pembaruan terbatas sesuai referensi: tambah tahun dan edit tautan di atas gambar. */
+.yk-admin button{display:none!important}
+.yk-years{align-items:center}
+.yk-years .yk-add-year{display:flex;align-items:center;justify-content:center;gap:9px;flex:0 0 auto;min-height:48px;padding:10px 18px;border:1px solid #c99a3b;border-radius:14px;background:#fff8e9;color:#956719;font:inherit;font-size:13px;font-weight:650;white-space:nowrap;cursor:pointer}
+.yk-years .yk-add-year span{font-size:21px;line-height:1}
+.yk-years .yk-add-year:hover{background:#fff0cf;border-color:#b7862d}
+.yk-art-wrap{position:relative;min-width:0;align-self:stretch}
+.yk-art-wrap .yk-art{height:100%}
+.yk-edit-link{position:absolute;z-index:2;top:12px;right:12px;display:inline-flex;align-items:center;gap:7px;padding:9px 14px;border:1px solid #d8c18e;border-radius:24px;background:#006354;color:#fff;font:inherit;font-size:12px;font-weight:650;box-shadow:0 4px 12px #003d3430;cursor:pointer}
+.yk-edit-link:hover{background:#087864}
+.yk-edit-link span{font-size:15px;line-height:1}
+@media(max-width:650px){.yk-years .yk-add-year{min-height:42px;padding:8px 12px;font-size:12px}.yk-edit-link{top:8px;right:8px;padding:8px 11px;font-size:11px}}

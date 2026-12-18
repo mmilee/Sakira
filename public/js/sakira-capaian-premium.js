@@ -8,13 +8,13 @@ if (configNode) {
  function detailTable(container, rows, port = false) {
    const table=document.createElement('table');table.className='live-table';
    const head=document.createElement('thead'),header=document.createElement('tr');
-   for(const name of port?['Wilayah Kerja','Target','Capaian']:['Indikator','Target','Realisasi','Capaian (%)']) {const th=document.createElement('th');th.scope='col';th.textContent=name;header.append(th);}
+   for(const name of port?['Wilayah Kerja','Target','Realisasi','Capaian']:['Indikator','Target','Realisasi','Capaian (%)']) {const th=document.createElement('th');th.scope='col';th.textContent=name;header.append(th);}
    head.append(header);table.append(head);const body=document.createElement('tbody');
    for(const row of rows){
      const tr=document.createElement('tr'),label=document.createElement('td');
      label.textContent=row.label;tr.append(label);
      if(port && /total/i.test(row.label))tr.className='cp-total';
-     for(const key of port?['target','achievement']:['target','actual','achievement']){
+     for(const key of ['target','actual','achievement']){
        const td=document.createElement('td');
        if(key==='achievement'){
          const pill=document.createElement('span');pill.className='cp-value'+(port && row.achievement < row.target?' cp-below':'');pill.textContent=formatNumber(row[key]);td.append(pill);
@@ -34,11 +34,11 @@ if (configNode) {
      let rows = data[key] || [];
      if (key === 'ports') {
        rows = rows.filter(row => !/^total(?:\s|$)/i.test(String(row.label).trim()));
-       if (rows.length === 7) rows = rows.map((row,index) => ({...row,label:names[index]}));
+       if (rows.length === 7) rows = rows.map((row,index) => ({...row,label:String(row.label||'').trim() ? row.label : names[index]}));
      }
      detailTable(container,rows,key==='ports');
    }
-   const row=data.entry[0];
+   const row=data.entry[0]||{};
    for(const [id,value] of [['cp-target',row.target],['cp-actual',row.actual],['cp-achievement',row.achievement]]){
      const node=document.getElementById(id);if(node)node.textContent=formatNumber(value)+(id==='cp-achievement'?'%':'');
    }

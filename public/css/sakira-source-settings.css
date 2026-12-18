@@ -174,3 +174,229 @@ body.sakira-shell.sakira-oval #sk-settings fieldset[data-sk-mapping] .sk-seven-c
 body.sakira-shell.sakira-oval #sk-settings fieldset[data-sk-mapping] .sk-cells-grid{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:10px!important}
 body.sakira-shell.sakira-oval #sk-settings fieldset[data-sk-mapping] label.sk-tab-field{display:flex!important;width:100%!important;margin:12px 0!important}
 @media(max-width:600px){body.sakira-shell.sakira-oval #sk-settings fieldset[data-sk-mapping] .sk-advanced>.sk-map-grid{grid-template-columns:1fr!important}}
+
+/* SaKiRa 2026: refined emerald-gold settings modal, preserving the existing form and data fields. */
+#sk-settings{
+  --sk-emerald:#005b49;--sk-emerald-deep:#004638;--sk-gold:#c99a2e;--sk-cream:#fffaf0;--sk-line:#e8d7ae;
+  width:min(1160px,calc(100vw - 36px));max-width:1160px;max-height:calc(100dvh - 28px);
+  border:1px solid var(--sk-gold);border-radius:26px;background:var(--sk-cream);color:#064b40;
+  box-shadow:0 22px 65px #002d2945;overflow:hidden
+}
+#sk-settings::backdrop{background:#002d2978;backdrop-filter:blur(2px)}
+#sk-settings #sk-form{max-height:calc(100dvh - 30px);background:linear-gradient(145deg,#fffdf7 0%,#f8f5e9 100%)}
+#sk-settings header{
+  position:relative;isolation:isolate;align-items:center;padding:20px 28px 18px;
+  background:linear-gradient(110deg,var(--sk-emerald-deep),#00745f 72%,#00604f);border-bottom:2px solid var(--sk-gold);color:#fffaf0
+}
+#sk-settings header:after{content:"";position:absolute;z-index:-1;right:0;top:0;width:36%;height:100%;opacity:.22;
+  background:repeating-linear-gradient(45deg,transparent 0 13px,#d8b34f 13px 15px,transparent 15px 27px),repeating-linear-gradient(-45deg,transparent 0 18px,#d8b34f 18px 20px,transparent 20px 36px);
+  clip-path:polygon(25% 0,100% 0,100% 100%,0 100%)}
+#sk-settings header small{background:#f2d477;color:#60480d;border-radius:20px;padding:5px 13px;font-size:10px;font-weight:800;letter-spacing:.08em}
+#sk-settings h2{color:#fff8e7;font-family:Georgia,serif;font-size:25px;margin:7px 0 4px;letter-spacing:.01em}
+#sk-settings h2 svg{color:#f0c95e}
+#sk-settings header p{color:#e5f0e8;font-size:12px}
+#sk-settings #sk-close{border-color:#d6b85f;color:#fff2c4;border-radius:50%;width:38px;height:38px;background:#ffffff12}
+#sk-settings .sk-period-toolbar{padding:12px 24px;background:#fffaf0;border-block:0;border-bottom:1px solid var(--sk-line);gap:16px}
+#sk-settings .sk-period-toolbar label{gap:9px;color:#075345;font-weight:700}
+#sk-settings .sk-period-toolbar select{border:1px solid #d8c18a;border-radius:18px;background:#fffdf8;padding:8px 13px;color:#064b40}
+#sk-settings #sk-add-year{border:1px solid #c99a2e;border-radius:18px;background:linear-gradient(135deg,#08765d,#004b3d);color:#fff8e7;padding:9px 15px;font-size:12px;font-weight:700}
+#sk-settings .sk-period-toolbar span{color:#856a2e;font-weight:600}
+#sk-settings .sk-settings-tabs{margin:0 24px;border-bottom:1px solid var(--sk-line);gap:4px}
+#sk-settings .sk-settings-tabs button{border:0;border-radius:18px 18px 0 0;min-width:145px;padding:12px 22px;color:#075345;background:transparent;font-weight:700}
+#sk-settings .sk-settings-tabs [aria-selected=true]{background:linear-gradient(135deg,#08765d,#004b3d);color:#fff;border:1px solid var(--sk-gold);box-shadow:0 4px 10px #005b4920}
+#sk-settings .sk-dialog-body{padding:14px 24px 18px;overflow:auto}
+#sk-settings .sk-connection-summary{border:1px solid #d9e6d9;border-radius:16px;background:#eff6ed;margin:0 0 12px;padding:11px 16px}
+#sk-settings .sk-settings-columns{grid-template-columns:245px minmax(0,1fr);gap:14px;align-items:stretch}
+#sk-settings .sk-source-nav,#sk-settings .sk-source-editor,#sk-settings #sk-connection-panel{border:1px solid #e5d7b6;border-radius:20px;background:#fffdf7;box-shadow:0 3px 10px #4e3c1010}
+#sk-settings .sk-source-nav{padding:14px;background:linear-gradient(180deg,#fffdf7,#f8f3e7)}
+#sk-settings .sk-source-nav h3{color:#89713e;margin:13px 0 6px;font-size:10px}
+#sk-settings .sk-source-nav button{border-radius:12px;padding:9px 10px;border-bottom:1px solid #eee7d8;color:#075345;font-size:12px}
+#sk-settings .sk-source-nav button[aria-pressed=true]{background:linear-gradient(110deg,#08765d,#005342);border-color:#c99a2e;color:#fff9e9;box-shadow:0 4px 10px #005b4920}
+#sk-settings .sk-source-editor{padding:15px 17px;background:linear-gradient(145deg,#fffefa,#fbf7ed)}
+#sk-settings .sk-source-editor h3{font-family:Georgia,serif;font-size:18px;margin:0 0 10px;color:#075345}
+#sk-settings .sk-source-editor>p{margin:0 0 8px;line-height:1.35}
+#sk-settings #sk-chart-settings{color:#98721e;font-weight:600;text-decoration:none}
+#sk-settings .sk-mapping fieldset{padding:0;margin:0}
+#sk-settings .sk-mapping legend{font-size:16px;padding:0 0 10px;margin:0 0 10px;border-radius:14px;line-height:1.35}
+#sk-settings .sk-mapping legend label{display:flex;align-items:center;gap:9px;padding:11px 13px;border-radius:14px;background:linear-gradient(100deg,#eef6ed,#dceee2);color:#064b40}
+#sk-settings .sk-mapping legend input{accent-color:#00614e}
+#sk-settings label.sk-tab-field,#sk-settings .sk-field{gap:5px;margin:0 0 11px;font-size:12px;color:#075345}
+#sk-settings input:not([type=checkbox]):not([type=hidden]),#sk-settings select{border:1px solid #cdbd95;border-radius:13px;background:#fffefa;color:#164d42;padding:9px 12px;font-size:13px;min-height:39px}
+#sk-settings .sk-advanced{margin:8px 0 0;padding:0;border:0}
+#sk-settings .sk-advanced>summary{display:none}
+#sk-settings .sk-map-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 14px;margin-top:0;align-items:start}
+#sk-settings .sk-map-grid label{gap:5px;font-size:12px;color:#075345}
+#sk-settings .sk-map-grid small{font-size:10px;line-height:1.35;color:#718078}
+#sk-settings .sk-map-grid label:has([name="number_format"]){grid-column:1/-1}
+#sk-settings .sk-seven-help{margin:0 0 9px;padding:9px 11px;background:#f0f6ed;border:1px solid #dce9d9}
+#sk-settings .sk-seven-cells{grid-column:1/-1}
+#sk-settings .sk-cells-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
+#sk-settings .sk-ready-box{margin-top:12px;padding:11px 14px;border:1px solid #cfe3d5;border-radius:14px;background:#eaf4eb}
+#sk-settings .sk-ready-box small{color:#8b6a22}
+#sk-settings .sk-source-preview,#sk-settings .sk-formula{margin-top:12px;padding:12px;border:1px solid #d5e6d6;background:#eef6ed}
+#sk-settings #sk-result{margin-top:8px}
+#sk-settings footer{padding:12px 24px;background:#fffdf7;border-top:1px solid var(--sk-line)}
+#sk-settings footer button{border:1px solid #c7b27b;border-radius:18px;padding:10px 18px;background:#fffdf7;color:#075345;font-weight:650}
+#sk-settings footer #sk-test{border-color:#9bbcaf}
+#sk-settings footer #sk-save{border:1px solid var(--sk-gold);border-radius:22px;background:linear-gradient(120deg,#08765d,#004b3d);color:#fff9e8;padding-inline:22px;box-shadow:0 4px 10px #005b4920}
+@media(max-width:760px){
+ #sk-settings{width:calc(100vw - 16px);max-height:calc(100dvh - 16px);border-radius:18px}
+ #sk-settings #sk-form{max-height:calc(100dvh - 18px)}
+ #sk-settings header{padding:15px 17px}
+ #sk-settings h2{font-size:20px}
+ #sk-settings .sk-period-toolbar{padding:10px 14px;gap:10px}
+ #sk-settings .sk-settings-tabs{margin:0 14px}
+ #sk-settings .sk-dialog-body{padding:10px 14px}
+ #sk-settings .sk-settings-columns{grid-template-columns:1fr}
+ #sk-settings .sk-source-nav{display:block;max-height:180px;overflow:auto}
+ #sk-settings .sk-source-nav h3{display:block}
+ #sk-settings .sk-source-nav button{width:100%;white-space:normal}
+ #sk-settings footer{padding:10px 14px}
+}
+@media(max-width:430px){#sk-settings .sk-map-grid{grid-template-columns:1fr}#sk-settings .sk-map-grid label:has([name="number_format"]){grid-column:auto}#sk-settings .sk-cells-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+/* SaKiRa final compact mapping layout: keep every original field visible and close together. */
+#sk-settings .sk-settings-columns{grid-template-columns:210px minmax(0,1fr)!important;gap:12px!important;align-items:start!important}
+#sk-settings .sk-source-nav{padding:12px!important}
+#sk-settings .sk-source-editor{padding:14px!important;min-width:0!important;overflow:visible!important}
+#sk-settings .sk-mapping{display:block!important;min-width:0!important}
+#sk-settings .sk-mapping fieldset[data-sk-mapping]:not([hidden]){display:block!important;min-width:0!important;margin:0!important;padding:0!important}
+#sk-settings .sk-mapping legend{display:block!important;float:none!important;width:100%!important;margin:0 0 10px!important;padding:0!important;font-size:14px!important;line-height:1.35!important}
+#sk-settings .sk-mapping legend label{padding:9px 12px!important;border-radius:13px!important}
+#sk-settings .sk-mapping details.sk-advanced{display:block!important;margin:8px 0!important;padding:0!important}
+#sk-settings .sk-mapping details.sk-advanced>summary{display:list-item!important;margin:0 0 7px!important;padding:5px 0!important;font-size:11px!important;color:#8a6a22!important;cursor:pointer}
+#sk-settings .sk-mapping details.sk-advanced:not([open])>*:not(summary){display:none!important}
+#sk-settings .sk-mapping label.sk-tab-field{display:flex!important;flex-direction:column!important;width:100%!important;max-width:none!important;margin:8px 0 10px!important;gap:5px!important}
+#sk-settings .sk-mapping .sk-map-grid{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:9px 12px!important;margin:8px 0 0!important;width:100%!important;align-items:start!important}
+#sk-settings .sk-mapping .sk-map-grid>label{display:flex!important;flex-direction:column!important;min-width:0!important;margin:0!important;gap:4px!important}
+#sk-settings .sk-mapping .sk-map-grid>label:has([name="number_format"]){grid-column:1/-1!important}
+#sk-settings .sk-mapping .sk-seven-cells{display:block!important;grid-column:1/-1!important;margin:0!important;padding:10px!important}
+#sk-settings .sk-mapping .sk-cells-grid{display:grid!important;grid-template-columns:repeat(4,minmax(0,1fr))!important;gap:7px!important}
+#sk-settings .sk-mapping input:not([type=checkbox]):not([type=hidden]),#sk-settings .sk-mapping select{min-height:36px!important;padding:8px 10px!important;border-radius:11px!important}
+#sk-settings .sk-mapping .sk-map-grid small{font-size:10px!important;line-height:1.3!important}
+#sk-settings .sk-ready-box{margin-top:9px!important;padding:9px 12px!important}
+#sk-settings #sk-result{margin-top:7px!important}
+@media(max-width:760px){
+ #sk-settings .sk-settings-columns{grid-template-columns:1fr!important;gap:9px!important}
+ #sk-settings .sk-source-nav{max-height:155px!important;overflow:auto!important}
+ #sk-settings .sk-mapping .sk-map-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important}
+}
+@media(max-width:480px){
+ #sk-settings .sk-mapping .sk-map-grid{grid-template-columns:1fr!important}
+ #sk-settings .sk-mapping .sk-map-grid>label:has([name="number_format"]){grid-column:auto!important}
+ #sk-settings .sk-mapping .sk-cells-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important}
+}
+
+/* FIX FINAL: restore the mapping form to normal document flow.
+   Earlier oval-theme rules forced the fieldset/details into CSS grid/contents,
+   which separated the tab field from its advanced fields and created large gaps. */
+body.sakira-shell.sakira-oval #sk-settings .sk-settings-columns,
+#sk-settings .sk-settings-columns{
+  grid-template-columns:210px minmax(0,1fr)!important;
+  gap:12px!important;
+  align-items:stretch!important;
+  width:100%!important;
+  min-width:0!important;
+}
+body.sakira-shell.sakira-oval #sk-settings .sk-source-editor,
+#sk-settings .sk-source-editor{
+  display:block!important;
+  width:100%!important;
+  max-width:100%!important;
+  min-width:0!important;
+  overflow-x:hidden!important;
+  overflow-y:visible!important;
+}
+body.sakira-shell.sakira-oval #sk-settings .sk-mapping,
+#sk-settings .sk-mapping{
+  display:block!important;
+  width:100%!important;
+  max-width:100%!important;
+  min-width:0!important;
+}
+body.sakira-shell.sakira-oval #sk-settings fieldset[data-sk-mapping]:not([hidden]),
+#sk-settings fieldset[data-sk-mapping]:not([hidden]){
+  display:block!important;
+  float:none!important;
+  position:relative!important;
+  width:100%!important;
+  max-width:100%!important;
+  min-width:0!important;
+  margin:0!important;
+  padding:0!important;
+  border:0!important;
+  clear:both!important;
+}
+body.sakira-shell.sakira-oval #sk-settings fieldset[data-sk-mapping] details.sk-advanced,
+#sk-settings fieldset[data-sk-mapping] details.sk-advanced{
+  display:block!important;
+  width:100%!important;
+  max-width:100%!important;
+  min-width:0!important;
+  margin:8px 0 10px!important;
+  padding:0!important;
+  position:static!important;
+}
+body.sakira-shell.sakira-oval #sk-settings fieldset[data-sk-mapping] details.sk-advanced>summary,
+#sk-settings fieldset[data-sk-mapping] details.sk-advanced>summary{
+  display:list-item!important;
+  width:auto!important;
+  margin:0 0 6px!important;
+  padding:4px 0!important;
+}
+body.sakira-shell.sakira-oval #sk-settings fieldset[data-sk-mapping] label.sk-tab-field,
+#sk-settings fieldset[data-sk-mapping] label.sk-tab-field{
+  display:flex!important;
+  flex-direction:column!important;
+  width:100%!important;
+  max-width:100%!important;
+  min-width:0!important;
+  margin:7px 0 9px!important;
+  gap:5px!important;
+}
+body.sakira-shell.sakira-oval #sk-settings fieldset[data-sk-mapping] .sk-map-grid,
+#sk-settings fieldset[data-sk-mapping] .sk-map-grid{
+  display:grid!important;
+  grid-template-columns:repeat(2,minmax(0,1fr))!important;
+  gap:9px 12px!important;
+  width:100%!important;
+  max-width:100%!important;
+  min-width:0!important;
+  margin:7px 0 0!important;
+  align-items:start!important;
+}
+body.sakira-shell.sakira-oval #sk-settings fieldset[data-sk-mapping] .sk-map-grid>label,
+#sk-settings fieldset[data-sk-mapping] .sk-map-grid>label{
+  display:flex!important;
+  flex-direction:column!important;
+  width:100%!important;
+  min-width:0!important;
+  margin:0!important;
+  gap:4px!important;
+}
+body.sakira-shell.sakira-oval #sk-settings fieldset[data-sk-mapping] .sk-map-grid>label:has([name="number_format"]),
+#sk-settings fieldset[data-sk-mapping] .sk-map-grid>label:has([name="number_format"]){
+  grid-column:1/-1!important;
+}
+body.sakira-shell.sakira-oval #sk-settings .sk-ready-box,
+#sk-settings .sk-ready-box{
+  width:100%!important;
+  max-width:100%!important;
+  margin:10px 0 0!important;
+}
+body.sakira-shell.sakira-oval #sk-settings .sk-source-editor p,
+#sk-settings .sk-source-editor p{
+  overflow-wrap:anywhere!important;
+}
+@media(max-width:760px){
+  body.sakira-shell.sakira-oval #sk-settings .sk-settings-columns,
+  #sk-settings .sk-settings-columns{grid-template-columns:1fr!important;gap:9px!important}
+  body.sakira-shell.sakira-oval #sk-settings fieldset[data-sk-mapping] .sk-map-grid,
+  #sk-settings fieldset[data-sk-mapping] .sk-map-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important}
+}
+@media(max-width:480px){
+  body.sakira-shell.sakira-oval #sk-settings fieldset[data-sk-mapping] .sk-map-grid,
+  #sk-settings fieldset[data-sk-mapping] .sk-map-grid{grid-template-columns:1fr!important}
+  body.sakira-shell.sakira-oval #sk-settings fieldset[data-sk-mapping] .sk-map-grid>label:has([name="number_format"]),
+  #sk-settings fieldset[data-sk-mapping] .sk-map-grid>label:has([name="number_format"]){grid-column:auto!important}
+}

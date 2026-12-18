@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 520" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="emerald" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#087b5c"/><stop offset=".5" stop-color="#005641"/><stop offset="1" stop-color="#003e31"/></linearGradient>
+    <linearGradient id="edge"><stop stop-color="#f4df9c"/><stop offset=".6" stop-color="#c8a44e"/><stop offset="1" stop-color="#efdc91"/></linearGradient>
+    <clipPath id="panel"><path d="M0 0H600C549 120 674 350 636 520H0Z"/></clipPath>
+  </defs>
+  <path d="M0 0H600C549 120 674 350 636 520H0Z" fill="url(#emerald)"/>
+  <g clip-path="url(#panel)">
+    <path d="M332-60C403 28 472 88 508 175L611 439 581 520H635L646 366 514 108 421-60Z" fill="#009b76" opacity=".115"/>
+    <path d="M579-20C530 134 654 362 616 540" fill="none" stroke="#139978" stroke-width="19" opacity=".3"/>
+    <path d="M556-20C510 139 635 355 598 540" fill="none" stroke="#006d53" stroke-width="16" opacity=".28"/>
+  </g>
+  <path d="M600 0C549 120 674 350 636 520" fill="none" stroke="url(#edge)" stroke-width="4"/>
+</svg>

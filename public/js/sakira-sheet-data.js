@@ -1,4 +1,12 @@
 export function normalizeSheet(table) {
+  if (table?.format === 'sakira-cell-mapping') {
+    return {
+      entry: Array.isArray(table.entry) ? table.entry : [],
+      ports: Array.isArray(table.ports) ? table.ports : [],
+      management: Array.isArray(table.management) ? table.management : [],
+      regions: []
+    };
+  }
   if (table?.format === 'sakira-nv9-2026') {
     if (!Array.isArray(table.indicators) || table.indicators.length !== 7 || !Array.isArray(table.regions) || table.regions.length !== 7) throw new Error('Data NV9 belum lengkap.');
     if (!Array.isArray(table.ports) || table.ports.length !== 7 || !table.total) throw new Error('Capaian wilayah NV9 belum lengkap.');

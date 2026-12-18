@@ -10,8 +10,8 @@ $conversation=[
 'kemenkeu'=>['Monev Kemenkeu membantu pemantauan anggaran dan kinerja keuangan.','Pilih tahun dan bulan untuk mengakses data serta dokumen pendukungnya.']
 ][$module];
 @endphp
-<link rel="stylesheet" href="{{ asset('css/sakira-monev-monthly.css') }}?v=20261030-semester-floral-1">
-<section class="mm-page" data-mm-root data-year="{{ $year }}" data-month="{{ $month }}" data-label="{{ $meta['label'] }}" data-pdf-module="{{ asset('js/pdfjs/pdf.mjs') }}" data-pdf-worker="{{ asset('js/pdfjs/pdf.worker.mjs') }}">
+<link rel="stylesheet" href="{{ asset('css/sakira-monev-monthly.css') }}?v=20261112-cover-raw-response-10">
+<section class="mm-page" data-mm-root data-year="{{ $year }}" data-month="{{ $month }}" data-label="{{ $meta['label'] }}" data-pdf-module="{{ asset('js/pdfjs/pdf.js') }}" data-pdf-worker="{{ asset('js/pdfjs/pdf.worker.js') }}">
 <header class="mm-hero mm-hero-conversation" style="--photo:url('{{ asset('images/'.$meta['image']) }}')"><small>SAKIRA / PELAPORAN KINERJA</small><h1>{{ $meta['title'] }}</h1><p>{{ $meta['description'] }}</p>
 <div class="mm-conversation" data-mm-conversation data-male="{{ $conversation[0] }}" data-female="{{ $conversation[1] }}"><div class="mm-face-stack" aria-hidden="true"><span class="mm-face mm-male is-speaking"></span><span class="mm-face mm-female"></span></div><div class="mm-speech"><p>{{ $conversation[0] }}</p></div></div></header>
 @if(session('monthly_status'))<p class="mm-feedback" role="status">{{ session('monthly_status') }}</p>@endif
@@ -26,7 +26,7 @@ $conversation=[
 </div>
 <div class="mm-annual-copy"><p>{{ $meta['description'] }}</p>@if($module==='pemantik')<small class="mm-deadline"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><rect x="4" y="5" width="16" height="16" rx="2"/><path d="M8 3v4m8-4v4M4 10h16m-11 4h2m2 0h2m-6 3h2m2 0h2"/></svg><span>Tanggal 1–10 setiap bulan</span></small>@endif
 @if(!$annualUrl)<small>Tautan tahunan belum tersedia.</small>@endif
-@if($module==='bappenas' || $module==='kemenkeu')<a class="mm-achievement-link" href="{{ route($module==='bappenas'?'pelaporan.bappenas.2025':'pelaporan.kemenkeu.2025') }}">Capaian Tahun 2025 ↗</a>@endif
+
 </div></section>
 <section class="mm-monthly mm-panel" aria-labelledby="mm-monthly-heading">
 <header class="mm-panel-heading"><span class="mm-heading-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><rect x="4" y="5" width="16" height="16" rx="2"/><path d="M8 3v4m8-4v4M4 10h16m-11 4h2m2 0h2m-6 3h2m2 0h2"/></svg></span><h2 id="mm-monthly-heading">Dokumen Bulanan</h2><span class="mm-badge">{{ $year }}</span></header>
@@ -40,8 +40,20 @@ $conversation=[
 <details class="mm-month-group" name="monev-months" data-mm-month="{{ $n }}" @if($month===$n) open @endif><summary><span class="mm-month-calendar" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><rect x="4" y="5" width="16" height="16" rx="2"/><path d="M8 3v4m8-4v4M4 10h16m-11 4h2m2 0h2m-6 3h2m2 0h2"/></svg></span><span class="mm-month-name">{{ $name }}</span><svg class="mm-month-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary><div class="mm-month-documents">
 @forelse($groups->get($n,collect()) as $doc)
 <article class="mm-document">
-@if($admin)<button type="button" class="mm-edit" aria-label="Ubah {{ $doc->title }}" data-mm-edit data-id="{{ $doc->id }}" data-title="{{ $doc->title }}" data-description="{{ $doc->description }}" data-date="{{ $doc->document_date ?? '' }}" data-month="{{ $n }}">✎</button>@endif
-<a href="{{ route('monev.monthly.file',['module'=>$module,'document'=>$doc->id,'kind'=>'pdf']) }}" target="_blank" rel="noopener noreferrer" aria-label="Buka PDF {{ $doc->title }}"><div class="mm-cover"><img loading="lazy" src="{{ $doc->cover_path ? route('monev.monthly.file',['module'=>$module,'document'=>$doc->id,'kind'=>'cover']) : asset('images/sakira-monthly-cover.svg') }}" alt="Sampul {{ $doc->title }}"></div><div class="mm-nameplate"><h3>{{ $doc->title }}</h3><span>{{ !empty($doc->document_date) ? \Carbon\Carbon::parse($doc->document_date)->locale('id')->translatedFormat('j F Y') : ($months[$n].' '.$year) }}</span></div></a>
+@if($admin)<div class="mm-card-actions">
+<button type="button" class="mm-edit" aria-label="Ubah {{ $doc->title }}" title="Edit dokumen" data-mm-edit data-id="{{ $doc->id }}" data-title="{{ $doc->title }}" data-description="{{ $doc->description }}" data-date="{{ $doc->document_date ?? '' }}" data-month="{{ $n }}">✎</button>
+<form method="POST" action="{{ route('monev.monthly.destroy',['module'=>$module,'document'=>$doc->id]) }}" onsubmit="return confirm('Hapus dokumen {{ addslashes($doc->title) }}? File PDF dan sampulnya juga akan dihapus.');">@csrf @method('DELETE')
+<button type="submit" class="mm-delete" aria-label="Hapus {{ $doc->title }}" title="Hapus dokumen"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 6h18M8 6V4h8v2m3 2-1 14H6L5 6m4 4v6m6-6v6"/></svg></button></form></div>@endif
+<a href="{{ route('monev.monthly.file',['module'=>$module,'document'=>$doc->id,'kind'=>'pdf']) }}" target="_blank" rel="noopener noreferrer" aria-label="Buka PDF {{ $doc->title }}"><div class="mm-cover"><img
+    loading="lazy"
+    decoding="async"
+    src="{{ $doc->cover_path ? route('monev.monthly.file',['module'=>$module,'document'=>$doc->id,'kind'=>'cover']).'?v='.rawurlencode((string)$doc->cover_path).'&r=raw-image-20261112' : asset('images/sakira-monthly-cover.svg') }}"
+    alt="Sampul {{ $doc->title }}"
+    data-pdf-url="{{ route('monev.monthly.file',['module'=>$module,'document'=>$doc->id,'kind'=>'pdf']) }}"
+    data-cover-needs-render="{{ $doc->cover_path ? '0' : '1' }}"
+    width="589"
+    height="900"
+></div><div class="mm-nameplate"><h3>{{ $doc->title }}</h3><span>{{ !empty($doc->document_date) ? \Carbon\Carbon::parse($doc->document_date)->locale('id')->translatedFormat('j F Y') : ($months[$n].' '.$year) }}</span></div></a>
 @if($doc->description)<details class="mm-description"><summary>Deskripsi</summary><p>{{ $doc->description }}</p></details>@endif
 </article>
 @empty<p class="mm-empty">Belum ada PDF.</p>@endforelse
@@ -58,7 +70,7 @@ $conversation=[
 <label>Tanggal dokumen (opsional)<input type="date" name="document_date"></label>
 <label>Judul dokumen<input name="title" maxlength="160" required></label>
 <label class="mm-upload">File PDF<input type="file" name="pdf" accept="application/pdf,.pdf" required><small>Maksimal 20 MB. Saat mengedit, kosongkan untuk mempertahankan PDF.</small></label>
-<label>Sampul (opsional)<input type="file" name="cover" accept="image/png,image/jpeg,image/webp"><small>Pilih gambar untuk mengganti sampul. Jika kosong, gunakan halaman pertama PDF bila tersedia.</small></label>
+<div class="mm-auto-cover-note">Sampul dibuat otomatis dari halaman pertama PDF. Tidak perlu mengunggah gambar sampul.</div>
 <div class="mm-cover-preview" hidden><img alt="Pratinjau sampul"><small data-mm-cover-status></small></div><input type="file" name="generated_cover" hidden tabindex="-1" accept="image/jpeg">
 <label>Deskripsi (opsional)<textarea name="description" maxlength="1000" rows="2"></textarea></label><p class="mm-form-status" role="status"></p></div>
 <footer><button type="button" data-mm-close>Batal</button><button type="submit" class="mm-primary">Simpan PDF</button></footer></form></dialog>
@@ -66,5 +78,5 @@ $conversation=[
 <dialog data-sakira-motion="off" id="mm-add-year" class="mm-dialog mm-small" aria-labelledby="mm-year-title"><form method="POST" action="{{ route('monev.monthly.year',['module'=>$module]) }}">@csrf<header><h2 id="mm-year-title">Tambah Tahun</h2><button type="button" data-mm-close aria-label="Tutup">×</button></header><div class="mm-form-body"><label>Tahun<input name="year" type="number" min="2025" max="2099" required></label><input type="hidden" name="month" value="{{ $month ?: 1 }}"></div><footer><button type="button" data-mm-close>Batal</button><button class="mm-primary" type="submit">Simpan</button></footer></form></dialog>
 @endif
 </section>
-<script src="{{ asset('js/sakira-monev-monthly.js') }}?v=20261030-semester-floral-1" defer></script>
+<script src="{{ asset('js/sakira-monev-monthly.js') }}?v=20261112-cover-fallback-11" defer></script>
 @endsection

@@ -1,0 +1,80 @@
+/* SaKiRa Kinerja Layanan — scoped to this component only. */
+html body #ikk-support.sl-panel{position:relative;isolation:isolate;box-sizing:border-box;margin:22px 0;padding:0!important;overflow:hidden;width:100%;border:1px solid #d6b86e;border-radius:22px;background:#fffdf6;color:#064e3e;box-shadow:0 5px 18px #164f3e08;font-family:'Segoe UI',Arial,sans-serif;--sl-flower:url('../images/sakira-ornamen-gold.png')}
+#ikk-support.sl-panel *{box-sizing:border-box}
+#ikk-support.sl-panel [hidden]{display:none!important}
+html body #ikk-support.sl-panel>.sl-header{position:relative;isolation:isolate;overflow:hidden;display:flex;align-items:flex-start;justify-content:space-between;flex-wrap:wrap;gap:14px;min-height:0;padding:19px 22px;border-bottom:1px solid #bf9f49;background:linear-gradient(110deg,#0b7056,#004435);color:#fffbed}
+html body #ikk-support.sl-panel>.sl-header::before{display:none}
+html body #ikk-support.sl-panel>.sl-header::after{content:'';position:absolute;inset:2px 2px auto auto;width:260px;height:87px;border:0;background:var(--sl-flower) center/contain no-repeat;opacity:.075;pointer-events:none;z-index:0}
+#ikk-support.sl-panel .sl-heading{position:relative;z-index:1;flex:1 1 330px;min-width:0}
+#ikk-support.sl-panel .sl-header-flower{position:absolute;right:20px;bottom:10px;width:138px;height:46px;background:var(--sl-flower) center/contain no-repeat;opacity:.85;z-index:0;pointer-events:none}
+#ikk-support.sl-panel .sl-eyebrow{margin-bottom:5px;color:#efd48a;font-size:11px;font-weight:500;line-height:1.5;letter-spacing:1.5px}
+html body #ikk-support.sl-panel>.sl-header h2{margin:0 0 10px!important;padding:0!important;color:#fffbed!important;font:600 27px/1.22 Georgia,'Times New Roman',serif!important;letter-spacing:-.35px;text-wrap:wrap}
+#ikk-support.sl-panel .sl-title-tail{display:inline-block;color:#f3d789;font-size:1em;font-weight:600;letter-spacing:.05px;white-space:nowrap}
+#ikk-support.sl-panel .sl-title-tail em{padding:0 2px;font-weight:400}
+html body #ikk-support.sl-panel>.sl-header .sl-period{display:inline-flex;margin:0;padding:4px 10px;border:1px solid #b99d54;border-radius:999px;color:#f6e1a8;font:400 11px/1.5 'Segoe UI',Arial,sans-serif}
+#ikk-support.sl-panel .sl-header-actions{position:relative;z-index:1;display:flex;align-items:center;gap:9px}
+#ikk-support.sl-panel .sl-switch{display:flex;gap:3px;padding:3px;border:1px solid #bca35e;border-radius:999px;background:#004333}
+#ikk-support.sl-panel .sl-switch button{min-height:32px;padding:6px 14px;border:0;border-radius:999px;background:transparent;color:#f6ecd1;font:500 12px/1.4 'Segoe UI',Arial,sans-serif;cursor:pointer}
+#ikk-support.sl-panel .sl-switch button[aria-pressed=true]{background:#fff4d2;color:#064b3b}
+#ikk-support.sl-panel .sl-switch button:hover{background:#f9e3a629}
+#ikk-support.sl-panel .sl-switch button[aria-pressed=true]:hover{background:#fff4d2}
+html body #ikk-support.sl-panel .sl-header .is-source{display:grid;place-items:center;flex:0 0 34px;width:34px;height:34px;background:#fff4d2;color:#064b3b;border:1px solid #d7b35f;font:400 21px/1 'Segoe UI',Arial,sans-serif;box-shadow:none;text-decoration:none;border-radius:50%}
+#ikk-support.sl-panel .sl-body{padding:12px 17px 9px}
+#ikk-support.sl-panel .sl-source{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:5px;padding:7px 10px;border-radius:10px;background:#f0f4e8;color:#526e59;font:400 11px/1.5 'Segoe UI',Arial,sans-serif}
+html body #ikk-support.sl-panel .sl-source [data-is-status]{margin:0;padding:0;color:#526e59;font:400 11px/1.5 'Segoe UI',Arial,sans-serif;overflow-wrap:anywhere}
+#ikk-support.sl-panel [data-sl-count]{flex:none;padding:2px 8px;border-radius:999px;background:#e0ead6;color:#31583e;font-weight:500}
+#ikk-support.sl-panel .sl-chart{width:100%;min-width:0}
+#ikk-support.sl-panel .sl-chart-row{position:relative}
+#ikk-support.sl-panel .sl-chart-row+.sl-chart-row{margin-top:14px}
+#ikk-support.sl-panel .sl-hit-area{position:absolute;left:64px;right:10px;top:var(--sl-hit-top,28px);height:var(--sl-hit-height,244px);display:grid;grid-template-columns:repeat(var(--sl-columns),minmax(0,1fr))}
+#ikk-support.sl-panel .sl-hit{display:block;width:100%;height:100%;min-width:0;padding:0;border:0;background:transparent;border-radius:0;cursor:pointer}
+#ikk-support.sl-panel .sl-hit:hover{background:#08765a07}
+#ikk-support.sl-panel .sl-chart-svg{display:block;width:100%;height:auto;overflow:visible;font-family:'Segoe UI',Arial,sans-serif}
+#ikk-support.sl-panel .sl-chart-svg text{fill:#315d4d;font-size:12px;font-weight:400}
+#ikk-support.sl-panel .sl-chart-svg .sl-value{fill:#005343;font-size:var(--sl-value-size,15px);font-weight:700;font-variant-numeric:tabular-nums;paint-order:stroke;stroke:#fffdf6;stroke-width:4px;stroke-linejoin:round}
+#ikk-support.sl-panel .sl-chart-svg .sl-axis{fill:#315f50;font-size:var(--sl-axis-size,12px)}
+#ikk-support.sl-panel .sl-chart-svg .axis-title{font-size:12px}
+#ikk-support.sl-panel .sl-chart-svg .sl-curve{fill:none;stroke:#d59b13;stroke-width:3;stroke-linejoin:round;stroke-linecap:round;pointer-events:none}
+#ikk-support.sl-panel .sl-chart-svg .sl-cap{stroke:#dfad28;stroke-width:6;stroke-linecap:round;pointer-events:none}
+#ikk-support.sl-panel .sl-chart-svg .sl-grid{stroke:#dce8e2;stroke-width:1}
+#ikk-support.sl-panel .sl-chart-svg .sl-frame{fill:none;stroke:none}
+#ikk-support.sl-panel .sl-pager{display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:12px;margin:4px 0 9px;font:400 12px/1.5 'Segoe UI',Arial,sans-serif}
+#ikk-support.sl-panel .sl-pager button{min-height:32px;padding:5px 12px;border:1px solid #d5b977;border-radius:999px;background:#fffdf6;color:#075b46;font:500 12px/1.5 'Segoe UI',Arial,sans-serif;cursor:pointer}
+#ikk-support.sl-panel .sl-pager button:hover:not(:disabled){background:#edf3e5}
+#ikk-support.sl-panel .sl-pager button:disabled{color:#8b9687;border-color:#e2e3d2;cursor:default;opacity:.65}
+#ikk-support.sl-panel [data-sl-range]{color:#65775f;font-variant-numeric:tabular-nums}
+#ikk-support.sl-panel [data-sl-empty]{margin:0;padding:28px 12px;text-align:center;color:#647561;font:400 13px/1.5 'Segoe UI',Arial,sans-serif}
+#ikk-support.sl-panel .sl-footer{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:38px;margin-top:2px;padding-top:5px;border-top:1px solid #e8dcbf;color:#647561;font:400 11px/1.5 'Segoe UI',Arial,sans-serif}
+#ikk-support.sl-panel .sl-vine{display:block;flex:0 0 108px;width:108px;height:36px;background:var(--sl-flower) center/contain no-repeat;opacity:.8;pointer-events:none}
+html body #ikk-support.sl-panel .is-table-scroll{margin:10px 0;border:1px solid #dae3cd;border-radius:13px;background:#fffdf6;box-shadow:none}
+html body #ikk-support.sl-panel table{min-width:0;width:100%;font:400 12px/1.5 'Segoe UI',Arial,sans-serif!important;color:#245b46!important}
+html body #ikk-support.sl-panel th{padding:11px 12px;background:#075342!important;color:#fffae8!important;font:500 12px/1.5 'Segoe UI',Arial,sans-serif!important}
+html body #ikk-support.sl-panel td{padding:11px 12px;color:#245b46!important;line-height:1.5}
+html body #ikk-support.sl-panel :is(th,td):first-child{width:42px;padding-left:8px;padding-right:8px;text-align:center}
+html body #ikk-support.sl-panel :is(th,td):last-child{width:96px;text-align:right;white-space:nowrap}
+html body #ikk-support.sl-panel .is-number{display:inline-grid;place-items:center;min-width:22px;width:22px;height:22px;border:0;border-radius:50%;box-shadow:none;background:#eaf0e2;color:#075744;font:500 11px/1 'Segoe UI',Arial,sans-serif}
+html body #ikk-support.sl-panel .is-value{display:inline-block;min-width:69px;padding:3px 9px;border:1px solid #d6bd7c;border-radius:999px;background:#f4f6ea;color:#064e3e!important;font:600 12px/1.5 'Segoe UI',Arial,sans-serif!important;white-space:nowrap}
+#ikk-support.sl-panel .sl-tooltip{position:absolute;z-index:30;max-width:min(290px,calc(100% - 16px));padding:12px 14px;border:1px solid #d0b16a;border-radius:13px;background:#fffdf6;color:#164e3d;box-shadow:0 5px 20px #003f3526;font:400 12px/1.5 'Segoe UI',Arial,sans-serif;pointer-events:none;overflow-wrap:anywhere}
+#ikk-support.sl-panel .sl-tooltip strong{display:inline-block;margin-top:7px;padding:2px 10px;border-radius:999px;background:#e4f0e0;color:#064e3e;font:600 14px/1.5 'Segoe UI',Arial,sans-serif;font-variant-numeric:tabular-nums}
+#ikk-support.sl-panel :is(button,a):focus-visible{outline:3px solid #cfa84f;outline-offset:2px}
+@media(max-width:600px){
+  html body #ikk-support.sl-panel>.sl-header{padding:16px 17px;gap:10px}
+  #ikk-support.sl-panel .sl-heading{flex-basis:100%}
+  html body #ikk-support.sl-panel>.sl-header h2{font-size:25px!important}
+  #ikk-support.sl-panel .sl-header-flower{left:17px;right:auto;bottom:16px;width:102px;height:34px}
+  #ikk-support.sl-panel .sl-body{padding:10px 12px 8px}
+  #ikk-support.sl-panel .sl-header-actions{margin-left:auto}
+  html body #ikk-support.sl-panel :is(td,th){padding:9px 7px}
+  html body #ikk-support.sl-panel :is(th,td):first-child{width:33px}
+  html body #ikk-support.sl-panel :is(th,td):last-child{width:80px}
+  html body #ikk-support.sl-panel .is-value{min-width:62px;padding:3px 6px}
+  #ikk-support.sl-panel .sl-pager{gap:6px}
+  #ikk-support.sl-panel .sl-pager button{padding:5px 9px}
+}
+@media(pointer:coarse){#ikk-support.sl-panel .sl-switch button,#ikk-support.sl-panel .sl-pager button{min-height:44px}}
+@media print{
+  #ikk-support.sl-panel{overflow:visible;break-inside:auto;box-shadow:none}
+  #ikk-support.sl-panel .sl-switch,#ikk-support.sl-panel .sl-pager,#ikk-support.sl-panel .sl-tooltip{display:none!important}
+  #ikk-support.sl-panel .sl-hit-area{display:none}
+  #ikk-support.sl-panel .sl-chart-svg,#ikk-support.sl-panel>.sl-header{print-color-adjust:exact;-webkit-print-color-adjust:exact}
+}

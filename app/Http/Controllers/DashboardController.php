@@ -3,14 +3,20 @@
 namespace App\Http\Controllers;
 
 use Illuminate\Http\Request;
+use Illuminate\Http\RedirectResponse;
 use Illuminate\Http\JsonResponse;
 use Illuminate\Support\Facades\DB;
 use Illuminate\View\View;
 
 class DashboardController extends Controller
 {
-    public function index(Request $request): View
+    public function index(Request $request): View|RedirectResponse
     {
+        // Akun Tim Kerja tidak menggunakan dashboard umum. Arahkan langsung ke IKK.
+        if ($request->user()?->isTeamAccount()) {
+            return redirect()->route('monev.ikk-tim-kerja');
+        }
+
         $validated = $request->validate([
             'year' => ['nullable', 'integer', 'between:2020,2100'],
             'month' => ['nullable', 'integer', 'between:1,12'],
@@ -35,7 +41,20 @@ class DashboardController extends Controller
         if ($summaryProfile && array_key_exists('charts_enabled',$summaryProfile) && !$summaryProfile['charts_enabled']) $source = null;
         $chartLinks = \Illuminate\Support\Facades\Schema::hasTable('periodic_sheet_items')
             ? DB::table('periodic_sheet_items')->where('year', $year)->where('semester', $semester)->where('kind', 'indicator')->get()->map(fn ($item) => ['title' => $item->title, 'url' => $item->sheet_url])->values() : collect();
-        return view('dashboard', compact('year', 'month', 'monthly', 'semester', 'source', 'chartLinks'));
+        $defaults = [
+            ['name'=>'e-Monev Bappenas','description'=>'Monitoring dan evaluasi','url'=>'https://e-monev.bappenas.go.id/portal/masuk','icon'=>'average'],
+            ['name'=>'Monev Kemenkeu','description'=>'Pemantauan anggaran','url'=>'https://monev.kemenkeu.go.id/','icon'=>'coins'],
+            ['name'=>'MyIntress','description'=>'Pemantauan perbendaharaan','url'=>'https://myintress.kemenkeu.go.id/','icon'=>'clipboard'],
+            ['name'=>'E-Performance','description'=>'Pelaporan kinerja Kemenkes','url'=>'https://e-renggar.kemkes.go.id/login','icon'=>'trend'],
+            ['name'=>'Pemantik','description'=>'Program kesehatan','url'=>'https://p2.kemkes.go.id/pemantik/auth','icon'=>'heart'],
+        ];
+        if (\Illuminate\Support\Facades\Schema::hasTable('sakira_quick_apps') && DB::table('sakira_quick_apps')->count() === 0) {
+            foreach ($defaults as $i => $app) DB::table('sakira_quick_apps')->insert($app + ['sort_order'=>$i+1,'created_at'=>now(),'updated_at'=>now()]);
+        }
+        $quickApps = \Illuminate\Support\Facades\Schema::hasTable('sakira_quick_apps')
+            ? DB::table('sakira_quick_apps')->orderBy('sort_order')->orderBy('id')->get()
+            : collect($defaults)->map(fn($app,$i)=>(object)($app+['id'=>null,'sort_order'=>$i+1]));
+        return view('dashboard', compact('year', 'month', 'monthly', 'semester', 'source', 'chartLinks', 'quickApps'));
     }
 
     public function presence(Request $request): JsonResponse

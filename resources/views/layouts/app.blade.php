@@ -12,7 +12,8 @@
     <link rel="stylesheet" href="{{ asset('css/sakira-ui.css') }}">
     <link rel="stylesheet" href="{{ asset('css/sakira-background.css') }}">
     <link rel="stylesheet" href="{{ asset('css/sakira-splash.css') }}?v=20261025-click-3">
-
+    <link rel="icon" type="image/png" href="{{ asset('favicon.png') }}">
+    
     <script>
         try {
             if (!sessionStorage.getItem('sakira_splash_seen_v2')) {
@@ -195,5 +196,8 @@
         defer
         src="{{ asset('js/sakira-dialogue-drag.js') }}?v=20261026-drag-1"
     ></script>
+<script defer src="{{ asset('js/sakira-visitor-history.js') }}?v=20261101-history-1" data-sakira-visitor-history></script>
+<script defer src="{{ asset('js/sakira-pengunjung-bawah.js') }}?v=20261101-above-scene-1" data-sakira-visitor-bottom></script>
+<script defer src="{{ asset('js/sakira-visitors.js') }}?v=20261101-above-scene-1" data-sakira-visitors-endpoint="{{ route('sakira.visitors.stats', [], false) }}"></script>
 </body>
 </html>

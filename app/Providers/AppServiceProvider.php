@@ -23,7 +23,9 @@ class AppServiceProvider extends ServiceProvider
     public function boot(): void
     {
         $this->loadRoutesFrom(base_path('routes/sakira-ikk-support.php'));
+        $this->loadRoutesFrom(base_path('routes/sakira-ikk-kumulatif-settings.php'));
         app('router')->pushMiddlewareToGroup('web', \App\Http\Middleware\AdminOnlyKinerjaChanges::class);
+        app('router')->pushMiddlewareToGroup('web', \App\Http\Middleware\TeamAccountAccess::class);
         app('router')->pushMiddlewareToGroup('web', \App\Http\Middleware\SakiraHoverMotion::class);
 
         Gate::define('manage-kinerja', fn (User $user): bool => $user->is_admin === true);

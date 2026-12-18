@@ -1,0 +1,27 @@
+/* A compact admin action beside the existing evaluation-year badge. */
+html body.sakira-shell.evaluasi-premium .ev-archive.ev-archive-floral .ev-archive-actions {
+  display:flex; align-items:center; justify-content:flex-end; flex-wrap:wrap; gap:10px; margin-left:auto;
+}
+html body.sakira-shell.evaluasi-premium .ev-archive.ev-archive-floral .ev-add-year {
+  display:inline-flex; align-items:center; justify-content:center; gap:6px;
+  min-height:38px; margin:0; padding:8px 15px; border:1px solid #c6a455; border-radius:999px;
+  background:#005441; color:#fff9e8; box-shadow:none; white-space:nowrap; cursor:pointer;
+  font:600 13px/1.4 'Segoe UI',Arial,sans-serif;
+}
+html body.sakira-shell.evaluasi-premium .ev-archive.ev-archive-floral .ev-add-year:hover { background:#00654e; }
+html body.sakira-shell.evaluasi-premium .ev-archive.ev-archive-floral .ev-add-year:focus-visible { outline:2px solid #b28a36; outline-offset:3px; }
+html body.sakira-shell.evaluasi-premium .ev-archive.ev-archive-floral .ev-year-dialog {
+  width:min(410px,calc(100vw - 32px)); border:1px solid #d3b977; background:#fffdf5; color:#07503f;
+}
+html body.sakira-shell.evaluasi-premium .ev-year-dialog::backdrop { background:#073f3280; }
+html body.sakira-shell.evaluasi-premium .ev-year-dialog .ev-year-form { color:#07503f; }
+html body.sakira-shell.evaluasi-premium .ev-year-dialog .ev-year-form h4 {
+  color:#07503f; font:700 23px/1.3 Georgia,'Times New Roman',serif; border-bottom-color:#dfc78e;
+}
+html body.sakira-shell.evaluasi-premium .ev-year-dialog .ev-year-form input:not([type=hidden]) { border-color:#d0ba81; border-radius:12px; color:#07503f; }
+html body.sakira-shell.evaluasi-premium .ev-year-dialog .ev-year-form button { border:1px solid #c6a455; background:#005441; color:#fff9e8; }
+html body.sakira-shell.evaluasi-premium .ev-year-dialog .ev-year-form .ev-dialog-close { background:#fffdf5; color:#07503f; }
+@media(max-width:700px) {
+  html body.sakira-shell.evaluasi-premium .ev-archive.ev-archive-floral .ev-archive-actions { width:100%; justify-content:flex-start; margin-left:0; }
+  html body.sakira-shell.evaluasi-premium .ev-archive.ev-archive-floral .ev-add-year { min-height:35px; padding:7px 12px; font-size:12px; }
+}

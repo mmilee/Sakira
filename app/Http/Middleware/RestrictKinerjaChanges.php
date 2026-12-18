@@ -16,7 +16,18 @@ class RestrictKinerjaChanges
         $accountAction = str_starts_with($controller, 'App\\Http\\Controllers\\Auth\\')
             || str_starts_with($controller, 'App\\Http\\Controllers\\ProfileController@');
 
-        if (! $accountAction) {
+        $user = $request->user();
+        $teamIkkAction = $user
+            && method_exists($user, 'isTeamAccount')
+            && $user->isTeamAccount()
+            && str_starts_with((string) $route?->getName(), 'monev.ikk-verval.')
+            && in_array($route?->getName(), [
+                'monev.ikk-verval.upload',
+                'monev.ikk-verval.delete',
+                'monev.ikk-verval.validate',
+            ], true);
+
+        if (! $accountAction && ! $teamIkkAction) {
             $editingPage = in_array($route?->getActionMethod(), ['create', 'edit'], true)
                 || $route?->named('*.create', '*.edit');
 

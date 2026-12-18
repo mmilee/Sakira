@@ -65,4 +65,16 @@ class InformationController extends Controller
 
         return redirect()->route('informasi.index')->with('success', $moduleId !== null ? 'Buku berhasil diperbarui.' : 'Buku berhasil ditambahkan.');
     }
+
+    public function destroy(int $id): RedirectResponse
+    {
+        // Buku utama (id 0) bukan baris tabel, jadi tidak dapat dihapus.
+        if ($id === 0) {
+            return redirect()->route('informasi.index')->withErrors(['url' => 'Buku utama tidak dapat dihapus. Ubah saja judul atau tautannya.']);
+        }
+        abort_unless(DB::table('information_modules')->where('id', $id)->exists(), 404);
+        DB::table('information_modules')->where('id', $id)->delete();
+
+        return redirect()->route('informasi.index')->with('success', 'Buku berhasil dihapus.');
+    }
 }

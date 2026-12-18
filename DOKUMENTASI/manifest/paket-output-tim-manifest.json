@@ -1,0 +1,13 @@
+{
+  "version": "20261102-output-tim-1",
+  "files": {
+    "app/Http/Controllers/SakiraOutputTimController.php": "69cee426539382f9a881e8a5a4786da7523a7a50cd01a87c2fb79b64ec7df3cc",
+    "routes/sakira-output-tim.php": "33e78803df5691dc113b619d90cae207584cce4fd3ad9eeb0e6086814d894679",
+    "resources/views/monev/output-redesign.blade.php": "8b1e93a82044bc16093ff9c990912c03e0c1b7fb1613e6246dff39db07bdb209",
+    "public/css/sakira-output-redesign.css": "08f6dd10e79dbc4fce5011d54a94ad2d728647e252178d417b7f4f670ad69318",
+    "public/js/sakira-output-tim.js": "1ef07bf77a34f74e2548ce0be26d439120871d9735f25e03bf886c1d8059bd21",
+    "public/images/sakira-output-tim-banner.webp": "49c418b76ee63ddae027a077ad910e2fd6cc54cfc0257e0bad9e99e1ab5a2889",
+    "public/images/sakira-output-tim-desk.webp": "2efa759208d1969252a8ec28d79cab8b7cafaf3f5c9785cf6d1ffdee7f9090a1",
+    "public/images/sakira-output-tim-vine.webp": "bbaf98ae3a8ce776d7ee9ec4c8a37f0fc0c1fa450dbe86dda029bb3473e2a82d"
+  }
+}

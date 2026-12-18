@@ -114,11 +114,18 @@
 @endforeach
 </nav></section>
 @foreach($ikkYears as $ikkYear)
-<dialog class="ikk-semester-modal" id="ikk-semester-{{ $ikkYear }}" aria-labelledby="ikk-title-{{ $ikkYear }}"><div class="ikk-dialog-inner"><button type="button" class="ikk-modal-close" data-ikk-close aria-label="Tutup pilihan semester">×</button><span class="cy-eyebrow">PERIODE PEMANTAUAN</span><h2 id="ikk-title-{{ $ikkYear }}">Capaian Kinerja {{ $ikkYear }}</h2><p>Pilih semester untuk membuka laporan bulanan.</p><div class="ikk-modal-options">
+<dialog class="ikk-semester-modal" id="ikk-semester-{{ $ikkYear }}" aria-labelledby="ikk-title-{{ $ikkYear }}"><div class="ikk-dialog-inner"><button type="button" class="ikk-modal-close" data-ikk-close aria-label="Tutup pilihan semester">×</button><span class="cy-eyebrow">PERIODE PEMANTAUAN</span><h2 id="ikk-title-{{ $ikkYear }}">Capaian Kinerja {{ $ikkYear }}</h2><p>Pilih semester untuk membuka laporan bulanan.</p><div class="ikk-modal-options ikk-modal-options-three">
 @foreach([1 => ['I', 'Januari–Juni', 1], 2 => ['II', 'Juli–Desember', 7]] as $ikkSemester => $ikkPeriod)
 <a href="{{ route('monev.ikk-tim-kerja', ['year' => $ikkYear, 'month' => $ikkPeriod[2]]) }}"><span class="ikk-calendar" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="4" y="5" width="16" height="16" rx="3"/><path d="M8 3v4m8-4v4M4 11h16M8 15h2m4 0h2"/></svg></span><h3>Semester {{ $ikkPeriod[0] }}</h3><p>{{ $ikkPeriod[1] }} {{ $ikkYear }}</p><span class="ikk-modal-action">Buka laporan bulanan <b aria-hidden="true">→</b></span></a>
 @endforeach
-</div></div></dialog>
+<a href="{{ route('monev.ikk-verval.index', ['year' => $ikkYear]) }}"><span class="ikk-calendar" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3 20 6v5c0 5-3.4 8.3-8 10-4.6-1.7-8-5-8-10V6l8-3Z"/><path d="m8.5 12 2.2 2.2 4.8-5"/></svg></span><h3>Verifikasi &amp; Validasi</h3><p>Pemeriksaan kelengkapan laporan 4 tim kerja</p><span class="ikk-modal-action">Buka verifikasi <b aria-hidden="true">→</b></span></a>
+</div>
+<style>
+.ikk-modal-options-three{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.ikk-modal-options-three>a{min-width:0}
+@media(min-width:760px){.ikk-modal-options-three>a:last-child{grid-column:1 / -1;max-width:calc(50% - 9px);width:100%;justify-self:center}}
+@media(max-width:560px){.ikk-modal-options-three{grid-template-columns:1fr}.ikk-modal-options-three>a:last-child{grid-column:auto;max-width:none}}
+</style></div></dialog>
 @endforeach
 @else
 <a class="ikk-return-years" href="{{ route('monev.ikk-tim-kerja') }}">← Kembali ke pilihan tahun</a>

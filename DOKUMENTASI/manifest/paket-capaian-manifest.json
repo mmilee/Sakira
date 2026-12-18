@@ -1,0 +1,9 @@
+{
+  "version": "20261103-capaian-1",
+  "files": {
+    "resources/views/monev/capaian-redesign.blade.php": "531a95bb0ccd35f8d2d19db2288c8fdef706997ba1a2b2a64132382415109042",
+    "public/css/sakira-capaian-redesign.css": "ee43481f07c0951e68daf5f384015212c771ccd0e8408a115281e6a6e9d05dbc",
+    "public/js/sakira-capaian-redesign.js": "9623ba61dafd88382cf67ba610c5f697d3926da861dbd0e6e4206fb94608c3ff",
+    "routes/sakira-capaian-years.php": "2d377c717656a08e95bb1e82b0e78dc03818219eafa59694bdd631f40bb4b63c"
+  }
+}

@@ -19,17 +19,20 @@ Route::middleware('guest')->group(function () {
 
     Route::post('login', [AuthenticatedSessionController::class, 'store']);
 
+    Route::get('login/tim-kerja', [AuthenticatedSessionController::class, 'createTeam'])->name('team.login');
+    Route::post('login/tim-kerja', [AuthenticatedSessionController::class, 'storeTeam'])->name('team.login.store');
+
     Route::get('forgot-password', [PasswordResetLinkController::class, 'create'])
         ->name('password.request');
 
     Route::post('forgot-password', [PasswordResetLinkController::class, 'store'])
-        ->name('password.email');
+        ->name('password.email')->middleware('throttle:6,1');
 
     Route::get('reset-password/{token}', [NewPasswordController::class, 'create'])
         ->name('password.reset');
 
     Route::post('reset-password', [NewPasswordController::class, 'store'])
-        ->name('password.store');
+        ->name('password.store')->middleware('throttle:6,1');
 });
 
 Route::middleware('auth')->group(function () {
@@ -54,3 +57,6 @@ Route::middleware('auth')->group(function () {
     Route::post('logout', [AuthenticatedSessionController::class, 'destroy'])
         ->name('logout');
 });
+
+// SaKiRa: pengaturan kata sandi admin melalui browser.
+require __DIR__.'/sakira-admin-password.php';

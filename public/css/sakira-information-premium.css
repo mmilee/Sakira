@@ -1,3 +1,146 @@
 .information-premium .ip-workspace{max-width:1320px;margin:24px auto 60px;padding:0 12px;color:#123f36}.information-premium .ip-hero{display:flex;align-items:center;gap:28px;padding:32px 38px;border:1px solid #e6c976;border-radius:26px;background:linear-gradient(115deg,rgba(7,67,53,.95),rgba(15,91,70,.89));box-shadow:0 14px 36px #073f3526;color:#fff}.information-premium .ip-eyebrow{color:#ecd38f;letter-spacing:2px;font-size:11px;font-weight:700}.information-premium .ip-hero h1{font-size:38px;line-height:1.2;margin:9px 0;color:#fff}.information-premium .ip-hero p{margin:0;color:#e0eee8;font-size:14px}.ip-hero-art{width:170px;height:110px;object-fit:contain;margin-left:auto}.information-premium .ip-add{display:flex;align-items:center;gap:10px;white-space:nowrap;background:linear-gradient(135deg,#fae5ac,#dcb75f);border:1px solid #ffeabb;border-radius:999px;padding:12px 22px;color:#214b3d;font-weight:700;cursor:pointer;box-shadow:0 5px 14px #001c2826}.ip-add span{font-size:24px;line-height:1}.information-premium .ip-collection-title{display:table;margin:28px 0 22px;padding:10px 23px;border-radius:999px;background:rgba(246,255,249,.95);border:1px solid #a6c6b4;color:#205746;font-size:18px;box-shadow:0 4px 14px #18482d12}.ip-collection-title span{margin-right:8px}.ip-books{display:flex;flex-wrap:wrap;align-items:flex-start;gap:32px}.ip-book{width:260px;background:transparent;border:0;padding:0}.ip-cover-space{position:relative;display:flex;justify-content:center;align-items:flex-end;min-height:265px;padding:8px 35px 16px;background:transparent}.ip-cover{display:block;width:182px;text-decoration:none;color:inherit;transition:transform .2s}.ip-cover:hover{transform:translateY(-5px)}.ip-cover img{display:block;width:100%;height:245px;object-fit:contain;filter:drop-shadow(0 10px 9px #14352636);background:transparent}.information-premium .ip-plus{position:absolute;right:5px;top:10px;width:39px;height:39px;display:grid;place-items:center;padding:0;border-radius:50%;border:1px solid #fff0c4;background:linear-gradient(135deg,#ffe9ae,#d8ad50);color:#2b503b;font-size:27px;line-height:1;cursor:pointer;box-shadow:0 4px 12px #24472b2b}.information-premium .ip-book-title{padding:15px 18px;border:1px solid #d7bd77;border-radius:18px;background:linear-gradient(120deg,#0c6249,#084633);text-align:center;box-shadow:0 6px 16px #153c3026}.information-premium .ip-book-title h3{font-size:17px;color:#fff;margin:0 0 6px;line-height:1.4;overflow-wrap:anywhere}.information-premium .ip-book-title p{font-size:12px;color:#d4e7d9;margin:0}.ip-fallback{box-sizing:border-box;display:flex;flex-direction:column;justify-content:space-between;min-height:245px;padding:23px 20px;background:linear-gradient(135deg,#f4faf5,#d6e9df);border:1px solid #84aa95;border-radius:3px 12px 12px 3px;box-shadow:inset 6px 0 #497860,0 10px 18px #16352626;color:#1e5642}.ip-fallback strong{overflow-wrap:anywhere;font-size:21px}.ip-fallback>span{font-size:11px;letter-spacing:2px}.ip-fallback[hidden]{display:none}.ip-feedback{padding:14px 20px;background:#ecfff0;border:1px solid #9ac2a4;border-radius:15px}.ip-error{background:#fff3ee;border-color:#d59b83}.ip-error ul{margin-bottom:0}.ip-dialog{box-sizing:border-box;width:min(480px,calc(100% - 32px));max-height:85vh;overflow:auto;border:1px solid #d3bd7f;border-radius:23px;padding:26px;background:#f9fcf9;color:#214d3d;box-shadow:0 24px 80px #001b3466}.ip-dialog::backdrop{background:#032b2b8c;backdrop-filter:blur(5px)}.ip-dialog-heading{display:flex;justify-content:space-between;align-items:center;margin-bottom:20px}.information-premium .ip-dialog h2{margin:0;font-size:23px;color:#134f3b}.ip-close-icon{border:0;background:#e7efe8;border-radius:50%;width:32px;height:32px;font-size:24px;color:#27563f;cursor:pointer}.ip-dialog label{display:block;margin:15px 0 7px;font-weight:600;font-size:13px}.ip-dialog input:not([type=hidden]){box-sizing:border-box;width:100%;padding:12px 14px;border:1px solid #b6ccbd;border-radius:12px;background:white;color:#204a3a;font:inherit;font-size:14px}.ip-dialog small{display:block;font-size:11px;line-height:1.6;color:#657a6b;margin-top:12px}.ip-dialog-actions{display:flex;gap:10px;margin-top:22px}.ip-dialog-actions button{padding:11px 18px;border:1px solid #185b42;border-radius:999px;background:#185b42;color:#fff;font-weight:600;cursor:pointer}.ip-dialog-actions .ip-close-button{background:transparent;color:#23523c;border-color:#b8cabe}.ip-modal-open{overflow:hidden}.ip-workspace button:focus-visible,.ip-cover:focus-visible,.ip-dialog input:focus-visible{outline:3px solid #d6b75e;outline-offset:4px}@media(max-width:760px){.information-premium .ip-workspace{padding:0 4px;margin-top:16px}.information-premium .ip-hero{padding:24px;gap:18px;flex-wrap:wrap}.information-premium .ip-hero h1{font-size:30px}.ip-hero-art{display:none}.information-premium .ip-add{margin-top:4px}.ip-books{justify-content:center;gap:26px}.information-premium .ip-collection-title{margin-left:auto;margin-right:auto;font-size:16px}}
 
 .ip-cover img[hidden]{display:none}
+
+
+/* Informasi — serif heading, oval book section and transparent cover area. */
+html body.sakira-shell.sakira-unified.sakira-oval.sakira-hd-v2.sakira-final-gold.information-premium .ip-workspace.ip-workspace {
+  width:100%!important; max-width:none!important; min-width:0; margin:16px 0 32px!important;
+  padding:0!important; color:#064b3f; container-type:inline-size;
+}
+html body.sakira-shell.sakira-unified.sakira-oval.sakira-hd-v2.sakira-final-gold.information-premium .ip-workspace * { box-sizing:border-box; }
+html body.sakira-shell.sakira-unified.sakira-oval.sakira-hd-v2.sakira-final-gold.information-premium .ip-workspace [hidden] { display:none!important; }
+html body.sakira-shell.sakira-unified.sakira-oval.sakira-hd-v2.sakira-final-gold.information-premium .ip-hero.ip-hero {
+  position:relative; isolation:isolate; overflow:hidden; display:flex; align-items:center;
+  gap:26px; min-height:185px; padding:31px 36px; border:1px solid #d3ad55;
+  border-radius:28px; color:#fffdf4;
+  background:linear-gradient(155deg,transparent 68%,#1b796546 68%,transparent 86%),linear-gradient(16deg,transparent 55%,#3b8c6d21 55%,transparent 74%),linear-gradient(115deg,#00553f,#003f33 62%,#075c48);
+  box-shadow:0 5px 17px #173e3515;
+}
+html body.sakira-shell.sakira-unified.sakira-oval.sakira-hd-v2.sakira-final-gold.information-premium .ip-hero.ip-hero::after {
+  content:''; position:absolute; left:50%; bottom:13px; width:clamp(110px,14vw,220px); height:71px;
+  background:url('../images/sakira-ornamen-gold.png') right bottom/contain no-repeat;
+  opacity:.85; pointer-events:none; z-index:-1;
+}
+html body.sakira-shell.sakira-unified.sakira-oval.sakira-hd-v2.sakira-final-gold.information-premium .ip-hero>div { min-width:0; flex:1; }
+html body.sakira-shell.sakira-unified.sakira-oval.sakira-hd-v2.sakira-final-gold.information-premium .ip-hero .ip-eyebrow { color:#f1cf7c; font:600 11px/1.5 'Segoe UI',Arial,sans-serif; letter-spacing:2.5px; }
+html body.sakira-shell.sakira-unified.sakira-oval.sakira-hd-v2.sakira-final-gold.information-premium .ip-hero h1 {
+  margin:10px 0 12px; color:#f8dfa0!important;
+  font:700 clamp(39px,3.5vw,56px)/1.05 Georgia,'Times New Roman',serif!important;
+  letter-spacing:-.6px;
+}
+html body.sakira-shell.sakira-unified.sakira-oval.sakira-hd-v2.sakira-final-gold.information-premium .ip-hero p { margin:0; color:#fffdf3; font:400 16px/1.6 Georgia,'Times New Roman',serif; }
+html body.sakira-shell.sakira-unified.sakira-oval.sakira-hd-v2.sakira-final-gold.information-premium .ip-hero .ip-hero-art { display:block; flex:0 0 126px; width:126px; height:93px; margin:0; object-fit:contain; }
+html body.sakira-shell.sakira-unified.sakira-oval.sakira-hd-v2.sakira-final-gold.information-premium .ip-hero .ip-add {
+  display:inline-flex; align-items:center; justify-content:center; gap:9px; flex:none;
+  min-height:44px; padding:11px 21px; border:1px solid #f6dda0; border-radius:999px;
+  background:linear-gradient(120deg,#ffe6a3,#dfb654); color:#084b3c;
+  font:700 14px/1.4 'Segoe UI',Arial,sans-serif; box-shadow:0 2px 6px #002e2626;
+}
+html body.sakira-shell.sakira-unified.sakira-oval.sakira-hd-v2.sakira-final-gold.information-premium .ip-hero .ip-add>span { font-size:22px; line-height:1; }
+html body.sakira-shell.sakira-unified.sakira-oval.sakira-hd-v2.sakira-final-gold.information-premium .ip-collection-title.ip-collection-title {
+  display:flex; align-items:center; gap:14px; width:100%; min-height:64px;
+  margin:17px 0 22px; padding:9px 18px; border:1px solid #d3ad55;
+  border-radius:999px; background:linear-gradient(100deg,#fffef9,#fffaf0);
+  box-shadow:0 3px 10px #173e3510; color:#064b3f;
+  font:700 clamp(23px,2vw,31px)/1.2 Georgia,'Times New Roman',serif!important;
+}
+html body.sakira-shell.sakira-unified.sakira-oval.sakira-hd-v2.sakira-final-gold.information-premium .ip-collection-title span { margin:0; }
+html body.sakira-shell.sakira-unified.sakira-oval.sakira-hd-v2.sakira-final-gold.information-premium .ip-collection-title .ip-section-icon {
+  display:grid; place-items:center; width:43px; height:43px; flex:0 0 43px;
+  border:1px solid #d4af5b; border-radius:50%; background:#00533f; color:#f0ce78;
+}
+html body.sakira-shell.sakira-unified.sakira-oval.sakira-hd-v2.sakira-final-gold.information-premium .ip-section-icon svg { width:29px; height:29px; display:block; }
+html body.sakira-shell.sakira-unified.sakira-oval.sakira-hd-v2.sakira-final-gold.information-premium .ip-collection-title .ip-section-text { flex:none; white-space:nowrap; }
+html body.sakira-shell.sakira-unified.sakira-oval.sakira-hd-v2.sakira-final-gold.information-premium .ip-section-text .ip-gold-amp { color:#cfa549; }
+html body.sakira-shell.sakira-unified.sakira-oval.sakira-hd-v2.sakira-final-gold.information-premium .ip-collection-title .ip-section-rule { flex:1; min-width:10px; height:1px; background:linear-gradient(90deg,#d0aa51,#e4cf9d); }
+html body.sakira-shell.sakira-unified.sakira-oval.sakira-hd-v2.sakira-final-gold.information-premium .ip-collection-title .ip-section-flower {
+  width:83px; height:29px; flex:0 0 83px;
+  background:url('../images/sakira-ornamen-gold.png') right center/contain no-repeat; opacity:.85;
+}
+html body.sakira-shell.sakira-unified.sakira-oval.sakira-hd-v2.sakira-final-gold.information-premium .ip-books.ip-books { display:flex; flex-wrap:wrap; align-items:flex-start; justify-content:flex-start; gap:29px 30px; padding:0 0 8px; margin:0; }
+html body.sakira-shell.sakira-unified.sakira-oval.sakira-hd-v2.sakira-final-gold.information-premium .ip-book.ip-book { width:270px; max-width:100%; margin:0; padding:0; border:0; border-radius:0; background:transparent; box-shadow:none; }
+html body.sakira-shell.sakira-unified.sakira-oval.sakira-hd-v2.sakira-final-gold.information-premium .ip-cover-space {
+  position:relative; display:flex; align-items:flex-end; justify-content:center;
+  width:100%; min-height:0; padding:2px 43px 9px; background:transparent;
+}
+html body.sakira-shell.sakira-unified.sakira-oval.sakira-hd-v2.sakira-final-gold.information-premium .ip-cover { position:relative; display:block; flex:none; width:182px; max-width:100%; background:transparent; color:#064b3f; text-decoration:none; transition:transform .18s ease; }
+html body.sakira-shell.sakira-unified.sakira-oval.sakira-hd-v2.sakira-final-gold.information-premium .ip-cover:hover { transform:translateY(-3px); }
+html body.sakira-shell.sakira-unified.sakira-oval.sakira-hd-v2.sakira-final-gold.information-premium .ip-cover img { display:block; width:100%; height:245px; object-fit:contain; background:transparent; border:0; filter:drop-shadow(0 5px 6px #163d3527); }
+html body.sakira-shell.sakira-unified.sakira-oval.sakira-hd-v2.sakira-final-gold.information-premium .ip-cover .ip-open-icon {
+  position:absolute; right:-13px; bottom:2px; z-index:1;
+  display:grid; place-items:center; width:34px; height:34px;
+  border:1px solid #d3ad55; border-radius:50%; background:#00533f; color:#f3d181;
+  box-shadow:0 2px 5px #002e2626;
+}
+html body.sakira-shell.sakira-unified.sakira-oval.sakira-hd-v2.sakira-final-gold.information-premium .ip-open-icon svg { width:18px; height:18px; display:block; }
+html body.sakira-shell.sakira-unified.sakira-oval.sakira-hd-v2.sakira-final-gold.information-premium .ip-cover-space .ip-plus {
+  position:absolute; top:0; right:9px; display:grid; place-items:center;
+  width:35px; height:35px; margin:0; padding:0; border:1px solid #f5dc9b;
+  border-radius:50%; background:linear-gradient(120deg,#ffe8ad,#dfb653); color:#0b503e;
+  box-shadow:0 2px 6px #183d3524; cursor:pointer;
+}
+html body.sakira-shell.sakira-unified.sakira-oval.sakira-hd-v2.sakira-final-gold.information-premium .ip-plus svg { display:block; width:17px; height:17px; }
+html body.sakira-shell.sakira-unified.sakira-oval.sakira-hd-v2.sakira-final-gold.information-premium .ip-book-title.ip-book-title {
+  position:relative; display:block; width:100%; min-height:0; padding:11px 16px 23px;
+  margin:0; border:1px solid #cfa64f; border-radius:22px;
+  background:linear-gradient(115deg,#006047,#004232); color:#fff9e7;
+  text-align:center; box-shadow:0 4px 12px #173e3519;
+}
+html body.sakira-shell.sakira-unified.sakira-oval.sakira-hd-v2.sakira-final-gold.information-premium .ip-book-title::after {
+  content:''; position:absolute; right:8px; bottom:5px; width:46px; height:15px;
+  background:url('../images/sakira-ornamen-gold.png') right bottom/contain no-repeat;
+  opacity:.85; pointer-events:none;
+}
+html body.sakira-shell.sakira-unified.sakira-oval.sakira-hd-v2.sakira-final-gold.information-premium .ip-book-title h3 { margin:0 0 7px; color:#fff5d4; font:700 21px/1.3 Georgia,'Times New Roman',serif!important; overflow-wrap:break-word; }
+html body.sakira-shell.sakira-unified.sakira-oval.sakira-hd-v2.sakira-final-gold.information-premium .ip-book-title p {
+  display:inline-block; max-width:100%; margin:0; padding:4px 12px; border-radius:999px;
+  background:linear-gradient(125deg,#fff0bc,#edcc73); color:#174d3e;
+  font:600 12px/1.4 'Segoe UI',Arial,sans-serif;
+}
+html body.sakira-shell.sakira-unified.sakira-oval.sakira-hd-v2.sakira-final-gold.information-premium .ip-description { width:100%; margin:10px 0 0; color:#07503f; }
+html body.sakira-shell.sakira-unified.sakira-oval.sakira-hd-v2.sakira-final-gold.information-premium .ip-description>summary {
+  display:flex; align-items:center; justify-content:center; gap:9px; list-style:none;
+  width:max-content; max-width:100%; margin:0 auto; padding:6px 15px;
+  border:1px solid #719a82; border-radius:999px; background:#fffdf5;
+  color:#07503f; font:500 15px/1.4 Georgia,'Times New Roman',serif; cursor:pointer;
+}
+html body.sakira-shell.sakira-unified.sakira-oval.sakira-hd-v2.sakira-final-gold.information-premium .ip-description>summary::-webkit-details-marker { display:none; }
+html body.sakira-shell.sakira-unified.sakira-oval.sakira-hd-v2.sakira-final-gold.information-premium .ip-description>summary svg { width:14px; height:14px; transform:none; }
+html body.sakira-shell.sakira-unified.sakira-oval.sakira-hd-v2.sakira-final-gold.information-premium .ip-description[open]>summary { background:#eaf3e8; }
+html body.sakira-shell.sakira-unified.sakira-oval.sakira-hd-v2.sakira-final-gold.information-premium .ip-description[open]>summary svg { transform:rotate(180deg); }
+html body.sakira-shell.sakira-unified.sakira-oval.sakira-hd-v2.sakira-final-gold.information-premium .ip-description>p {
+  margin:9px 0 0; padding:11px 13px; border:1px solid #d8dfca; border-radius:13px;
+  background:#f5f8ee; color:#315f4b; font:400 13px/1.6 'Segoe UI',Arial,sans-serif;
+  white-space:pre-line; overflow-wrap:anywhere;
+}
+html body.sakira-shell.sakira-unified.sakira-oval.sakira-hd-v2.sakira-final-gold.information-premium .ip-dialog { background:#fffdf6; }
+html body.sakira-shell.sakira-unified.sakira-oval.sakira-hd-v2.sakira-final-gold.information-premium .ip-dialog h2 { font:700 25px/1.25 Georgia,'Times New Roman',serif!important; color:#064b3f; }
+html body.sakira-shell.sakira-unified.sakira-oval.sakira-hd-v2.sakira-final-gold.information-premium .ip-dialog textarea {
+  display:block; width:100%; max-width:100%; min-height:88px; resize:vertical;
+  padding:11px 13px; border:1px solid #b6ccbd; border-radius:12px;
+  background:#fff; color:#204a3a; font:400 14px/1.5 'Segoe UI',Arial,sans-serif;
+}
+html body.sakira-shell.sakira-unified.sakira-oval.sakira-hd-v2.sakira-final-gold.information-premium .ip-fallback { min-height:245px; }
+html body.sakira-shell.sakira-unified.sakira-oval.sakira-hd-v2.sakira-final-gold.information-premium .ip-workspace :is(a,button,summary,input,textarea):focus-visible { outline:2px solid #b88f39; outline-offset:3px; }
+@container(max-width:850px) {
+  html body.sakira-shell.sakira-unified.sakira-oval.sakira-hd-v2.sakira-final-gold.information-premium .ip-hero.ip-hero { min-height:175px; flex-wrap:wrap; padding:27px 25px; gap:17px; }
+  html body.sakira-shell.sakira-unified.sakira-oval.sakira-hd-v2.sakira-final-gold.information-premium .ip-hero>div { flex-basis:100%; }
+  html body.sakira-shell.sakira-unified.sakira-oval.sakira-hd-v2.sakira-final-gold.information-premium .ip-hero .ip-hero-art { display:none; }
+  html body.sakira-shell.sakira-unified.sakira-oval.sakira-hd-v2.sakira-final-gold.information-premium .ip-hero.ip-hero::after { left:auto; right:18px; bottom:15px; width:105px; height:35px; }
+  html body.sakira-shell.sakira-unified.sakira-oval.sakira-hd-v2.sakira-final-gold.information-premium .ip-hero h1 { font-size:43px!important; }
+  html body.sakira-shell.sakira-unified.sakira-oval.sakira-hd-v2.sakira-final-gold.information-premium .ip-hero p { font-size:15px; }
+  html body.sakira-shell.sakira-unified.sakira-oval.sakira-hd-v2.sakira-final-gold.information-premium .ip-hero .ip-add { padding:9px 17px; min-height:41px; font-size:13px; }
+  html body.sakira-shell.sakira-unified.sakira-oval.sakira-hd-v2.sakira-final-gold.information-premium .ip-collection-title.ip-collection-title { font-size:26px!important; gap:11px; padding:9px 14px; }
+}
+@container(max-width:480px) {
+  html body.sakira-shell.sakira-unified.sakira-oval.sakira-hd-v2.sakira-final-gold.information-premium .ip-hero.ip-hero { padding:25px 21px; border-radius:23px; }
+  html body.sakira-shell.sakira-unified.sakira-oval.sakira-hd-v2.sakira-final-gold.information-premium .ip-hero h1 { font-size:40px!important; }
+  html body.sakira-shell.sakira-unified.sakira-oval.sakira-hd-v2.sakira-final-gold.information-premium .ip-hero p { max-width:100%; font-size:15px; }
+  html body.sakira-shell.sakira-unified.sakira-oval.sakira-hd-v2.sakira-final-gold.information-premium .ip-collection-title.ip-collection-title { min-height:59px; font-size:23px!important; gap:10px; padding:8px 12px; }
+  html body.sakira-shell.sakira-unified.sakira-oval.sakira-hd-v2.sakira-final-gold.information-premium .ip-collection-title .ip-section-icon { width:36px; height:36px; flex-basis:36px; }
+  html body.sakira-shell.sakira-unified.sakira-oval.sakira-hd-v2.sakira-final-gold.information-premium .ip-section-icon svg { width:24px; height:24px; }
+  html body.sakira-shell.sakira-unified.sakira-oval.sakira-hd-v2.sakira-final-gold.information-premium .ip-collection-title .ip-section-flower, html body.sakira-shell.sakira-unified.sakira-oval.sakira-hd-v2.sakira-final-gold.information-premium .ip-collection-title .ip-section-rule { display:none; }
+  html body.sakira-shell.sakira-unified.sakira-oval.sakira-hd-v2.sakira-final-gold.information-premium .ip-books.ip-books { justify-content:center; gap:25px; }
+}
+@media(prefers-reduced-motion:reduce) { html body.sakira-shell.sakira-unified.sakira-oval.sakira-hd-v2.sakira-final-gold.information-premium .ip-cover { transition:none; transform:none!important; } }

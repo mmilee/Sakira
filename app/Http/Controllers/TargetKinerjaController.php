@@ -286,7 +286,7 @@ class TargetKinerjaController extends Controller
 
     public function documentIndex(): \Illuminate\View\View
     {
-        $documents = \Illuminate\Support\Facades\DB::table('planning_documents')->orderByDesc('period')->orderBy('id')->get();
+        $documents = \Illuminate\Support\Facades\DB::table('planning_documents')->orderBy('id')->get();
 
         return view('perencanaan-kinerja.dokumen', compact('documents'));
     }
@@ -296,15 +296,12 @@ class TargetKinerjaController extends Controller
         $validated = $request->validate([
             'id' => ['nullable', 'integer', 'exists:planning_documents,id'],
             'title' => ['required', 'string', 'max:255'],
-            'period' => ['required', 'string', 'max:40'],
             'publication_date' => ['nullable', 'date_format:Y-m-d'],
             'publication_time' => ['nullable', 'date_format:H:i'],
             'pdf_url' => ['required', 'string', 'max:2048', 'url', 'regex:~\Ahttps://~'],
-            'cover_url' => ['nullable', 'string', 'max:2048', 'url', 'regex:~\Ahttps://~'],
             'cover' => ['nullable', 'image', 'mimes:jpg,jpeg,png,webp', 'max:2048'],
         ], [
             'pdf_url.regex' => 'Tautan dokumen harus dimulai dengan https://.',
-            'cover_url.regex' => 'Link sampul harus dimulai dengan https://.',
             'cover.max' => 'Ukuran sampul maksimal 2 MB.',
         ]);
 
@@ -316,18 +313,33 @@ class TargetKinerjaController extends Controller
                     throw new \RuntimeException('Gagal menyimpan sampul.');
                 }
             }
+
             \Illuminate\Support\Facades\DB::transaction(function () use ($validated, $coverPath): void {
+                $existing = ! empty($validated['id'])
+                    ? \Illuminate\Support\Facades\DB::table('planning_documents')->where('id', $validated['id'])->first()
+                    : null;
+
+                // Kolom period tetap diisi otomatis untuk menjaga kompatibilitas database lama.
+                // Tahun diambil dari judul; jika judul tidak memuat tahun, gunakan nilai lama/current year.
+                preg_match('/\b(?:19|20)\d{2}\b/', $validated['title'], $yearMatch);
+                $period = $yearMatch[0] ?? ($existing->period ?? (string) now()->year);
+
                 $data = [
                     'title' => $validated['title'],
-                    'period' => $validated['period'],
+                    'period' => $period,
                     'published_at' => empty($validated['publication_date']) ? null : \Carbon\CarbonImmutable::createFromFormat('!Y-m-d H:i', $validated['publication_date'].' '.($validated['publication_time'] ?? '00:00'), 'Asia/Makassar')->format('Y-m-d H:i:s'),
                     'pdf_url' => $validated['pdf_url'],
-                    'cover_url' => $coverPath !== null ? null : ($validated['cover_url'] ?? null),
                     'updated_at' => now(),
                 ];
+
+                // Tautan sampul lama tetap dipertahankan; unggahan baru menggantikannya.
                 if ($coverPath !== null) {
                     $data['cover_path'] = $coverPath;
+                    $data['cover_url'] = null;
+                } elseif (! $existing) {
+                    $data['cover_url'] = null;
                 }
+
                 if (! empty($validated['id'])) {
                     \Illuminate\Support\Facades\DB::table('planning_documents')->where('id', $validated['id'])->update($data);
                 } else {
@@ -344,6 +356,30 @@ class TargetKinerjaController extends Controller
 
         return redirect()->route('dokumen.index')->with('success', 'Dokumen berhasil disimpan.');
     }
+
+    public function destroyPlanningDocument(int $id): \Illuminate\Http\RedirectResponse
+    {
+        $document = \Illuminate\Support\Facades\DB::table('planning_documents')
+            ->where('id', $id)
+            ->first();
+
+        if (! $document) {
+            return redirect()->route('dokumen.index')
+                ->with('error', 'Buku yang ingin dihapus tidak ditemukan.');
+        }
+
+        \Illuminate\Support\Facades\DB::table('planning_documents')
+            ->where('id', $id)
+            ->delete();
+
+        if (! empty($document->cover_path)) {
+            \Illuminate\Support\Facades\Storage::disk('public')->delete($document->cover_path);
+        }
+
+        return redirect()->route('dokumen.index')
+            ->with('success', 'Buku berhasil dihapus.');
+    }
+
     public function measurementIndex(Request $request): \Illuminate\View\View
     {
         // The measurement menu opens the existing performance overview directly.
@@ -423,8 +459,11 @@ class TargetKinerjaController extends Controller
             ? \Illuminate\Support\Facades\DB::table('periodic_chart_sources')->where('year', $year)->where('semester', $semester)->first()
             : null;
         $initialChart = $source ? $this->periodicFallback($source, 'Mencoba membaca pembaruan Google Sheets…') : null;
+        $cellMappings = $semester && \Illuminate\Support\Facades\Schema::hasTable('capaian_cell_mappings')
+            ? app(\App\Services\SakiraCapaianCellMapper::class)->mapping($year, $semester)
+            : ['entry' => [], 'ports' => [], 'management' => []];
 
-        return view('target.capaian-semester', compact('year', 'semester', 'items', 'source', 'initialChart'));
+        return view('target.capaian-semester', compact('year', 'semester', 'items', 'source', 'initialChart', 'cellMappings'));
     }
 
     public function savePeriodicItem(Request $request): \Illuminate\Http\RedirectResponse
@@ -506,6 +545,27 @@ class TargetKinerjaController extends Controller
             ->with('success', 'Sumber grafik disimpan. Grafik akan mencoba membaca data terbaru.');
     }
 
+    public function saveCellMappings(Request $request): \Illuminate\Http\JsonResponse
+    {
+        $validated = $request->validate([
+            'year' => ['required', 'integer', 'between:2020,2100'],
+            'semester' => ['required', 'integer', 'in:1,2'],
+            'mapping' => ['required', 'array'],
+            'mapping.entry' => ['present', 'array', 'max:100'],
+            'mapping.ports' => ['present', 'array', 'max:50'],
+            'mapping.management' => ['present', 'array', 'max:100'],
+            'mapping.*.*.name_cell' => ['required', 'string', 'max:12', 'regex:/\\A[A-Za-z]{1,3}[1-9][0-9]{0,6}\\z/'],
+            'mapping.*.*.target_cell' => ['required', 'string', 'max:12', 'regex:/\\A[A-Za-z]{1,3}[1-9][0-9]{0,6}\\z/'],
+            'mapping.*.*.actual_cell' => ['required', 'string', 'max:12', 'regex:/\\A[A-Za-z]{1,3}[1-9][0-9]{0,6}\\z/'],
+            'mapping.*.*.achievement_cell' => ['required', 'string', 'max:12', 'regex:/\\A[A-Za-z]{1,3}[1-9][0-9]{0,6}\\z/'],
+        ]);
+        if (!\Illuminate\Support\Facades\Schema::hasTable('capaian_cell_mappings')) {
+            return response()->json(['message' => 'Tabel pemetaan belum tersedia. Jalankan php artisan migrate.'], 422);
+        }
+        app(\App\Services\SakiraCapaianCellMapper::class)->save((int)$validated['year'], (int)$validated['semester'], $validated['mapping']);
+        return response()->json(['message' => 'Pemetaan sel berhasil disimpan.']);
+    }
+
     public function periodicChartData(Request $request, int $year): \Illuminate\Http\JsonResponse
     {
         abort_unless($year >= 2020 && $year <= 2100, 404);
@@ -517,6 +577,16 @@ class TargetKinerjaController extends Controller
         if (! $source) {
             return response()->json(['message' => 'Sumber Google Sheets untuk semester ini belum diatur.'], 422);
         }
+        try {
+            $cellTable = app(\App\Services\SakiraCapaianCellMapper::class)->read($year, (int)$validated['semester'], $source->spreadsheet_id, $source->sheet_name);
+            if ($cellTable !== null) {
+                return response()->json(['table'=>$cellTable,'origin'=>'live','updatedAt'=>now()->toIso8601String(),'message'=>'Data dibaca berdasarkan referensi sel Google Sheets.'])->header('Cache-Control','no-store');
+            }
+        } catch (\Throwable $exception) {
+            report($exception);
+            return response()->json(['table'=>null,'origin'=>'error','message'=>'Pembacaan referensi sel gagal: '.$exception->getMessage()])->header('Cache-Control','no-store');
+        }
+
         if ($year === 2026 && (int)$validated['semester'] === 2 && $source->spreadsheet_id === '1QFZN_ebMpXrKsAJxI39g4Bn72AWhfJEB' && $source->sheet_name === 'Data Grafik') {
             try {
                 $table = \Illuminate\Support\Facades\Cache::remember('sakira-nv9-period-v2-'.$source->id, 60, fn () => app(\App\Services\SakiraNv9Period::class)->read($source->spreadsheet_id));

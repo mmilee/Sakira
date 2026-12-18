@@ -1,0 +1,146 @@
+/* Desain 2: mengikuti referensi kategori dan kartu dokumen, tanpa menyentuh sidebar layout global. */
+.iv-wrap.iv-design-two{max-width:1500px;margin:0 auto;padding:22px 22px 44px;color:#073f32}
+.iv-design-two .iv-category-tabs{display:flex;justify-content:center;align-items:center;gap:14px;flex-wrap:wrap;margin:4px 0 12px}
+.iv-design-two .iv-category-tab{min-width:145px;padding:12px 22px;border:1px solid #e0b64e;border-radius:28px;background:linear-gradient(180deg,#fffefa,#fff8e9);color:#a87813;font-weight:850;font-size:16px;cursor:pointer;box-shadow:0 2px 7px #60410b0c;transition:all .18s}
+.iv-design-two .iv-category-tab.active{background:linear-gradient(135deg,#08704e,#00513d);border-color:#d8b44f;color:#fff;box-shadow:0 4px 12px #064b3a24}
+.iv-design-two .iv-year{margin:16px 2px 18px}.iv-design-two .iv-period{margin-left:auto;color:#7b8074;font-size:12px;font-weight:700}
+.iv-design-two .iv-category-panels{min-width:0}.iv-design-two .iv-category-panel{display:none;border:1px solid #d9ad43;border-radius:36px;padding:12px 14px 15px;background:linear-gradient(145deg,#fffefa,#fffaf0);box-shadow:0 8px 24px #5b46100e}.iv-design-two .iv-category-panel.active{display:block}
+.iv-design-two .iv-banner-team{position:relative;overflow:hidden;min-height:150px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:25px 90px 28px;border-radius:28px 28px 34px 34px;border-bottom:2px solid #d6b34f;background:linear-gradient(180deg,#fffefa 0%,#fffdf6 75%,#f4f5e8 100%)}
+.iv-design-two .iv-banner-team:before,.iv-design-two .iv-banner-team:after{content:"";position:absolute;bottom:-42px;width:34%;height:105px;background:linear-gradient(155deg,#0b7652,#004b39);border-top:3px solid #d4b24e;opacity:.98}.iv-design-two .iv-banner-team:before{left:-2%;border-radius:0 100% 0 0;transform:skewY(-8deg)}.iv-design-two .iv-banner-team:after{right:-2%;border-radius:100% 0 0 0;transform:skewY(8deg)}
+.iv-design-two .iv-banner-team h2{position:relative;z-index:2;max-width:1100px;margin:0;color:#07513d;font-family:Georgia,serif;font-size:clamp(19px,2.1vw,30px);font-weight:800;line-height:1.35;text-shadow:0 1px #fff}
+.iv-design-two .iv-banner-rule{width:105px;height:3px;margin-top:20px;background:#c89716;z-index:2}.iv-design-two .iv-banner-flourish{position:absolute;top:24px;z-index:2;color:#d3a52b;font-size:48px;line-height:1}.iv-design-two .iv-banner-flourish.left{left:22px}.iv-design-two .iv-banner-flourish.right{right:22px;transform:scaleX(-1)}
+.iv-design-two .iv-months-design-two{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;padding:10px 4px 0}
+.iv-design-two .iv-month-design-two{position:relative;min-width:0;min-height:185px;padding:12px 13px;border:1px solid #e4c36e;border-radius:28px;background:linear-gradient(145deg,#fffefa,#fffaf0);display:flex;flex-direction:column;align-items:stretch;box-shadow:0 3px 8px #6b50120c;overflow:hidden}
+.iv-design-two .iv-month-design-two:after{content:"";position:absolute;right:-28px;bottom:-37px;width:115px;height:55px;border-top:2px solid #d6b34e;border-radius:100% 0 0 0;transform:rotate(-9deg);opacity:.55;pointer-events:none}
+.iv-design-two .iv-month-top{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:12px}.iv-design-two .iv-month-top h3{display:flex;align-items:center;gap:9px;margin:0;padding:8px 15px;min-width:52%;border-radius:24px;background:linear-gradient(90deg,#08704e,#00513d);color:#fff;font-family:Arial,sans-serif;font-size:16px;font-weight:800}.iv-design-two .iv-calendar{color:#e5c15d;font-size:18px}.iv-design-two .iv-month-top .iv-status{flex:0 0 auto;padding:7px 12px;font-size:12px}.iv-design-two .is-valid{background:#38d65b;color:#063d21}.iv-design-two .is-pending{background:#ffc21c;color:#4c3400}.iv-design-two .is-rejected{background:#e83d37;color:#fff}
+.iv-design-two .iv-document-row{display:grid;grid-template-columns:76px minmax(0,1fr);gap:8px;align-items:center;padding:0 8px}.iv-design-two .iv-pdf-file{display:flex;width:68px;height:82px;align-items:center;justify-content:center;text-decoration:none}.iv-design-two .iv-pdf-icon{position:relative;display:grid;place-items:end center;width:54px;height:68px;padding-bottom:7px;border:2px solid #c9d0cc;border-radius:5px;background:linear-gradient(90deg,#f0f1ed 0 16%,#fff 16%);box-shadow:0 3px 5px #0002;color:#fff;font-weight:900;font-size:11px}.iv-design-two .iv-pdf-icon:after{content:"PDF";position:absolute;left:-2px;bottom:9px;padding:4px 9px;background:#df342d;color:#fff;border-radius:0 3px 3px 0}.iv-design-two .iv-document-meta{min-width:0;display:flex;flex-direction:column;gap:7px;color:#173d32}.iv-design-two .iv-document-meta strong{font-size:13px;line-height:1.3;overflow-wrap:anywhere}.iv-design-two .iv-document-meta small{font-size:11px;color:#64746b}.iv-design-two .iv-card-actions{grid-column:2;display:flex;justify-content:flex-end;gap:8px;margin-top:0}.iv-design-two .iv-icon-btn{width:42px;height:34px;border:1px solid #377d6a;border-radius:13px;background:#fffefa;color:#073f32;font-size:21px;text-decoration:none;display:inline-grid;place-items:center;cursor:pointer}.iv-design-two .iv-edit{position:relative;overflow:hidden}.iv-design-two .iv-edit form{position:absolute;inset:0;margin:0;opacity:0}.iv-design-two .iv-edit input[type=file]{width:100%;height:100%;cursor:pointer}.iv-design-two .iv-download{font-weight:900}
+.iv-design-two .iv-empty-upload{min-height:82px;margin:0 8px 4px;border:1px dashed #d8ad45;border-radius:17px;background:linear-gradient(120deg,#fffdf7,#fff9ed);display:flex;align-items:center;justify-content:center}.iv-design-two .iv-empty-upload label{width:100%;min-height:78px;display:flex;align-items:center;justify-content:center;gap:12px;cursor:pointer;color:#123f32}.iv-design-two .iv-upload-cloud{font-size:30px;color:#08704e}.iv-design-two .iv-upload-plus{display:grid;place-items:center;width:35px;height:35px;border:2px solid #c99a19;border-radius:50%;color:#bd8c0d;font-size:25px}.iv-design-two .iv-empty-upload input[type=file]{display:none}.iv-design-two .iv-empty-readonly{gap:12px;border-style:solid;color:#68766e}.iv-design-two .iv-card-validation{position:relative;z-index:2;margin-top:auto;padding-top:7px}.iv-design-two .iv-card-validation form{display:flex;gap:5px;flex-wrap:wrap;justify-content:flex-end;margin:0 0 4px}.iv-design-two .iv-card-validation button{border:1px solid #80b99b;border-radius:9px;padding:5px 8px;background:#e7f7e9;color:#07583a;font-size:10px;font-weight:800;cursor:pointer}.iv-design-two .iv-card-validation button.iv-undo{background:#fff3d4;border-color:#e2c16a;color:#78520a}.iv-design-two .iv-reject-form input{min-width:0;width:100%;padding:6px 8px;border:1px solid #e0c99c;border-radius:8px;font-size:10px}.iv-design-two .iv-rejection-reason{color:#9a4034;font-size:10px;overflow-wrap:anywhere}
+.iv-design-two .iv-month-design-two.month-valid{border-color:#9bd49a;background:linear-gradient(145deg,#fffefa,#f2fff0)}.iv-design-two .iv-month-design-two.month-pending{border-color:#e7bf59;background:linear-gradient(145deg,#fffefa,#fff8e4)}.iv-design-two .iv-month-design-two.month-rejected{border-color:#e58c83;background:linear-gradient(145deg,#fffefa,#fff1ee)}
+@media(max-width:1050px){.iv-design-two .iv-months-design-two{grid-template-columns:repeat(2,minmax(0,1fr))}.iv-design-two .iv-category-tab{min-width:125px}}
+@media(max-width:650px){.iv-wrap.iv-design-two{padding:15px 10px 30px}.iv-design-two .iv-category-tabs{gap:7px}.iv-design-two .iv-category-tab{min-width:calc(33.333% - 7px);padding:10px 8px;font-size:12px}.iv-design-two .iv-months-design-two{grid-template-columns:1fr}.iv-design-two .iv-banner-team{padding:25px 28px 35px;min-height:130px}.iv-design-two .iv-banner-team h2{font-size:17px}.iv-design-two .iv-banner-flourish{font-size:28px;top:10px}.iv-design-two .iv-year{flex-wrap:wrap}.iv-design-two .iv-period{width:100%;margin-left:0}}
+
+/* Redesign rapi: toolbar tahun, lima kategori, kartu bulanan. Semua aturan dibatasi ke halaman ini. */
+.iv-wrap.iv-design-two{max-width:1560px;padding:24px clamp(16px,2.4vw,36px) 48px}
+.iv-design-two .iv-heading{position:relative;margin:0 0 20px;padding:28px 32px;border:1px solid #dce5d5;border-radius:26px;background:linear-gradient(115deg,#f0f5e9 0%,#fffaf0 100%);box-shadow:0 10px 28px #174c3810;overflow:hidden}
+.iv-design-two .iv-heading:after{content:'❧';position:absolute;right:34px;top:10px;color:#eadfb9;font:100px/1 Georgia,serif;opacity:.62;pointer-events:none}
+.iv-design-two .iv-heading>span{color:#a77b22;font-size:10px;font-weight:800;letter-spacing:2px}
+.iv-design-two .iv-heading h1{margin:8px 0 4px;color:#07513f;font:600 clamp(28px,3vw,40px)/1.15 Georgia,serif}
+.iv-design-two .iv-heading p{margin:0;color:#66766c;font-size:13px}
+.iv-design-two .iv-year-toolbar{display:flex;align-items:center;justify-content:space-between;gap:14px;margin:18px 2px 20px;flex-wrap:wrap}
+.iv-design-two .iv-year{display:flex;align-items:center;gap:10px;margin:0;flex:1;min-width:280px}
+.iv-design-two .iv-year label{font-size:13px;font-weight:800;color:#174d3d}
+.iv-design-two .iv-year select{min-width:112px;padding:10px 34px 10px 13px;border:1px solid #dfc47e;border-radius:13px;background:#fffdf7;color:#07513f;font-size:15px;font-weight:800;box-shadow:0 2px 7px #49390d0a}
+.iv-design-two .iv-period{margin-left:auto;color:#7a8076;font-size:12px;font-weight:700}
+.iv-design-two .iv-add-year{display:inline-flex;align-items:center;gap:8px;padding:10px 17px;border:1px solid #c7a24b;border-radius:999px;background:linear-gradient(130deg,#087252,#00513e);color:#fff9e8;font-size:13px;font-weight:800;cursor:pointer;box-shadow:0 4px 12px #064b3a1c}
+.iv-design-two .iv-add-year span{font-size:20px;color:#f3d88e;line-height:1}
+.iv-design-two .iv-category-tabs{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px;margin:0 0 16px}
+.iv-design-two .iv-category-tab{min-width:0;padding:13px 12px;border-radius:18px;font-size:14px;white-space:normal}
+.iv-design-two .iv-category-panel{padding:14px 15px 18px;border-radius:28px}
+.iv-design-two .iv-banner-team{min-height:145px;margin-bottom:2px}
+.iv-design-two .iv-months-design-two{grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;padding:14px 3px 0}
+.iv-design-two .iv-month-design-two{min-height:205px;padding:14px;border-radius:22px}
+.iv-design-two .iv-month-top h3{min-width:0;flex:1;max-width:68%;padding:9px 13px;font-size:15px}
+.iv-design-two .iv-document-row{grid-template-columns:72px minmax(0,1fr);padding:4px 3px}
+.iv-design-two .iv-empty-upload{min-height:96px;margin:0 5px 5px}
+.iv-design-two .iv-card-validation{margin-top:auto}
+.iv-design-two .ikk-add-form{display:grid;gap:18px;margin-top:22px}
+.iv-design-two .iv-alert{padding:11px 15px;border:1px solid #b8d9c5;border-radius:12px;background:#f0faf2;color:#155a3e}
+.iv-design-two .iv-error{border-color:#e8b8ae;background:#fff2ef;color:#8a3027}
+@media(max-width:1100px){.iv-design-two .iv-months-design-two{grid-template-columns:repeat(2,minmax(0,1fr))}.iv-design-two .iv-category-tabs{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:650px){.iv-design-two .iv-heading{padding:22px 20px}.iv-design-two .iv-heading:after{right:12px;font-size:68px}.iv-design-two .iv-category-tabs{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.iv-design-two .iv-category-tab{padding:10px 8px;font-size:12px}.iv-design-two .iv-year{min-width:0;flex-wrap:wrap}.iv-design-two .iv-period{width:100%;margin-left:0}.iv-design-two .iv-add-year{width:100%;justify-content:center}.iv-design-two .iv-months-design-two{grid-template-columns:1fr}.iv-design-two .iv-month-design-two{min-height:180px}}
+/* SaKiRa Verifikasi & Validasi — polished mockup implementation */
+.iv-wrap.iv-design-two{max-width:1600px;margin-inline:auto;padding:18px clamp(14px,2vw,30px) 42px;color:#073f32}
+.iv-design-two .iv-heading{position:relative;isolation:isolate;margin:0 0 18px;padding:25px clamp(20px,3vw,38px) 27px;border:1px solid #e6d39b;border-radius:24px;background:linear-gradient(105deg,#fffdf6 0%,#f3f6eb 58%,#fffaf0 100%);box-shadow:0 8px 24px rgba(31,67,49,.07);overflow:hidden}
+.iv-design-two .iv-heading:before{content:"";position:absolute;z-index:-1;right:-2%;bottom:-46px;width:45%;height:100px;border-top:2px solid #d7b34d;border-radius:55% 0 0 0;transform:rotate(-3deg);opacity:.55}
+.iv-design-two .iv-heading:after{content:"❧";position:absolute;right:35px;top:6px;color:#eadfb9;font:100px/1 Georgia,serif;opacity:.58;pointer-events:none}
+.iv-design-two .iv-heading>span{color:#a77b22;font-size:10px;font-weight:800;letter-spacing:2px}
+.iv-design-two .iv-heading h1{margin:7px 0 5px;color:#07513f;font:700 clamp(28px,3vw,40px)/1.12 Georgia,serif}
+.iv-design-two .iv-heading p{margin:0;color:#68776e;font-size:13px}
+.iv-design-two .iv-year-toolbar{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin:16px 2px 18px}
+.iv-design-two .iv-year{display:flex;align-items:center;gap:11px;flex:1;min-width:250px;margin:0}
+.iv-design-two .iv-year label{color:#174d3d;font-size:13px;font-weight:800}
+.iv-design-two .iv-year select{min-width:112px;padding:10px 34px 10px 13px;border:1px solid #dfc47e;border-radius:13px;background:#fffdf7;color:#07513f;font-size:15px;font-weight:800;box-shadow:0 2px 7px rgba(73,57,13,.05)}
+.iv-design-two .iv-period{margin-left:auto;color:#7a8076;font-size:12px;font-weight:700}
+.iv-design-two .iv-add-year{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:10px 18px;border:1px solid #d2ae51;border-radius:999px;background:linear-gradient(130deg,#087252,#00513e);color:#fff9e8;font-size:13px;font-weight:800;cursor:pointer;box-shadow:0 4px 12px rgba(6,75,58,.15);transition:transform .18s,box-shadow .18s}
+.iv-design-two .iv-add-year:hover{transform:translateY(-1px);box-shadow:0 7px 16px rgba(6,75,58,.2)}
+.iv-design-two .iv-add-year span{font-size:20px;color:#f3d88e;line-height:1}
+.iv-design-two .iv-category-tabs{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:11px;margin:0 0 15px}
+.iv-design-two .iv-category-tab{min-width:0;padding:13px 10px;border:1px solid #e1b84e;border-radius:999px;background:linear-gradient(180deg,#fffefa,#fff8e9);color:#a87813;font-size:14px;font-weight:850;white-space:normal;box-shadow:0 3px 9px rgba(96,65,11,.05);transition:all .18s}
+.iv-design-two .iv-category-tab:hover{transform:translateY(-1px);box-shadow:0 5px 12px rgba(96,65,11,.1)}
+.iv-design-two .iv-category-tab.active{background:linear-gradient(135deg,#087451,#00513d);border-color:#d8b44f;color:#fff;box-shadow:0 5px 13px rgba(6,75,58,.18)}
+.iv-design-two .iv-category-panel{padding:13px 14px 17px;border:1px solid #d9ad43;border-radius:28px;background:linear-gradient(145deg,#fffefa,#fffaf0);box-shadow:0 8px 24px rgba(91,70,16,.06)}
+.iv-design-two .iv-banner-team{position:relative;isolation:isolate;min-height:132px;margin:0 0 2px;padding:24px 78px 28px;border:1px solid #ead7a2;border-radius:24px 24px 32px 32px;background:linear-gradient(180deg,#fffefa 0%,#fffdf6 70%,#f3f5e9 100%);overflow:hidden}
+.iv-design-two .iv-banner-team:before,.iv-design-two .iv-banner-team:after{content:"";position:absolute;z-index:-1;bottom:-49px;width:32%;height:95px;background:linear-gradient(145deg,#0b7652,#004b39);border-top:3px solid #d4b24e;opacity:.98}
+.iv-design-two .iv-banner-team:before{left:-2%;border-radius:0 100% 0 0;transform:skewY(-7deg)}
+.iv-design-two .iv-banner-team:after{right:-2%;border-radius:100% 0 0 0;transform:skewY(7deg)}
+.iv-design-two .iv-banner-team h2{position:relative;z-index:2;max-width:1120px;margin:0;color:#07513d;font:800 clamp(18px,1.8vw,27px)/1.3 Georgia,serif;text-shadow:0 1px #fff}
+.iv-design-two .iv-banner-rule{width:105px;height:3px;margin-top:16px;background:#c89716;z-index:2}
+.iv-design-two .iv-banner-flourish{position:absolute;top:19px;z-index:2;color:#d3a52b;font-size:43px;line-height:1}
+.iv-design-two .iv-banner-flourish.left{left:20px}.iv-design-two .iv-banner-flourish.right{right:20px;transform:scaleX(-1)}
+.iv-design-two .iv-months-design-two{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:13px;padding:13px 2px 0}
+.iv-design-two .iv-month-design-two{position:relative;min-width:0;min-height:178px;padding:12px 12px 11px;border:1px solid #e4c36e;border-radius:23px;background:linear-gradient(145deg,#fffefa,#fffaf0);display:flex;flex-direction:column;align-items:stretch;box-shadow:0 4px 10px rgba(107,80,18,.045);overflow:hidden}
+.iv-design-two .iv-month-design-two:after{content:"";position:absolute;right:-27px;bottom:-34px;width:112px;height:55px;border-top:2px solid #d6b34e;border-radius:100% 0 0 0;transform:rotate(-9deg);opacity:.48;pointer-events:none}
+.iv-design-two .iv-month-top{display:flex;align-items:center;justify-content:space-between;gap:7px;margin-bottom:10px}
+.iv-design-two .iv-month-top h3{display:flex;align-items:center;gap:8px;min-width:0;max-width:70%;flex:1;margin:0;padding:8px 13px;border-radius:999px;background:linear-gradient(90deg,#08704e,#00513d);color:#fff;font:800 15px/1.15 Arial,sans-serif}
+.iv-design-two .iv-calendar{color:#e5c15d;font-size:17px}
+.iv-design-two .iv-month-top .iv-status{flex:0 0 auto;padding:6px 10px;border-radius:999px;font-size:11px;font-weight:850}
+.iv-design-two .is-valid{background:#39d45c;color:#063d21}.iv-design-two .is-pending{background:#ffca43;color:#573900}.iv-design-two .is-rejected{background:#e83d37;color:#fff}
+.iv-design-two .iv-document-row{display:grid;grid-template-columns:62px minmax(0,1fr);gap:8px;align-items:center;padding:1px 4px}
+.iv-design-two .iv-pdf-file{display:flex;width:60px;height:70px;align-items:center;justify-content:center;text-decoration:none}
+.iv-design-two .iv-pdf-icon{position:relative;display:grid;place-items:end center;width:49px;height:62px;padding-bottom:6px;border:2px solid #c9d0cc;border-radius:5px;background:linear-gradient(90deg,#f0f1ed 0 16%,#fff 16%);box-shadow:0 3px 5px rgba(0,0,0,.13);color:#fff;font-weight:900;font-size:10px}
+.iv-design-two .iv-pdf-icon:after{content:"PDF";position:absolute;left:-2px;bottom:8px;padding:4px 8px;background:#df342d;color:#fff;border-radius:0 3px 3px 0}
+.iv-design-two .iv-document-meta{min-width:0;display:flex;flex-direction:column;gap:5px;color:#173d32}
+.iv-design-two .iv-document-meta strong{font-size:12px;line-height:1.3;overflow-wrap:anywhere}
+.iv-design-two .iv-document-meta small{font-size:10px;color:#64746b;line-height:1.3}
+.iv-design-two .iv-card-actions{grid-column:2;display:flex;justify-content:flex-end;gap:6px;margin-top:3px}
+.iv-design-two .iv-icon-btn{width:35px;height:31px;border:1px solid #377d6a;border-radius:11px;background:#fffefa;color:#073f32;font-size:19px;text-decoration:none;display:inline-grid;place-items:center;cursor:pointer}
+.iv-design-two .iv-edit{position:relative;overflow:hidden}.iv-design-two .iv-edit form{position:absolute;inset:0;margin:0;opacity:0}.iv-design-two .iv-edit input[type=file]{width:100%;height:100%;cursor:pointer}.iv-design-two .iv-download{font-weight:900}
+.iv-design-two .iv-empty-upload{min-height:75px;margin:1px 4px 4px;border:1px dashed #d8ad45;border-radius:16px;background:linear-gradient(120deg,#fffdf7,#fff9ed);display:flex;align-items:center;justify-content:center}
+.iv-design-two .iv-empty-upload label{width:100%;min-height:73px;display:flex;align-items:center;justify-content:center;gap:10px;cursor:pointer;color:#123f32}
+.iv-design-two .iv-upload-cloud{font-size:27px;color:#08704e}.iv-design-two .iv-upload-plus{display:grid;place-items:center;width:33px;height:33px;border:2px solid #c99a19;border-radius:50%;color:#bd8c0d;font-size:23px}
+.iv-design-two .iv-empty-upload input[type=file]{display:none}.iv-design-two .iv-empty-readonly{gap:10px;border-style:solid;color:#68766e}
+.iv-design-two .iv-card-validation{position:relative;z-index:2;margin-top:auto;padding-top:7px}
+.iv-design-two .iv-card-validation form{display:flex;gap:5px;flex-wrap:wrap;justify-content:flex-end;margin:0 0 4px}
+.iv-design-two .iv-card-validation button{border:1px solid #80b99b;border-radius:999px;padding:5px 9px;background:#e7f7e9;color:#07583a;font-size:10px;font-weight:800;cursor:pointer}
+.iv-design-two .iv-card-validation button.iv-undo{background:#fff3d4;border-color:#e2c16a;color:#78520a}
+.iv-design-two .iv-reject-form input{min-width:0;width:100%;padding:6px 8px;border:1px solid #e0c99c;border-radius:9px;font-size:10px;background:#fffefa}
+.iv-design-two .iv-rejection-reason{color:#9a4034;font-size:10px;overflow-wrap:anywhere}
+.iv-design-two .iv-month-design-two.month-valid{border-color:#9bd49a;background:linear-gradient(145deg,#fffefa,#f2fff0)}
+.iv-design-two .iv-month-design-two.month-pending{border-color:#e7bf59;background:linear-gradient(145deg,#fffefa,#fff8e4)}
+.iv-design-two .iv-month-design-two.month-rejected{border-color:#e58c83;background:linear-gradient(145deg,#fffefa,#fff1ee)}
+.iv-design-two .iv-alert{padding:11px 15px;border:1px solid #b8d9c5;border-radius:12px;background:#f0faf2;color:#155a3e}
+.iv-design-two .iv-error{border-color:#e8b8ae;background:#fff2ef;color:#8a3027}
+.iv-design-two .ikk-add-form{display:grid;gap:16px;margin-top:20px}
+@media(max-width:1100px){.iv-design-two .iv-months-design-two{grid-template-columns:repeat(2,minmax(0,1fr))}.iv-design-two .iv-category-tabs{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:650px){.iv-wrap.iv-design-two{padding:14px 9px 28px}.iv-design-two .iv-heading{padding:21px 18px}.iv-design-two .iv-heading:after{right:10px;font-size:66px}.iv-design-two .iv-year{min-width:0;flex-wrap:wrap}.iv-design-two .iv-period{width:100%;margin-left:0}.iv-design-two .iv-add-year{width:100%}.iv-design-two .iv-category-tabs{grid-template-columns:repeat(2,minmax(0,1fr));gap:7px}.iv-design-two .iv-category-tab{padding:10px 7px;font-size:12px}.iv-design-two .iv-category-panel{padding:9px}.iv-design-two .iv-banner-team{min-height:125px;padding:22px 30px 30px}.iv-design-two .iv-banner-team h2{font-size:17px}.iv-design-two .iv-banner-flourish{font-size:27px;top:9px}.iv-design-two .iv-months-design-two{grid-template-columns:1fr;gap:10px}.iv-design-two .iv-month-design-two{min-height:165px}}
+
+/* Kontrol buka/tutup mandiri untuk setiap kartu bulan */
+.iv-design-two .iv-month-top{position:relative;padding-right:34px}
+.iv-design-two .iv-month-toggle{position:absolute;right:1px;top:50%;transform:translateY(-50%);z-index:4;width:29px;height:29px;display:grid;place-items:center;border:1px solid #d8b653;border-radius:50%;background:#fffdf5;color:#07513f;cursor:pointer;box-shadow:0 2px 6px rgba(66,52,15,.08);transition:background .18s,transform .18s}
+.iv-design-two .iv-month-toggle:hover{background:#f8edcf}
+.iv-design-two .iv-month-toggle-icon{display:block;font-size:20px;line-height:1;transition:transform .18s}
+.iv-design-two .iv-month-design-two.is-collapsed .iv-month-toggle-icon{transform:rotate(180deg)}
+.iv-design-two .iv-month-body{display:flex;flex:1;flex-direction:column;gap:7px;min-height:0;overflow:hidden;transition:opacity .18s}
+.iv-design-two .iv-month-design-two.is-collapsed{min-height:0;height:auto}
+.iv-design-two .iv-month-design-two.is-collapsed .iv-month-body{display:none}
+.iv-design-two .iv-month-design-two.is-collapsed .iv-month-top{margin-bottom:0}
+
+/* Penyempurnaan kartu verifikasi: susunan lebih rapi dan tombol Belum Valid jelas */
+.iv-design-two .iv-month-design-two:not(.is-collapsed){min-height:0;height:auto;padding:13px 13px 14px;gap:0}
+.iv-design-two .iv-month-design-two:not(.is-collapsed) .iv-month-top{margin-bottom:12px}
+.iv-design-two .iv-month-design-two:not(.is-collapsed) .iv-month-body{gap:9px;overflow:visible}
+.iv-design-two .iv-month-design-two:not(.is-collapsed) .iv-document-row{grid-template-columns:62px minmax(0,1fr) 40px;gap:9px;align-items:center;padding:2px 3px 10px;border-bottom:1px solid #ead9b6}
+.iv-design-two .iv-month-design-two:not(.is-collapsed) .iv-document-meta strong{font-size:12px;line-height:1.35}
+.iv-design-two .iv-month-design-two:not(.is-collapsed) .iv-document-meta small{font-size:11px}
+.iv-design-two .iv-month-design-two:not(.is-collapsed) .iv-card-actions{grid-column:auto;grid-row:1;grid-column:3;align-self:center;margin:0;justify-content:center}
+.iv-design-two .iv-month-design-two:not(.is-collapsed) .iv-icon-btn{width:38px;height:36px;border-radius:12px}
+.iv-design-two .iv-month-design-two:not(.is-collapsed) .iv-card-validation{margin-top:0;padding-top:0;display:flex;flex-direction:column;gap:6px}
+.iv-design-two .iv-month-design-two:not(.is-collapsed) .iv-card-validation form{margin:0;gap:6px}
+.iv-design-two .iv-month-design-two:not(.is-collapsed) .iv-card-validation form:first-child{justify-content:flex-end}
+.iv-design-two .iv-month-design-two:not(.is-collapsed) .iv-card-validation button{padding:7px 11px;font-size:11px;min-height:34px}
+.iv-design-two .iv-month-design-two:not(.is-collapsed) .iv-reject-form{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:7px}
+.iv-design-two .iv-month-design-two:not(.is-collapsed) .iv-reject-form input{width:100%;min-height:37px;padding:8px 10px;font-size:12px}
+.iv-design-two .iv-month-design-two:not(.is-collapsed) .iv-reject-form button{white-space:nowrap;border-radius:999px;background:#e7f7e9;border-color:#80b99b;color:#07583a;padding:7px 12px}
+.iv-design-two .iv-month-design-two:not(.is-collapsed) .iv-reject-form button:hover{background:#d6f0df}
+.iv-design-two .iv-month-design-two:not(.is-collapsed) .iv-rejection-reason{font-size:11px}
+@media(max-width:650px){.iv-design-two .iv-month-design-two:not(.is-collapsed) .iv-document-row{grid-template-columns:55px minmax(0,1fr) 36px;gap:6px}.iv-design-two .iv-month-design-two:not(.is-collapsed) .iv-reject-form{grid-template-columns:1fr}.iv-design-two .iv-month-design-two:not(.is-collapsed) .iv-reject-form button{justify-self:end}}

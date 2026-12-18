@@ -1,35 +1,104 @@
 @php
-$knYear = (int) $selectedYear;
-$knYears = collect(range(2025, 2029))->merge($years)->push($knYear)->map(fn ($value) => (int) $value)->unique()->sort()->values();
-$knUrl = $documents->get($knYear)?->url;
-$knCreate = $errors->any() && old('year_action') === 'create';
-$knEdit = $errors->any() && !$knCreate && (int) old('year') === $knYear;
+    $ka2Year = (int) $selectedYear;
+    $ka2Years = collect(range(2025, 2029))->merge($years)->merge($documents->keys())->push($ka2Year)->map(fn ($value) => (int) $value)->unique()->sort()->values();
+    $ka2Url = $kompetensiDocumentUrl ?? null;
+    $ka2Available = (bool) ($documentAvailable ?? false);
+    $ka2Next = min(2100, max(2029, (int) $ka2Years->max()) + 1);
+    $ka2YearErrors = $errors->getBag('kompetensiYear');
+    $ka2DocumentErrors = $errors->getBag('kompetensiDocument');
+    $ka2OldYear = is_scalar(old('year')) ? (string) old('year') : '';
+    $ka2OldUrl = is_string(old('url')) ? old('url') : '';
 @endphp
-<link rel="stylesheet" href="{{ asset('css/sakira-kompetensi-redesign.css') }}?v=20261019-accordion-2">
-<section class="kn-page" aria-labelledby="kn-title">
-<header class="kn-hero"><div class="kn-hero-copy"><a class="kn-breadcrumb" href="{{ route('capaian.berkala') }}">@include('monev.capaian-icon',['ykIcon'=>'home']) <span>Pengukuran Kinerja <i>/</i> Kompetensi ASN</span></a><h1 id="kn-title">Monev Peningkatan<br>Kompetensi</h1><p>Pantau pengembangan kompetensi ASN secara berkala.</p></div>
-@can('manage-kinerja')<button class="kn-admin" type="button" data-kn-open="kn-edit" aria-label="Atur link dokumen kompetensi tahun {{ $knYear }}" aria-controls="kn-edit" aria-haspopup="dialog">@include('monev.capaian-icon',['ykIcon'=>'gear']) <span>Khusus Admin</span></button>@endcan
-</header>
-@if(session('success'))<p class="kn-success" role="status">{{ session('success') }}</p>@endif
-@if($errors->any())<div class="kn-error" role="alert"><strong>Dokumen belum tersimpan</strong><ul>@foreach($errors->all() as $error)<li>{{ $error }}</li>@endforeach</ul></div>@endif
-<div class="kn-year-row"><nav class="kn-years" aria-label="Pilihan tahun kompetensi ASN">
-@foreach($knYears as $knOption)<a href="{{ route('monev.'.$category, ['year'=>$knOption]) }}" class="{{ $knOption === $knYear ? 'is-selected' : '' }}" @if($knOption === $knYear) aria-current="page" @endif>@include('monev.capaian-icon',['ykIcon'=>'calendar']) <span>{{ $knOption }}</span></a>@endforeach
-</nav>@can('manage-kinerja')<button type="button" class="kn-add" data-kn-open="kn-add" aria-controls="kn-add" aria-haspopup="dialog">@include('monev.capaian-icon',['ykIcon'=>'plus']) Tambah Tahun</button>@endcan</div>
-<article class="kn-feature" aria-labelledby="kn-feature-title">
-@can('manage-kinerja')
-@if($knUrl)<a class="kn-art kn-art-link" href="{{ $knUrl }}" target="_blank" rel="noopener noreferrer" aria-label="Buka dokumen kompetensi ASN tahun {{ $knYear }} di tab baru" title="Buka dokumen kompetensi ASN {{ $knYear }}"><img src="{{ asset($monevArtwork) }}" alt="{{ $monevArtworkAlt }}"><span class="kn-art-arrow" aria-hidden="true">@include('monev.capaian-icon',['ykIcon'=>'arrow'])</span></a>@else<div class="kn-art"><img src="{{ asset($monevArtwork) }}" alt="{{ $monevArtworkAlt }}"></div>@endif
-@else<div class="kn-art"><img src="{{ asset($monevArtwork) }}" alt="{{ $monevArtworkAlt }}"></div>@endcan
-<div class="kn-feature-copy"><h2 id="kn-feature-title">Persentase Peningkatan Kompetensi ASN</h2><p class="kn-office">BKK Kelas I Banjarmasin</p><span class="kn-year-pill">@include('monev.capaian-icon',['ykIcon'=>'calendar']) Tahun {{ $knYear }}</span><p class="kn-description">Pantau peningkatan kompetensi ASN melalui dokumen monitoring dan evaluasi.</p>
-@can('manage-kinerja')
-@if($knUrl)<small class="kn-note kn-image-hint">Klik gambar untuk membuka dokumen di tab baru.</small>@else<p class="kn-empty">Dokumen tahun {{ $knYear }} belum tersedia. Atur link melalui ikon pengaturan di atas.</p>@endif
-@else<p class="kn-note kn-viewer-note">Dokumen Google Sheets dikelola oleh admin.</p>@endcan
-</div></article>
-<div class="kn-info-grid"><details class="kn-about" aria-labelledby="kn-about-title"><summary><span class="kn-info-icon">@include('monev.capaian-icon',['ykIcon'=>'report'])</span><span class="kn-about-heading"><strong id="kn-about-title">Tentang monitoring</strong><small>Tujuan dan informasi dokumen</small></span><span class="kn-about-chevron" aria-hidden="true">@include('monev.capaian-icon',['ykIcon'=>'chevron'])</span></summary><div class="kn-about-body"><span class="kn-about-year">MONITORING KOMPETENSI · {{ $knYear }}</span><p>Dokumen ini memuat data peningkatan kompetensi ASN tahun {{ $knYear }} di BKK Kelas I Banjarmasin. Rincian tersedia pada dokumen monitoring yang terhubung.</p><div class="kn-about-tip">@include('monev.capaian-icon',['ykIcon'=>'book'])<span>Gunakan dokumen untuk meninjau pengembangan kompetensi ASN secara berkala.</span></div></div></details><details class="kn-about kn-access" aria-labelledby="kn-access-title"><summary><span class="kn-info-icon">@include('monev.capaian-icon',['ykIcon'=>'book'])</span><span class="kn-about-heading"><strong id="kn-access-title">Cara mengakses</strong><small>Panduan membuka dokumen kompetensi</small></span><span class="kn-about-chevron" aria-hidden="true">@include('monev.capaian-icon',['ykIcon'=>'chevron'])</span></summary><div class="kn-about-body">
-@can('manage-kinerja')<ol class="kn-steps"><li><span aria-hidden="true">01</span><div><h3>Klik gambar pelatihan</h3><p>Dokumen tahun {{ $knYear }} dibuka di tab baru.</p></div></li><li><span aria-hidden="true">02</span><div><h3>Lihat data kompetensi ASN</h3><p>Akses mengikuti izin dokumen dari pemiliknya.</p></div></li></ol>@else<p>Hubungi admin pengelola untuk akses dokumen kompetensi ASN.</p>@endcan
-</div></details></div>
+<link rel="stylesheet" href="{{ asset('css/sakira-kompetensi-redesign.css') }}?v=20261103-kompetensi-2">
+<section class="ka2-page" aria-labelledby="ka2-title">
+    <header class="ka2-hero">
+        <img class="ka2-hero-photo" src="{{ asset('images/sakira-kompetensi-office.webp') }}" width="1600" height="865" alt="" aria-hidden="true" fetchpriority="high">
+        <div class="ka2-hero-shade" aria-hidden="true"></div>
+        <div class="ka2-hero-copy">
+            <a class="ka2-breadcrumb" href="{{ route('capaian.berkala') }}">Pengukuran Kinerja <span aria-hidden="true">/</span> Kompetensi ASN</a>
+            <h1 id="ka2-title">Monev Peningkatan<br>Kompetensi</h1>
+            <p>Pantau pengembangan kompetensi ASN secara berkala.</p>
+        </div>
+    </header>
+
+    @if(session('success'))<div class="ka2-notice" role="status">{{ session('success') }}</div>@endif
+    @if($errors->getBag('default')->any())<div class="ka2-error" role="alert">{{ $errors->getBag('default')->first() }}</div>@endif
+
+    <section class="ka2-archive" aria-label="Pilihan tahun pemantauan">
+        <nav class="ka2-years" aria-label="Pilihan tahun kompetensi ASN">
+            @foreach($ka2Years as $ka2Option)
+                <a class="ka2-year {{ $ka2Option === $ka2Year ? 'is-selected' : '' }}" href="{{ route('monev.kompetensi-asn', ['year' => $ka2Option]) }}" @if($ka2Option === $ka2Year) aria-current="page" @endif>
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><rect x="4" y="5" width="16" height="16" rx="2"/><path d="M8 3v4m8-4v4M4 10h16m-9 4 2 2 4-4"/></svg>
+                    <span>{{ $ka2Option }}</span>
+                </a>
+            @endforeach
+        </nav>
+        @can('manage-kinerja')
+            <button class="ka2-button ka2-button-add" type="button" data-ka2-open="ka2-add-year" aria-controls="ka2-add-year" aria-haspopup="dialog"><span aria-hidden="true">＋</span> Tambah Tahun</button>
+        @endcan
+    </section>
+
+    <article class="ka2-document ka2-document-card" aria-labelledby="ka2-document-title">
+        <div class="ka2-document-body">
+            <div class="ka2-art-wrap">
+                @if($ka2Url)
+                    <a class="ka2-art" href="{{ $ka2Url }}" target="_blank" rel="noopener noreferrer" aria-label="Buka dokumen monitoring kompetensi ASN tahun {{ $ka2Year }}">
+                        <img src="{{ asset('images/sakira-kompetensi-learning.webp') }}" width="1000" height="1000" alt="Laptop, buku, dan dokumen monitoring kompetensi ASN" decoding="async">
+                        <span class="ka2-art-arrow" aria-hidden="true">↗</span>
+                    </a>
+                @else
+                    <div class="ka2-art">
+                        <img src="{{ asset('images/sakira-kompetensi-learning.webp') }}" width="1000" height="1000" alt="Laptop, buku, dan dokumen monitoring kompetensi ASN" decoding="async">
+                    </div>
+                @endif
+                @can('manage-kinerja')
+                    <button class="ka2-edit-image" type="button" data-ka2-open="ka2-document-settings" aria-controls="ka2-document-settings" aria-haspopup="dialog" aria-label="Edit tautan dokumen tahun {{ $ka2Year }}">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="m14 5 5 5M4 20l4.2-.9L19 8.3a2.1 2.1 0 0 0-3-3L5.2 16.1 4 20Z"/><path d="M13 20h7"/></svg>
+                        <span>Edit Tautan</span>
+                    </button>
+                @endcan
+            </div>
+
+            <div class="ka2-document-copy">
+                <div class="ka2-card-title-row">
+                    <span class="ka2-card-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 20V10h4v10M10 20V4h4v16m2 0v-8h4v8M2 20h20"/></svg></span>
+                    <h2 id="ka2-document-title">Persentase Peningkatan Kompetensi ASN</h2>
+                </div>
+                <p class="ka2-office-name">BKK Kelas I Banjarmasin</p>
+                <span class="ka2-year-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><rect x="4" y="5" width="16" height="16" rx="2"/><path d="M8 3v4m8-4v4M4 10h16m-9 4 2 2 4-4"/></svg> Tahun {{ $ka2Year }}</span>
+                <p class="ka2-description">Pantau peningkatan kompetensi ASN melalui dokumen monitoring dan evaluasi.</p>
+                @if(!$ka2Available)
+                    <p class="ka2-empty">Dokumen tahun {{ $ka2Year }} belum ditautkan.</p>
+                @else
+                    <p class="ka2-info"><span aria-hidden="true">ⓘ</span> Klik gambar untuk membuka dokumen di tab baru. @can('manage-kinerja')Gunakan tombol Edit Tautan untuk mengubah alamat dokumen.@else Akses dokumen mengikuti izin Google Sheets pemilik.@endcan</p>
+                @endif
+            </div>
+        </div>
+    </article>
+
+    @can('manage-kinerja')
+    <dialog class="ka2-dialog" id="ka2-add-year" aria-labelledby="ka2-add-title" @if($ka2YearErrors->any()) data-ka2-auto-open @endif>
+        <form method="POST" action="{{ route('sakira.kompetensi.years.store') }}" class="ka2-form">@csrf
+            <button type="button" class="ka2-close" data-ka2-close aria-label="Tutup tambah tahun">×</button>
+            <span class="ka2-eyebrow">PENGATURAN ADMIN</span><h2 id="ka2-add-title">Tambah Tahun</h2><p>Tambahkan periode pemantauan kompetensi ASN.</p>
+            @if($ka2YearErrors->any())<div class="ka2-error" role="alert">{{ $ka2YearErrors->first() }}</div>@endif
+            <label for="ka2-new-year">Tahun</label><input id="ka2-new-year" name="year" type="number" min="2030" max="2100" step="1" value="{{ $ka2YearErrors->any() ? $ka2OldYear : $ka2Next }}" required inputmode="numeric" autofocus>
+            <label for="ka2-new-url">Tautan Google Sheets <small>(opsional)</small></label><input id="ka2-new-url" name="url" type="url" maxlength="2048" value="{{ $ka2YearErrors->any() ? $ka2OldUrl : '' }}" placeholder="https://docs.google.com/spreadsheets/d/...">
+            <p class="ka2-form-hint">Tahun 2025–2029 sudah tersedia. Tahun berikutnya dapat ditambahkan hingga 2100. Tautan dapat diisi sekarang atau nanti.</p>
+            <footer><button class="ka2-button ka2-button-outline" type="button" data-ka2-close>Batal</button><button class="ka2-button ka2-button-primary" type="submit">Simpan Tahun <span aria-hidden="true">→</span></button></footer>
+        </form>
+    </dialog>
+    <dialog class="ka2-dialog" id="ka2-document-settings" aria-labelledby="ka2-settings-title" @if($ka2DocumentErrors->any()) data-ka2-auto-open @endif>
+        <form method="POST" action="{{ route('sakira.kompetensi.document.store') }}" class="ka2-form">@csrf
+            <input type="hidden" name="year" value="{{ $ka2Year }}">
+            <button type="button" class="ka2-close" data-ka2-close aria-label="Tutup pengaturan tautan">×</button>
+            <span class="ka2-eyebrow">KHUSUS ADMIN · TAHUN {{ $ka2Year }}</span><h2 id="ka2-settings-title">Edit Tautan Dokumen</h2><p>Ubah alamat Google Sheets untuk monitoring kompetensi ASN tahun {{ $ka2Year }}.</p>
+            @if($ka2DocumentErrors->any())<div class="ka2-error" role="alert">{{ $ka2DocumentErrors->first() }}</div>@endif
+            <label for="ka2-document-url">Link Google Sheets</label><input id="ka2-document-url" name="url" type="url" maxlength="2048" value="{{ $ka2DocumentErrors->any() ? $ka2OldUrl : $ka2Url }}" placeholder="https://docs.google.com/spreadsheets/d/...">
+            <p class="ka2-form-hint">Kosongkan tautan untuk menonaktifkan dokumen tahun ini. Akses tetap mengikuti izin Google Sheets dari pemilik dokumen.</p>
+            <footer><button class="ka2-button ka2-button-outline" type="button" data-ka2-close>Batal</button><button class="ka2-button ka2-button-primary" type="submit">Simpan Tautan <span aria-hidden="true">→</span></button></footer>
+        </form>
+    </dialog>
+    @endcan
 </section>
-@can('manage-kinerja')
-<dialog class="kn-dialog" id="kn-edit" aria-labelledby="kn-edit-title" @if($knEdit) data-kn-reopen @endif><header><div><small>KHUSUS ADMIN</small><h2 id="kn-edit-title">Atur dokumen {{ $knYear }}</h2></div><button type="button" data-kn-close aria-label="Tutup pengaturan">×</button></header><form method="POST" action="{{ route('monev.documents.store',['category'=>$category]) }}">@csrf<input type="hidden" name="year" value="{{ $knYear }}"><label for="kn-edit-url">Link Google Sheets</label><input id="kn-edit-url" name="url" type="url" maxlength="2048" value="{{ $knEdit ? old('url') : $knUrl }}" placeholder="https://docs.google.com/spreadsheets/d/…/edit"><p>Kosongkan link untuk menonaktifkan dokumen tahun ini.</p><footer><button type="button" data-kn-close>Batal</button><button type="submit" class="kn-save">Simpan Link</button></footer></form></dialog>
-<dialog class="kn-dialog" id="kn-add" aria-labelledby="kn-add-title" @if($knCreate) data-kn-reopen @endif><header><div><small>KHUSUS ADMIN</small><h2 id="kn-add-title">Tambah Tahun Kompetensi ASN</h2></div><button type="button" data-kn-close aria-label="Tutup pengaturan">×</button></header><form method="POST" action="{{ route('monev.documents.store',['category'=>$category]) }}">@csrf<input type="hidden" name="year_action" value="create"><label for="kn-add-year">Tahun</label><input id="kn-add-year" name="year" type="number" min="2025" max="2100" required value="{{ $knCreate ? old('year') : min(2100, $knYears->max()+1) }}"><label for="kn-add-url">Link Google Sheets <small>(opsional)</small></label><input id="kn-add-url" name="url" type="url" maxlength="2048" value="{{ $knCreate ? old('url') : '' }}" placeholder="https://docs.google.com/spreadsheets/d/…/edit"><p>Tahun dapat dibuat terlebih dahulu, lalu link dokumennya diisi kemudian.</p><footer><button type="button" data-kn-close>Batal</button><button type="submit" class="kn-save">Simpan Tahun</button></footer></form></dialog>
-<script src="{{ asset('js/sakira-kompetensi-redesign.js') }}?v=20261019-accordion-2" defer></script>
-@endcan
+<script src="{{ asset('js/sakira-kompetensi-redesign.js') }}?v=20261103-kompetensi-2" defer></script>

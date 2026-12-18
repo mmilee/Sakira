@@ -233,3 +233,128 @@ html body .mm-page[data-mm-root] {
 @media(prefers-reduced-motion:reduce) {
   .mm-page[data-mm-root] .mm-month-group>summary>.mm-month-chevron { transition:none; }
 }
+
+
+/* PEMANTIK/Bappenas/Kemenkeu monthly document actions: edit + delete aligned. */
+.mm-page .mm-document { position:relative; }
+.mm-page .mm-card-actions {
+    position:absolute; top:-9px; right:7px; z-index:6;
+    display:flex; flex-flow:row nowrap; align-items:center; justify-content:flex-end;
+    gap:6px; width:max-content;
+}
+.mm-page .mm-card-actions > .mm-edit,
+.mm-page .mm-card-actions > form,
+.mm-page .mm-card-actions > form > .mm-delete {
+    position:static!important; inset:auto!important; float:none!important;
+    display:inline-flex; flex:0 0 30px; align-items:center; justify-content:center;
+    box-sizing:border-box; width:30px; min-width:30px; height:30px; min-height:30px;
+    margin:0!important; padding:0!important; border-radius:50%;
+}
+.mm-page .mm-card-actions > .mm-edit {
+    border:1px solid #d6b96e!important; background:#005b49!important;
+    color:#fff3c4!important; box-shadow:0 2px 7px #003d3526;
+}
+.mm-page .mm-card-actions > form {
+    border:0!important; background:transparent!important;
+}
+.mm-page .mm-card-actions > form > .mm-delete {
+    border:1px solid #e7b8ad!important; background:#fff8f5!important;
+    color:#b44737!important; box-shadow:0 2px 7px #003d3526; cursor:pointer;
+}
+.mm-page .mm-card-actions > .mm-edit:hover,
+.mm-page .mm-card-actions > form > .mm-delete:hover { transform:translateY(-2px); }
+.mm-page .mm-auto-cover-note {
+    padding:11px 13px; margin:4px 0 12px; border:1px solid #d6c58f;
+    border-radius:12px; background:#f7f4e8; color:#45685c; font-size:12px;
+}
+.mm-page .mm-cover-preview img { background:#fff; border:1px solid #e4d8b7; border-radius:6px; }
+
+
+/* FINAL FIX: edit and delete are a single compact action group on each PDF card. */
+.mm-page[data-mm-root] .mm-month-documents .mm-document {
+    position: relative !important;
+    overflow: visible !important;
+}
+.mm-page[data-mm-root] .mm-month-documents .mm-document > .mm-card-actions {
+    position: absolute !important;
+    top: 3px !important;
+    right: 8px !important;
+    left: auto !important;
+    bottom: auto !important;
+    z-index: 20 !important;
+    display: flex !important;
+    flex-direction: row !important;
+    flex-wrap: nowrap !important;
+    align-items: center !important;
+    justify-content: flex-end !important;
+    gap: 6px !important;
+    width: max-content !important;
+    margin: 0 !important;
+    padding: 0 !important;
+}
+.mm-page[data-mm-root] .mm-month-documents .mm-card-actions > .mm-edit,
+.mm-page[data-mm-root] .mm-month-documents .mm-card-actions > form,
+.mm-page[data-mm-root] .mm-month-documents .mm-card-actions > form > .mm-delete {
+    position: static !important;
+    inset: auto !important;
+    float: none !important;
+    display: inline-flex !important;
+    flex: 0 0 30px !important;
+    align-items: center !important;
+    justify-content: center !important;
+    box-sizing: border-box !important;
+    width: 30px !important;
+    min-width: 30px !important;
+    height: 30px !important;
+    min-height: 30px !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    border-radius: 50% !important;
+}
+.mm-page[data-mm-root] .mm-month-documents .mm-card-actions > form {
+    border: 0 !important;
+    background: transparent !important;
+}
+.mm-page[data-mm-root] .mm-month-documents .mm-card-actions > .mm-edit {
+    border: 1px solid #d6b96e !important;
+    background: #005b49 !important;
+    color: #fff3c4 !important;
+}
+.mm-page[data-mm-root] .mm-month-documents .mm-card-actions > form > .mm-delete {
+    border: 1px solid #e7b8ad !important;
+    background: #fff8f5 !important;
+    color: #b44737 !important;
+    cursor: pointer !important;
+}
+.mm-page[data-mm-root] .mm-month-documents .mm-cover img {
+    display: block !important;
+    max-width: 100% !important;
+    width: auto !important;
+    height: 100% !important;
+    object-fit: contain !important;
+}
+.mm-page[data-mm-root] .mm-cover-preview[hidden] { display: none !important; }
+
+
+/* Cover image rendering: explicit dimensions prevent zero-size layout in nested cards. */
+.mm-page[data-mm-root] .mm-month-documents .mm-cover {
+    display:flex !important;
+    align-items:center !important;
+    justify-content:center !important;
+    min-height:150px;
+    overflow:visible;
+}
+.mm-page[data-mm-root] .mm-month-documents .mm-cover img {
+    display:block !important;
+    flex:0 0 auto;
+    width:auto !important;
+    height:100% !important;
+    max-width:100% !important;
+    max-height:150px !important;
+    min-width:1px;
+    min-height:1px;
+    object-fit:contain !important;
+    object-position:center;
+    opacity:1 !important;
+    visibility:visible !important;
+}

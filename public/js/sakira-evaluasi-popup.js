@@ -5,13 +5,16 @@
         if (!dialog || dialog.open) return;
         dialog.showModal();
         syncScroll();
-        dialog.querySelector('input[name="url"]')?.focus();
+        const focusTarget = dialog.querySelector('input:not([type="hidden"]), button, a[href]');
+        focusTarget?.focus();
     };
     document.querySelectorAll('[data-ev-dialog]').forEach(trigger => {
         trigger.addEventListener('click', () => openDialog(document.getElementById(trigger.dataset.evDialog)));
     });
     dialogs.forEach(dialog => {
-        dialog.querySelector('[data-ev-close]')?.addEventListener('click', () => dialog.close());
+        dialog.querySelectorAll('[data-ev-close]').forEach(button => {
+            button.addEventListener('click', () => dialog.close());
+        });
         dialog.addEventListener('close', syncScroll);
         dialog.addEventListener('click', event => {
             if (event.target !== dialog) return;

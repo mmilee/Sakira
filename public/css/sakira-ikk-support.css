@@ -35,3 +35,10 @@ html body #ikk-support .is-value{min-width:94px;box-sizing:border-box;text-align
 #ikk-support a:focus-visible{outline:3px solid #d8b65c;outline-offset:3px}
 @media(max-width:650px){html body #ikk-support>header{padding:20px 16px 20px 42px;min-height:108px;gap:10px}#ikk-support>header:after{left:11px;font-size:25px;top:23px}html body #ikk-support>header h2{font-size:23px!important}html body #ikk-support>header p{font-size:12px;padding:3px 10px}html body #ikk-support .is-source{flex-basis:36px;width:36px;height:36px}html body #ikk-support .is-table-scroll{margin:0 12px}html body #ikk-support>[data-is-status]{margin-left:14px}html body #ikk-support table{min-width:430px;font-size:13px!important}html body #ikk-support td{padding:11px 12px}html body #ikk-support .is-value{font-size:14px!important;min-width:80px}html body #ikk-support :is(th,td):last-child{width:110px}}
 @media print{html body #ikk-support{box-shadow:none}html body #ikk-support>header,html body #ikk-support th{print-color-adjust:exact;-webkit-print-color-adjust:exact}#ikk-support .is-source{display:none!important}}
+
+/* Atur Sumber Tabel button sits inside the Kinerja Layanan Internal & Publik card header. */
+.sl-header-actions{display:flex;align-items:center;justify-content:flex-end;gap:9px;flex-wrap:wrap}
+.is-source-inline-button{display:inline-flex;align-items:center;justify-content:center;min-height:34px;padding:7px 12px;border:1px solid rgba(221,195,119,.85);border-radius:999px;background:rgba(255,255,255,.10);color:#fff5d6;font:inherit;font-size:11px;font-weight:700;white-space:nowrap;cursor:pointer;transition:background .18s ease,border-color .18s ease}
+.is-source-inline-button:hover{background:rgba(255,255,255,.2);border-color:#f0d88e}
+.is-source-inline-button:focus-visible{outline:3px solid rgba(240,216,142,.55);outline-offset:2px}
+@media(max-width:640px){.sl-header-actions{width:100%;justify-content:flex-start}.is-source-inline-button{min-height:34px}}

@@ -1,0 +1,48 @@
+/* SaKiRa emerald and gold settings modal */
+.ik-source-admin{display:flex;justify-content:flex-end;margin:14px 0}.ik-source-config-button{border:1px solid #c7a45c;background:#fff;color:#145b43;border-radius:999px;padding:10px 17px;font-weight:700;cursor:pointer;box-shadow:0 3px 12px #143d2c12}.ik-source-dialog{width:min(820px,calc(100% - 28px));max-width:820px;max-height:92vh;overflow:auto;padding:0;border:1px solid #dce6de;border-radius:20px;background:#fffefa;color:#183d30;box-shadow:0 24px 80px #071e1670}.ik-source-dialog::backdrop{background:#09231ab8;backdrop-filter:blur(4px)}.ik-dialog-shell{padding:26px 28px 24px}.ik-dialog-header{display:flex;justify-content:space-between;align-items:flex-start;gap:16px;margin-bottom:22px}.ik-dialog-eyebrow{display:inline-block;color:#a7833f;font-size:10px;font-weight:800;letter-spacing:.16em;margin-bottom:7px}.ik-dialog-header h2{font-size:23px;line-height:1.25;margin:0;color:#173e30;font-weight:750}.ik-dialog-header p{font-size:13px;color:#718178;margin:7px 0 0}.ik-dialog-x{width:34px;height:34px;border:1px solid #e2e8e2;border-radius:50%;background:#fff;color:#60756a;font-size:23px;cursor:pointer}.ik-config-tabs{display:flex;gap:8px;border-bottom:1px solid #e5e9e2;margin-bottom:22px}.ik-config-tabs button{display:flex;align-items:center;gap:9px;padding:12px 16px;margin-bottom:-1px;border:0;border-bottom:3px solid transparent;background:transparent;color:#78867e;font-size:13px;font-weight:700;cursor:pointer}.ik-config-tabs button span{display:grid;place-items:center;width:23px;height:23px;border-radius:50%;background:#eff3ee;color:#6e8075;font-size:10px}.ik-config-tabs button.is-active{color:#145b43;border-bottom-color:#c5a052}.ik-config-tabs button.is-active span{background:#e7f0e9;color:#145b43}.ik-config-pane[hidden]{display:none!important}.ik-pane-heading{display:flex;justify-content:space-between;align-items:center;margin:0 0 20px}.ik-pane-heading h3{font-size:16px;margin:0;color:#1b4837}.ik-pane-heading p{font-size:12px;color:#78867e;margin:5px 0 0}.ik-step-icon{display:grid;place-items:center;width:38px;height:38px;border-radius:12px;background:#edf4ee;color:#176247;font-size:19px}.ik-field{display:flex;flex-direction:column;gap:8px;min-width:0}.ik-field>span{font-size:12px;font-weight:700;color:#526b5e}.ik-field em{font-style:normal;font-weight:400;color:#8a968e}.ik-field input,.ik-cell-field input{width:100%;min-width:0;box-sizing:border-box;border:1px solid #d8e0d8;border-radius:10px;background:#fff;padding:12px 13px;color:#234c3b;font:inherit;font-size:13px;outline:none}.ik-field input:focus,.ik-cell-field input:focus{border-color:#b8954d;box-shadow:0 0 0 3px #c5a05220}.ik-field small{font-size:11px;color:#89958d;line-height:1.45}.ik-field-full{margin-bottom:19px}.ik-field-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:14px}.ik-info-note{display:flex;gap:10px;align-items:flex-start;padding:12px 14px;margin-top:20px;border:1px solid #e4eadf;border-radius:11px;background:#f7f9f4}.ik-info-note>span{display:grid;place-items:center;flex:0 0 19px;height:19px;border-radius:50%;background:#e5eee6;color:#236347;font-weight:800;font-size:12px}.ik-info-note p{margin:0;color:#63766b;font-size:12px;line-height:1.55}.ik-info-note strong{color:#315b46}.ik-pane-actions{display:flex;justify-content:flex-end;gap:9px;margin-top:22px}.ik-primary-next,.ik-save-button{border:1px solid #145b43;border-radius:999px;background:#145b43;color:#fff;padding:11px 18px;font-size:12px;font-weight:700;cursor:pointer}.ik-primary-next span,.ik-save-button span{margin-left:8px;color:#e7ce91}.ik-mapping-hint{padding:10px 13px;margin-bottom:17px;border-left:3px solid #c4a052;border-radius:0 8px 8px 0;background:#f8f6ee;color:#6e725f;font-size:11px;line-height:1.5}.ik-mapping-table-wrap{border:1px solid #e4e9e2;border-radius:13px;overflow:hidden}.ik-map-head,.ik-map-row{display:grid;grid-template-columns:minmax(150px,1.4fr) repeat(4,minmax(85px,.8fr));gap:10px;align-items:center;padding:12px 14px}.ik-map-head{background:#f3f6f1;color:#65776c;font-size:10px;font-weight:800}.ik-map-row{border-top:1px solid #edf0eb;background:#fff}.ik-category-name{display:flex;align-items:center;gap:9px;min-width:0}.ik-category-name strong{font-size:12px;color:#2c4d3c}.ik-category-dot{width:8px;height:8px;flex:0 0 8px;border-radius:50%;background:#2d8060}.ik-dot-2{background:#c29a4b}.ik-dot-3{background:#6889a6}.ik-dot-4{background:#8a9b72}.ik-cell-field{display:block;min-width:0}.ik-cell-field input{padding:10px 9px;border-radius:9px;font-size:12px}.ik-save-message{min-height:18px;margin:13px 0 0;color:#718178;font-size:11px}.ik-pane-actions-split{justify-content:space-between;align-items:center;margin-top:8px}.ik-pane-actions-split>div{display:flex;gap:8px}.ik-back-button,.ik-cancel-button{border:1px solid #d9e2da;border-radius:999px;background:#fff;color:#456253;padding:10px 15px;font-size:12px;font-weight:650;cursor:pointer}.ik-save-button:disabled{opacity:.6;cursor:wait}.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}@media(max-width:680px){.ik-dialog-shell{padding:20px 16px}.ik-dialog-header h2{font-size:19px}.ik-field-grid{grid-template-columns:1fr}.ik-map-head{display:none}.ik-map-row{grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;padding:12px}.ik-category-name{grid-column:1/-1}.ik-cell-field input{text-align:center;padding:10px 5px}.ik-pane-actions-split{align-items:stretch;gap:10px;flex-direction:column}.ik-pane-actions-split>div{justify-content:flex-end}.ik-config-tabs button{flex:1;justify-content:center;padding:11px 6px;font-size:11px}}
+
+/* Compact mapping: month columns are fixed F:L; only row and total are configurable. */
+.ik-map-head-simple,.ik-map-row-simple{grid-template-columns:minmax(190px,1.5fr) minmax(120px,.8fr) minmax(120px,.8fr)}
+@media(max-width:680px){.ik-map-row-simple{grid-template-columns:repeat(2,minmax(0,1fr))}.ik-map-row-simple .ik-category-name{grid-column:1/-1}}
+
+/* Settings trigger is integrated into the Capaian Kumulatif Bulanan card header. */
+.ik-chart-header{display:flex;align-items:center;gap:14px}
+.ik-chart-header h2{flex:1;min-width:0}
+.ik-chart-header .ik-source-admin-inline{display:flex;align-items:center;justify-content:flex-end;margin:0 0 0 auto;flex:0 0 auto}
+.ik-chart-header .ik-source-config-button{border:1px solid #d7b44e;background:rgba(255,255,255,.08);color:#fff5cf;border-radius:999px;padding:9px 15px;font-size:12px;font-weight:700;white-space:nowrap;box-shadow:none}
+.ik-chart-header .ik-source-config-button:hover{background:rgba(255,255,255,.18);border-color:#f0d88e}
+.ik-chart-header .ik-source-config-button:focus-visible{outline:3px solid #f0d88e;outline-offset:3px}
+@media(max-width:700px){.ik-chart-header{flex-wrap:wrap}.ik-chart-header h2{flex:1 1 calc(100% - 65px)}.ik-chart-header .ik-source-admin-inline{flex:1 1 100%;justify-content:flex-start;margin:6px 0 0 56px}.ik-chart-header .ik-source-config-button{white-space:normal}}
+
+/* FINAL POSITION FIX: pin source settings to the upper-right corner of the green chart title bar. */
+.ik-chart-panel{position:relative}
+.ik-chart-panel>.ik-chart-header{position:relative;box-sizing:border-box;padding-right:230px;min-height:46px}
+.ik-chart-panel>.ik-chart-header>.ik-source-admin-inline{
+  position:absolute!important;
+  top:50%!important;
+  right:18px!important;
+  transform:translateY(-50%)!important;
+  display:flex!important;
+  align-items:center!important;
+  justify-content:flex-end!important;
+  width:auto!important;
+  margin:0!important;
+  z-index:5!important;
+}
+.ik-chart-panel>.ik-chart-header>.ik-source-admin-inline .ik-source-config-button{
+  display:inline-flex!important;
+  align-items:center!important;
+  min-height:30px;
+  padding:6px 12px!important;
+  background:rgba(255,255,255,.10)!important;
+  color:#fff5cf!important;
+  border:1px solid #d7b44e!important;
+  border-radius:999px!important;
+  font-size:11px!important;
+  line-height:1.2!important;
+  white-space:nowrap!important;
+}
+@media(max-width:640px){
+ .ik-chart-panel>.ik-chart-header{padding-right:12px;padding-bottom:42px}
+ .ik-chart-panel>.ik-chart-header>.ik-source-admin-inline{top:auto!important;bottom:7px!important;right:12px!important;transform:none!important}
+}

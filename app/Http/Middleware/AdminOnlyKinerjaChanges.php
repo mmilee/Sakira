@@ -17,12 +17,18 @@ class AdminOnlyKinerjaChanges
         $accountAction = str_starts_with($controller, 'App\\Http\\Controllers\\Auth\\');
         $changesData = ! in_array($request->method(), ['GET', 'HEAD', 'OPTIONS'], true);
         $editorPage = $route && preg_match('/\.(create|edit)$/', (string) $route->getName());
-        if (! $accountAction && ($changesData || $editorPage)) {
+        $teamVerificationAction = $route
+            && str_starts_with((string) $route->getName(), 'monev.ikk-verval.')
+            && $request->user()
+            && method_exists($request->user(), 'isTeamAccount')
+            && $request->user()->isTeamAccount();
+
+        if (! $accountAction && ! $teamVerificationAction && ($changesData || $editorPage)) {
             Gate::authorize('manage-kinerja');
         }
 
         $response = $next($request);
-        if (! Gate::allows('manage-kinerja') && ! $accountAction
+        if (! Gate::allows('manage-kinerja') && ! $accountAction && ! $teamVerificationAction
             && str_contains((string) $response->headers->get('Content-Type'), 'text/html')
             && method_exists($response, 'getContent') && ! $request->isMethod('HEAD')) {
             $html = $response->getContent();
